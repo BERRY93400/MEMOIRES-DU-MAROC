@@ -15,7 +15,7 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); line-height: 1.6; }
-button, input, select { font: inherit; color: inherit; }
+button, input, select, textarea { font: inherit; color: inherit; }
 a { color: inherit; }
 button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; }
 .skip-link { position: absolute; inset-inline-start: -10000px; top: 8px; z-index: 50; padding: 10px 14px; background: var(--ink); color: white; }
@@ -260,8 +260,8 @@ body[dir="rtl"] .search-box kbd { direction: ltr; }
 @media(max-width:560px){.store-section{padding:25px 16px;}.store-hero{grid-template-columns:1fr;}.store-hero img{max-height:220px;}.store-grid{grid-template-columns:1fr;gap:12px;}.store-card-art{min-height:135px;}#store-categories{margin-inline:-4px;padding-inline:4px;}}
 
 /* Concept catalogue illustrations */
-.store-card-visual{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eee5d5}.store-card-image{display:block;width:100%;height:100%;object-fit:cover}.store-status{position:absolute;inset-block-start:12px;inset-inline-start:12px;background:#14563f;color:white;border-radius:999px;padding:6px 11px;font-size:.72rem;font-weight:800;letter-spacing:.04em}.store-label{font-weight:700;color:#14563f}.store-meta{display:flex;flex-wrap:wrap;gap:.5rem}.audience-card>span{display:block;overflow:hidden}.audience-card>span img,.women-art img{display:block;width:100%;height:100%;object-fit:cover}.women-art{overflow:hidden}
-@media(max-width:480px){.store-card-visual{aspect-ratio:1/1}.store-status{inset-block-start:8px;inset-inline-start:8px}.store-card-image{min-height:100%}}
+.store-card-visual{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eee5d5}.store-card-image{display:block;width:100%;height:100%;object-fit:cover}.store-card-visual .store-status{position:absolute;inset-block-start:12px;inset-inline-start:12px;background:#14563f;color:white;border-radius:999px;padding:6px 11px;font-size:.72rem;font-weight:800;letter-spacing:.04em}.store-label{font-weight:700;color:#14563f}.store-meta{display:flex;flex-wrap:wrap;gap:.5rem}.audience-card>span{display:block;overflow:hidden}.audience-card>span img,.women-art img{display:block;width:100%;height:100%;object-fit:cover}.women-art{overflow:hidden}
+@media(max-width:480px){.store-card-visual{aspect-ratio:1/1}.store-card-visual .store-status{inset-block-start:8px;inset-inline-start:8px}.store-card-image{min-height:100%}}
 
 /* Boutique Collections (concepts) */
 .boutique-section,.info-section{max-width:1240px;margin:0 auto;padding:64px 30px}
@@ -285,7 +285,7 @@ body[dir="rtl"] .search-box kbd { direction: ltr; }
 .b-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
 .b-dialog{position:fixed;inset:auto 16px 16px 16px;max-width:560px;margin:0 auto;background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow);padding:22px;z-index:60;max-height:86vh;overflow:auto}
 .b-dialog img{width:100%;aspect-ratio:4/3;object-fit:cover}
-.cart-panel{position:fixed;top:0;inset-inline-end:0;height:100dvh;width:min(420px,94vw);background:var(--white);border-inline-start:1px solid var(--line);box-shadow:var(--shadow);z-index:70;padding:22px;overflow:auto}
+.cart-panel{position:fixed;top:0;inset-inline-end:0;height:100vh;height:100dvh;width:min(420px,94vw);background:var(--white);border-inline-start:1px solid var(--line);box-shadow:var(--shadow);z-index:70;padding:22px;overflow:auto}
 .cart-row{display:grid;gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}
 .cart-row input[type=number]{width:72px;min-height:40px;padding:4px 8px}
 .info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
@@ -297,3 +297,6 @@ body[dir="rtl"] .search-box kbd { direction: ltr; }
 @media (max-width:640px){.boutique-section,.info-section{padding:44px 18px}.b-grid{grid-template-columns:1fr 1fr;gap:12px}.b-copy{padding:12px}.b-copy h3{font-size:16px}.b-actions button{flex:1 1 100%}}
 @media (max-width:400px){.b-grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Audit PR1 : anti-zoom iOS (police >=16px) et cibles tactiles >=44px sur mobile */
+@media (max-width:720px){input,select,textarea{font-size:16px}.clear-button,.header-tools select,.export-button,.filter-row select,.b-filters button,.cart-row input,.admin-row input[type=text]{min-height:44px}}

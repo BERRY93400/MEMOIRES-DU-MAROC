@@ -68,3 +68,16 @@ test('responsive : breakpoints mobiles et cibles tactiles', () => {
   assert.ok(css.includes('@media (max-width:640px)')); assert.ok(css.includes('min-height:44px'));
   assert.ok(css.includes('prefers-reduced-motion'));
 });
+
+test('audit PR1 : badge store scopé, gardes localStorage, anti-zoom iOS', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const css = await readFile(new URL('../src/styles.css', import.meta.url), 'utf8');
+  const boutique = await readFile(new URL('../src/boutique.js', import.meta.url), 'utf8');
+  const app = await readFile(new URL('../src/app.js', import.meta.url), 'utf8');
+  assert.ok(css.includes('.store-card-visual .store-status{position:absolute'));
+  assert.ok(!/(^|\n)\.store-status\{position:absolute/.test(css));
+  assert.ok(css.includes('input,select,textarea{font-size:16px}'));
+  assert.ok(boutique.includes("Array.isArray(rawFavs)"));
+  assert.ok(boutique.includes("Array.isArray(rawMsgs)"));
+  assert.ok(!/[^y] localStorage\.setItem/.test(app.replace(/try \{ localStorage\.setItem/g, '')));
+});

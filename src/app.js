@@ -128,7 +128,7 @@ function setLanguage(lang) {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.body.dir = document.documentElement.dir;
-  localStorage.setItem('mm-language', lang);
+  try { localStorage.setItem('mm-language', lang); } catch {}
   $('language').value = lang;
   $('language').setAttribute('aria-label', t('language'));
   $('page-title').textContent = t('pageTitle');
@@ -231,7 +231,7 @@ function openEntry(id) {
   if (!item) return;
   state.selected = item.id;
   state.recent = [item.id, ...state.recent.filter((value) => value !== item.id)].slice(0, 8);
-  localStorage.setItem('mm-recent', JSON.stringify(state.recent));
+  try { localStorage.setItem('mm-recent', JSON.stringify(state.recent)); } catch {}
   render();
   panelScroll();
 }
@@ -240,7 +240,7 @@ function panelScroll() {
 }
 function toggleFavorite(id) {
   if (state.favorites.has(id)) state.favorites.delete(id); else state.favorites.add(id);
-  localStorage.setItem('mm-favorites', JSON.stringify([...state.favorites]));
+  try { localStorage.setItem('mm-favorites', JSON.stringify([...state.favorites])); } catch {}
   render();
 }
 function safeUrl(value) {
