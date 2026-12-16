@@ -308,8 +308,8 @@ async function start() {
   setLanguage(state.lang);
   try {
     const [response, labelsResponse] = await Promise.all([
-      fetch('/src/data/entries.json'),
-      fetch('/src/data/source-type-labels.json')
+      fetch('src/data/entries.json'),
+      fetch('src/data/source-type-labels.json')
     ]);
     if (!response.ok) throw new Error(`Corpus HTTP ${response.status}`);
     if (!labelsResponse.ok) throw new Error(`Source-type labels HTTP ${labelsResponse.status}`);
@@ -317,7 +317,7 @@ async function start() {
     const required = ['periods', 'categories', 'entries', 'sources'];
     if (!required.every((key) => Array.isArray(state.data[key]))) throw new Error('Invalid corpus structure');
     render();
-    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('/sw.js').catch(() => {});
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
   } catch (error) {
     console.error('Unable to load encyclopedia corpus:', error);
     $('results').innerHTML = '';

@@ -262,3 +262,38 @@ body[dir="rtl"] .search-box kbd { direction: ltr; }
 /* Concept catalogue illustrations */
 .store-card-visual{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eee5d5}.store-card-image{display:block;width:100%;height:100%;object-fit:cover}.store-status{position:absolute;inset-block-start:12px;inset-inline-start:12px;background:#14563f;color:white;border-radius:999px;padding:6px 11px;font-size:.72rem;font-weight:800;letter-spacing:.04em}.store-label{font-weight:700;color:#14563f}.store-meta{display:flex;flex-wrap:wrap;gap:.5rem}.audience-card>span{display:block;overflow:hidden}.audience-card>span img,.women-art img{display:block;width:100%;height:100%;object-fit:cover}.women-art{overflow:hidden}
 @media(max-width:480px){.store-card-visual{aspect-ratio:1/1}.store-status{inset-block-start:8px;inset-inline-start:8px}.store-card-image{min-height:100%}}
+
+/* Boutique Collections (concepts) */
+.boutique-section,.info-section{max-width:1240px;margin:0 auto;padding:64px 30px}
+.boutique-section h2,.info-section h2{font:400 clamp(28px,3.4vw,42px)/1.15 var(--serif);letter-spacing:-.025em;margin:0 0 12px}
+.b-intro{max-width:720px;color:var(--ink-soft)}
+.b-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 14px}
+.b-toolbar input[type=search]{flex:1 1 220px;min-height:46px;padding:0 14px;border:1px solid #c8c2b7;border-radius:3px;background:var(--white)}
+.b-toolbar button,.b-actions button,.cart-panel button{min-height:44px;padding:8px 14px;border:1px solid var(--ink);border-radius:3px;background:transparent;cursor:pointer;font-size:12px;font-weight:600}
+.b-toolbar button:hover,.b-actions button:hover{background:var(--ink);color:var(--white)}
+.b-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.b-filters button{min-height:40px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--white);cursor:pointer;font-size:12px}
+.b-filters button[aria-pressed=true]{background:var(--ink);color:var(--white);border-color:var(--ink)}
+.b-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.b-card{background:var(--white);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.b-visual{position:relative}.b-visual img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.b-badge{position:absolute;inset-inline-start:10px;bottom:10px;background:var(--rust);color:#fff;font-size:10px;font-weight:700;letter-spacing:.06em;padding:4px 8px;border-radius:2px}
+.b-copy{padding:16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.b-copy h3{margin:0;font:500 19px/1.3 var(--serif)}
+.b-col{margin:0;color:var(--ochre);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.b-meta{margin:0;color:var(--ink-soft);font-size:12px}
+.b-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.b-dialog{position:fixed;inset:auto 16px 16px 16px;max-width:560px;margin:0 auto;background:var(--white);border:1px solid var(--line);box-shadow:var(--shadow);padding:22px;z-index:60;max-height:86vh;overflow:auto}
+.b-dialog img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.cart-panel{position:fixed;top:0;inset-inline-end:0;height:100dvh;width:min(420px,94vw);background:var(--white);border-inline-start:1px solid var(--line);box-shadow:var(--shadow);z-index:70;padding:22px;overflow:auto}
+.cart-row{display:grid;gap:8px;padding:14px 0;border-bottom:1px solid var(--line)}
+.cart-row input[type=number]{width:72px;min-height:40px;padding:4px 8px}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.info-card{background:var(--white);border:1px solid var(--line);padding:24px}
+.contact-form{display:grid;gap:12px;max-width:560px}
+.contact-form input,.contact-form textarea{min-height:46px;padding:10px 12px;border:1px solid #c8c2b7;border-radius:3px;background:var(--white);width:100%}
+.admin-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.admin-row input[type=text]{grid-column:1/-1;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:3px}
+@media (max-width:640px){.boutique-section,.info-section{padding:44px 18px}.b-grid{grid-template-columns:1fr 1fr;gap:12px}.b-copy{padding:12px}.b-copy h3{font-size:16px}.b-actions button{flex:1 1 100%}}
+@media (max-width:400px){.b-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -1,16 +1,16 @@
 {
-  "id": "/",
-  "name": "Mémoires du Maroc — Encyclopédie historique",
+  "id": "./",
+  "name": "Mémoires du Maroc — Encyclopédie & Collections",
   "short_name": "Mémoires Maroc",
-  "description": "Une encyclopédie historique multilingue et documentée du Maroc.",
-  "start_url": "/",
-  "scope": "/",
+  "description": "Encyclopédie historique multilingue du Maroc et boutique de concepts en préparation.",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#f4f1e9",
   "theme_color": "#172d3b",
   "lang": "fr",
   "dir": "ltr",
   "icons": [
-    {"src":"/icons/mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+    {"src":"icons/mark.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
   ]
 }

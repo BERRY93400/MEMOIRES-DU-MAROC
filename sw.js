@@ -1,12 +1,12 @@
-const CACHE = 'memoires-maroc-v5';
+const CACHE = 'memoires-maroc-v6';
 const SHELL = [
-  '/', '/index.html', '/src/styles.css', '/src/app.js','/src/store.js','/src/textiles.js','/src/womens.js','/src/audiences.js','/src/store-contact-config.js', '/src/search.js', '/src/source-types.js',
-  '/src/data/entries.json', '/src/data/source-type-labels.json', '/src/assets/volubilis.jpg',
-  '/manifest.webmanifest', '/icons/mark.svg'
+  './', 'index.html', 'src/styles.css', 'src/app.js','src/store.js','src/textiles.js','src/womens.js','src/audiences.js','src/boutique.js','src/boutique-core.js','src/store-contact-config.js', 'src/search.js', 'src/source-types.js',
+  'src/data/entries.json', 'src/data/source-type-labels.json', 'src/assets/volubilis.jpg', 'src/assets/concept.svg',
+  'manifest.webmanifest', 'icons/mark.svg'
 ];
 const NETWORK_FIRST = new Set([
-  '/', '/index.html', '/src/styles.css', '/src/app.js','/src/store.js','/src/textiles.js','/src/womens.js','/src/audiences.js','/src/store-contact-config.js', '/src/search.js',
-  '/src/data/entries.json', '/src/data/source-type-labels.json', '/manifest.webmanifest'
+  './', 'index.html', 'src/styles.css', 'src/app.js','src/store.js','src/textiles.js','src/womens.js','src/audiences.js','src/boutique.js','src/boutique-core.js','src/store-contact-config.js', 'src/search.js',
+  'src/data/entries.json', 'src/data/source-type-labels.json', 'manifest.webmanifest'
 ]);
 
 self.addEventListener('install', (event) => {
@@ -31,10 +31,10 @@ self.addEventListener('fetch', (event) => {
     return fetch(request).then((response) => {
       if (response.ok) caches.open(CACHE).then((cache) => cache.put(request, response.clone()));
       return response;
-    }).catch(() => caches.match('/index.html'));
+    }).catch(() => caches.match('index.html'));
   });
 
-  if (!NETWORK_FIRST.has(url.pathname)) {
+  if (![...NETWORK_FIRST].some((p) => url.pathname.endsWith(p.replace('./','/')))) {
     event.respondWith(cacheFirst());
     return;
   }
@@ -48,7 +48,7 @@ self.addEventListener('fetch', (event) => {
       }
       return response;
     } catch {
-      return await caches.match(request) || await caches.match('/index.html');
+      return await caches.match(request) || await caches.match('index.html');
     }
   })());
 });
