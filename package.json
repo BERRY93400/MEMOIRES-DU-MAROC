@@ -1,0 +1,13 @@
+{
+  "name": "memoires-du-maroc",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Encyclopédie historique progressive et multilingue du Maroc, PWA statique.",
+  "scripts": {
+    "dev": "python3 -m http.server 3000 --bind 0.0.0.0",
+    "test": "node --test tests/*.test.js",
+    "check:data": "node scripts/check-data.js",
+    "build": "node scripts/build.js"
+  }
+}

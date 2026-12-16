@@ -1,0 +1,224 @@
+{
+  "Article archéologique en revue universitaire": {
+    "fr": "Article archéologique en revue universitaire",
+    "en": "Archaeological article in an academic journal",
+    "ar": "مقال أثري منشور في مجلة أكاديمية",
+    "es": "Artículo arqueológico en una revista académica"
+  },
+  "Article archéologique universitaire; texte intégral déposé par Oxford; DOI 10.1017/lis.2022.8": {
+    "fr": "Article archéologique universitaire ; texte intégral déposé par Oxford ; DOI 10.1017/lis.2022.8",
+    "en": "Academic archaeological article; full text deposited by Oxford; DOI 10.1017/lis.2022.8",
+    "ar": "مقال أثري أكاديمي؛ النص الكامل مودع لدى أكسفورد؛ DOI 10.1017/lis.2022.8",
+    "es": "Artículo arqueológico académico; texto completo depositado por Oxford; DOI 10.1017/lis.2022.8"
+  },
+  "Article archéologique évalué par les pairs; libre accès CC BY 4.0": {
+    "fr": "Article archéologique évalué par les pairs ; libre accès CC BY 4.0",
+    "en": "Peer-reviewed archaeological article; open access under CC BY 4.0",
+    "ar": "مقال أثري محكّم؛ متاح بنظام الوصول المفتوح وفق CC BY 4.0",
+    "es": "Artículo arqueológico revisado por pares; acceso abierto con licencia CC BY 4.0"
+  },
+  "Article scientifique": {
+    "fr": "Article scientifique",
+    "en": "Scholarly article",
+    "ar": "مقال علمي",
+    "es": "Artículo científico"
+  },
+  "Article scientifique en accès ouvert CC BY 4.0; DOI 10.4000/antafr.5487": {
+    "fr": "Article scientifique en accès ouvert CC BY 4.0 ; DOI 10.4000/antafr.5487",
+    "en": "Scholarly article; open access under CC BY 4.0; DOI 10.4000/antafr.5487",
+    "ar": "مقال علمي متاح بنظام الوصول المفتوح وفق CC BY 4.0؛ DOI 10.4000/antafr.5487",
+    "es": "Artículo científico de acceso abierto con licencia CC BY 4.0; DOI 10.4000/antafr.5487"
+  },
+  "Article scientifique évalué par les pairs": {
+    "fr": "Article scientifique évalué par les pairs",
+    "en": "Peer-reviewed scholarly article",
+    "ar": "مقال علمي محكّم",
+    "es": "Artículo científico revisado por pares"
+  },
+  "Article scientifique évalué par les pairs; accès Persée": {
+    "fr": "Article scientifique évalué par les pairs ; accès Persée",
+    "en": "Peer-reviewed scholarly article; available on Persée",
+    "ar": "مقال علمي محكّم؛ متاح عبر منصة Persée",
+    "es": "Artículo científico revisado por pares; disponible en Persée"
+  },
+  "Article scientifique évalué par les pairs; dépôt institutionnel": {
+    "fr": "Article scientifique évalué par les pairs ; dépôt institutionnel",
+    "en": "Peer-reviewed scholarly article; institutional repository",
+    "ar": "مقال علمي محكّم؛ مستودع مؤسسي",
+    "es": "Artículo científico revisado por pares; repositorio institucional"
+  },
+  "Article scientifique évalué par les pairs; résumé indexé par PubMed": {
+    "fr": "Article scientifique évalué par les pairs ; résumé indexé par PubMed",
+    "en": "Peer-reviewed scholarly article; abstract indexed by PubMed",
+    "ar": "مقال علمي محكّم؛ ملخص مفهرس في PubMed",
+    "es": "Artículo científico revisado por pares; resumen indexado en PubMed"
+  },
+  "Article scientifique évalué par les pairs; texte intégral PMC": {
+    "fr": "Article scientifique évalué par les pairs ; texte intégral dans PMC",
+    "en": "Peer-reviewed scholarly article; full text in PMC",
+    "ar": "مقال علمي محكّم؛ النص الكامل متاح في PMC",
+    "es": "Artículo científico revisado por pares; texto completo en PMC"
+  },
+  "Article scientifique évalué par les pairs; texte intégral PubMed Central, CC BY-NC 4.0": {
+    "fr": "Article scientifique évalué par les pairs ; texte intégral dans PubMed Central, CC BY-NC 4.0",
+    "en": "Peer-reviewed scholarly article; full text in PubMed Central, CC BY-NC 4.0",
+    "ar": "مقال علمي محكّم؛ النص الكامل في PubMed Central وفق CC BY-NC 4.0",
+    "es": "Artículo científico revisado por pares; texto completo en PubMed Central, CC BY-NC 4.0"
+  },
+  "Article scientifique évalué par les pairs; texte intégral consulté en PDF ouvert": {
+    "fr": "Article scientifique évalué par les pairs ; texte intégral consulté en PDF ouvert",
+    "en": "Peer-reviewed scholarly article; full text read in an open PDF",
+    "ar": "مقال علمي محكّم؛ روجع نصه الكامل في ملف PDF مفتوح",
+    "es": "Artículo científico revisado por pares; texto completo consultado en PDF abierto"
+  },
+  "Article scientifique évalué par les pairs; texte intégral déposé par l’Université de Gand; DOI 10.1163/156852512X617588": {
+    "fr": "Article scientifique évalué par les pairs ; texte intégral déposé par l’Université de Gand ; DOI 10.1163/156852512X617588",
+    "en": "Peer-reviewed scholarly article; full text deposited by Ghent University; DOI 10.1163/156852512X617588",
+    "ar": "مقال علمي محكّم؛ النص الكامل مودع لدى جامعة غنت؛ DOI 10.1163/156852512X617588",
+    "es": "Artículo científico revisado por pares; texto completo depositado por la Universidad de Gante; DOI 10.1163/156852512X617588"
+  },
+  "Article scientifique; DOI 10.1017/S0068246200000039": {
+    "fr": "Article scientifique ; DOI 10.1017/S0068246200000039",
+    "en": "Scholarly article; DOI 10.1017/S0068246200000039",
+    "ar": "مقال علمي؛ DOI 10.1017/S0068246200000039",
+    "es": "Artículo científico; DOI 10.1017/S0068246200000039"
+  },
+  "Chapitre de synthèse universitaire; Cambridge University Press, texte numérisé consultable": {
+    "fr": "Chapitre de synthèse universitaire ; Cambridge University Press ; texte numérisé consultable",
+    "en": "Academic survey chapter; Cambridge University Press; digitized text available",
+    "ar": "فصل تركيبي أكاديمي؛ Cambridge University Press؛ النص الرقمي متاح للاطلاع",
+    "es": "Capítulo de síntesis académica; Cambridge University Press; texto digitalizado consultable"
+  },
+  "Chapitre universitaire": {
+    "fr": "Chapitre universitaire",
+    "en": "Academic book chapter",
+    "ar": "فصل في كتاب أكاديمي",
+    "es": "Capítulo académico"
+  },
+  "Chapitre universitaire évalué; Brill open access CC BY-NC-ND 4.0; DOI 10.1163/9789004525245_006": {
+    "fr": "Chapitre universitaire évalué ; accès ouvert Brill CC BY-NC-ND 4.0 ; DOI 10.1163/9789004525245_006",
+    "en": "Reviewed academic chapter; Brill open access under CC BY-NC-ND 4.0; DOI 10.1163/9789004525245_006",
+    "ar": "فصل أكاديمي محكّم؛ متاح عبر Brill وفق CC BY-NC-ND 4.0؛ DOI 10.1163/9789004525245_006",
+    "es": "Capítulo académico evaluado; acceso abierto en Brill con licencia CC BY-NC-ND 4.0; DOI 10.1163/9789004525245_006"
+  },
+  "Chapitre universitaire, Cambridge University Press; DOI 10.1017/CBO9781107295193.014": {
+    "fr": "Chapitre universitaire, Cambridge University Press ; DOI 10.1017/CBO9781107295193.014",
+    "en": "Academic book chapter, Cambridge University Press; DOI 10.1017/CBO9781107295193.014",
+    "ar": "فصل أكاديمي، Cambridge University Press؛ DOI 10.1017/CBO9781107295193.014",
+    "es": "Capítulo académico, Cambridge University Press; DOI 10.1017/CBO9781107295193.014"
+  },
+  "Chronique médiévale en traduction française; passage consulté dans une transcription en ligne secondaire, texte arabe non consulté": {
+    "fr": "Chronique médiévale en traduction française ; passage consulté dans une transcription secondaire en ligne ; texte arabe non consulté",
+    "en": "Medieval chronicle in French translation; passage read in a secondary online transcription; Arabic text not consulted",
+    "ar": "مصدر تاريخي وسيط بترجمة فرنسية؛ روجع مقطع في نقل إلكتروني ثانوي؛ لم يُراجع النص العربي",
+    "es": "Crónica medieval en traducción francesa; pasaje consultado en una transcripción secundaria en línea; texto árabe no consultado"
+  },
+  "Dictionnaire de référence": {
+    "fr": "Dictionnaire de référence",
+    "en": "Reference dictionary",
+    "ar": "معجم مرجعي",
+    "es": "Diccionario de referencia"
+  },
+  "Dictionnaire savant": {
+    "fr": "Dictionnaire savant",
+    "en": "Scholarly dictionary",
+    "ar": "معجم علمي متخصص",
+    "es": "Diccionario académico especializado"
+  },
+  "Documents diplomatiques transcrits": {
+    "fr": "Documents diplomatiques transcrits",
+    "en": "Transcribed diplomatic documents",
+    "ar": "وثائق دبلوماسية منقولة نصيًا",
+    "es": "Documentos diplomáticos transcritos"
+  },
+  "Encyclopédie biographique": {
+    "fr": "Encyclopédie biographique",
+    "en": "Biographical encyclopedia",
+    "ar": "موسوعة تراجم وسير",
+    "es": "Enciclopedia biográfica"
+  },
+  "Encyclopédie de référence": {
+    "fr": "Encyclopédie de référence",
+    "en": "Reference encyclopedia",
+    "ar": "موسوعة مرجعية",
+    "es": "Enciclopedia de referencia"
+  },
+  "Instrument de recherche archivistique institutionnel": {
+    "fr": "Instrument de recherche archivistique institutionnel",
+    "en": "Institutional archival finding aid",
+    "ar": "أداة بحث أرشيفية مؤسسية",
+    "es": "Instrumento institucional de descripción archivística"
+  },
+  "Monographie universitaire; aperçu éditeur consulté": {
+    "fr": "Monographie universitaire ; aperçu éditeur consulté",
+    "en": "Academic monograph; publisher preview consulted",
+    "ar": "دراسة أكاديمية؛ روجعت معاينة الناشر",
+    "es": "Monografía académica; vista previa editorial consultada"
+  },
+  "Notice biographique encyclopédique de référence": {
+    "fr": "Notice biographique encyclopédique de référence",
+    "en": "Reference encyclopedia biography",
+    "ar": "مدخل سيرة في موسوعة مرجعية",
+    "es": "Entrada biográfica en una enciclopedia de referencia"
+  },
+  "Notice patrimoniale institutionnelle": {
+    "fr": "Notice patrimoniale institutionnelle",
+    "en": "Institutional heritage record",
+    "ar": "بطاقة تراثية مؤسسية",
+    "es": "Ficha patrimonial institucional"
+  },
+  "Ouvrage de référence universitaire; métadonnées vérifiées et tableau consulté dans l’aperçu éditeur; chapitre complet sous accès restreint": {
+    "fr": "Ouvrage de référence universitaire ; métadonnées vérifiées et tableau consulté dans l’aperçu éditeur ; chapitre complet sous accès restreint",
+    "en": "Academic reference work; metadata checked and table viewed in publisher preview; full chapter restricted",
+    "ar": "مرجع أكاديمي؛ روجعت البيانات والجدول في معاينة الناشر؛ الفصل الكامل مقيّد الوصول",
+    "es": "Obra académica de referencia; metadatos comprobados y tabla consultada en la vista previa editorial; capítulo completo con acceso restringido"
+  },
+  "Revue de littérature archéologique; DOI 10.1146/annurev.anthro.28.1.51": {
+    "fr": "Revue de littérature archéologique ; DOI 10.1146/annurev.anthro.28.1.51",
+    "en": "Archaeological literature review; DOI 10.1146/annurev.anthro.28.1.51",
+    "ar": "مراجعة للأدبيات الأثرية؛ DOI 10.1146/annurev.anthro.28.1.51",
+    "es": "Revisión de la bibliografía arqueológica; DOI 10.1146/annurev.anthro.28.1.51"
+  },
+  "Texte antique en traduction anglaise": {
+    "fr": "Texte antique en traduction anglaise",
+    "en": "Ancient text in English translation",
+    "ar": "نص قديم بترجمة إنجليزية",
+    "es": "Texto antiguo en traducción inglesa"
+  },
+  "Texte antique en traduction universitaire en ligne": {
+    "fr": "Texte antique en traduction universitaire en ligne",
+    "en": "Ancient text in an online scholarly translation",
+    "ar": "نص قديم في ترجمة أكاديمية متاحة على الإنترنت",
+    "es": "Texto antiguo en traducción académica en línea"
+  },
+  "Texte constitutionnel officiel": {
+    "fr": "Texte constitutionnel officiel",
+    "en": "Official constitutional text",
+    "ar": "نص دستوري رسمي",
+    "es": "Texto constitucional oficial"
+  },
+  "Texte primaire transcrit et dossier universitaire": {
+    "fr": "Texte primaire transcrit et dossier universitaire",
+    "en": "Transcribed primary text and academic dossier",
+    "ar": "نص أولي منقول نصيًا وملف أكاديمي",
+    "es": "Texto primario transcrito y dossier académico"
+  },
+  "Thèse universitaire en accès ouvert": {
+    "fr": "Thèse universitaire en accès ouvert",
+    "en": "University thesis in open access",
+    "ar": "أطروحة جامعية متاحة بنظام الوصول المفتوح",
+    "es": "Tesis universitaria de acceso abierto"
+  },
+  "Thèse universitaire en accès ouvert; dépôt institutionnel": {
+    "fr": "Thèse universitaire en accès ouvert ; dépôt institutionnel",
+    "en": "University thesis in open access; institutional repository",
+    "ar": "أطروحة جامعية متاحة بنظام الوصول المفتوح؛ مستودع مؤسسي",
+    "es": "Tesis universitaria de acceso abierto; repositorio institucional"
+  },
+  "Chapitre universitaire dans un ouvrage collectif; sections pp. 268–270 et 284 consultées directement dans le PDF CSIC; consultation partielle": {
+    "fr": "Chapitre universitaire dans un ouvrage collectif ; consultation partielle du PDF CSIC",
+    "en": "Academic book chapter; partial consultation of the CSIC PDF",
+    "ar": "فصل أكاديمي في كتاب جماعي؛ روجع جزء من ملف المجلس الأعلى للبحوث العلمية",
+    "es": "Capítulo académico en obra colectiva; consulta parcial del PDF del CSIC"
+  }
+}

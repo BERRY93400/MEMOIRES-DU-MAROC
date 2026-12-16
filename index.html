@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172d3b">
+  <meta name="description" content="Une encyclopédie documentée, multilingue et accessible de l’histoire du Maroc.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/src/styles.css">
+  <title>Mémoires du Maroc — Encyclopédie historique</title>
+</head>
+<body>
+  <a class="skip-link" id="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="masthead">
+    <a class="brand" href="/" aria-label="Mémoires du Maroc, accueil">
+      <span class="brand-mark" aria-hidden="true">م</span>
+      <span class="brand-name">Mémoires <i>du</i> Maroc</span>
+    </a>
+    <div class="header-tools">
+      <label class="sr-only" for="language">Langue</label>
+      <select id="language" aria-label="Langue de l’interface">
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+        <option value="es">Español</option>
+      </select>
+      <button id="export" class="export-button" type="button" data-i18n="export">Exporter</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow" id="eyebrow" data-i18n="eyebrow">Une bibliothèque historique ouverte</p>
+        <h1 id="page-title">Lire l’histoire du Maroc, à travers les siècles.</h1>
+        <p class="intro-text" id="intro-text" data-i18n="intro">Des premières traces humaines au Maroc contemporain. Chaque notice est reliée à ses sources.</p>
+        <a class="hero-cta" href="#explorer"><span data-i18n="explore">Explorer les notices</span><span aria-hidden="true">↘</span></a>
+        <p class="hero-note" data-i18n="heroNote">Une première collection, vivante et soigneusement référencée.</p>
+      </div>
+      <figure class="hero-figure">
+        <img id="hero-image" src="/src/assets/volubilis.jpg" alt="Colonnes antiques du Capitole de Volubilis, au Maroc" data-i18n-alt="heroAlt" fetchpriority="high">
+        <figcaption><span data-i18n="heroCaption">Volubilis · Maroc antique</span><span><a href="https://commons.wikimedia.org/wiki/File:Volubilis,Morocco.jpg" target="_blank" rel="noopener noreferrer">Marcin Sochacki / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a></span></figcaption>
+      </figure>
+      <div class="hero-index" aria-hidden="true">01 <span>—</span> 04</div>
+    </section>
+
+    <section class="facts-strip" aria-label="Repères sur la collection">
+      <div class="fact"><strong id="stats-notices">36</strong><span data-i18n="factNotices">notices documentées</span></div>
+      <div class="fact"><strong id="stats-sources">51</strong><span data-i18n="factSources">références</span></div>
+      <div class="fact"><strong>04</strong><span data-i18n="factLanguages">langues</span></div>
+      <div class="facts-note" data-i18n="factNote">Les notices sont un point de départ, pas un inventaire exhaustif.</div>
+    </section>
+
+    <section class="search-section" id="explorer" aria-labelledby="search-heading">
+      <div class="search-intro">
+        <p class="eyebrow" data-i18n="searchEyebrow">Parcourir la collection</p>
+        <h2 id="search-heading" data-i18n="searchHeading">Une histoire, plusieurs portes d’entrée.</h2>
+      </div>
+      <label class="sr-only" id="search-label" for="search" data-i18n="searchLabel">Rechercher dans l’encyclopédie</label>
+      <div class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" autocomplete="off" placeholder="Rechercher une personne, une ville, une période…"><kbd>/</kbd></div>
+      <div class="filter-row">
+        <label><span class="sr-only" id="period-label" data-i18n="period">Période</span><select id="period-filter"><option value="all">Toutes les périodes</option></select></label>
+        <label><span class="sr-only" id="category-label" data-i18n="category">Thème</span><select id="category-filter"><option value="all">Tous les thèmes</option></select></label>
+        <button id="clear-filters" class="clear-button" type="button" data-i18n="clear">Effacer les filtres</button>
+      </div>
+    </section>
+
+    <section class="collection-section" aria-label="Notices historiques">
+      <div class="collection-topline">
+        <p class="eyebrow" data-i18n="collectionEyebrow">L’encyclopédie</p>
+        <nav class="view-tabs" id="view-tabs" aria-label="Navigation principale" role="tablist">
+          <button class="tab active" type="button" data-view="browse" role="tab" aria-selected="true"><span class="tab-label">Parcourir</span></button>
+          <button class="tab" type="button" data-view="timeline" role="tab" aria-selected="false"><span class="tab-label">Chronologie</span></button>
+          <button class="tab" type="button" data-view="favorites" role="tab" aria-selected="false"><span class="tab-label">Favoris</span><span class="tab-count" id="favorite-count">0</span></button>
+        </nav>
+      </div>
+
+      <div class="content-layout">
+        <aside class="side-rail">
+          <div class="rail-heading"><span class="eyebrow" id="rail-heading" data-i18n="landmarks">Repères</span><span class="rail-rule"></span></div>
+          <div id="period-list" class="period-list"></div>
+          <section class="recent-block">
+            <h2 id="recent-title" data-i18n="recent">Consultées récemment</h2>
+            <div id="recent-list"></div>
+          </section>
+          <p class="offline-note"><span class="online-dot" aria-hidden="true"></span><span id="offline-label" data-i18n="offline">Disponible hors ligne après la première visite</span></p>
+        </aside>
+
+        <section class="results-column" aria-live="polite" aria-busy="false">
+          <div class="section-heading">
+            <div><p class="eyebrow" id="section-kicker">Explorer les notices</p><h2 id="section-title">Toutes les périodes</h2></div>
+            <span id="result-count" class="result-count"></span>
+          </div>
+          <div id="results" class="entry-list"></div>
+          <div id="empty-state" class="empty-state" hidden></div>
+        </section>
+
+        <aside id="detail-panel" class="detail-panel" aria-label="Notice sélectionnée" hidden></aside>
+      </div>
+    </section>
+
+    <nav class="brand-univers" aria-label="Univers"><a href="#explorer">Encyclopédie</a><a href="#collections">Pins & collections</a><a href="#textiles">Vêtements & accessoires</a><a href="#women">Mémoires du Maroc Femme</a><a href="#audiences">Autres publics</a></nav>
+    <section id="collections" class="store-section"><header class="store-hero"><div><p id="store-kicker"></p><h2 id="store-title"></h2><p id="store-intro"></p><p id="store-concept" class="store-status"></p><p id="store-disclaimer" class="store-note"></p></div><img id="store-concept-image" src="/manus-storage/public/async-images/JKNoFJZTz2HvsYoQT4Yqjk/image-1.webp" alt="" loading="lazy"></header><label class="store-search-label" for="store-search"><span id="store-search-label" class="sr-only"></span><input id="store-search" type="search" autocomplete="off"></label><nav id="store-categories"></nav><p id="store-wish-count"></p><label class="phone-family-label" id="phone-family-label" for="phone-family"></label><select id="phone-family"><option value=""></option><option value="iphone"></option><option value="galaxy"></option><option value="android"></option></select><p id="phone-compatibility-note"></p><div id="store-grid" class="store-grid"></div><section class="store-selection"><h3 id="store-selection-title"></h3><div id="store-selection"></div><p id="store-buy-disabled"></p></section><p id="store-legal-note"></p></section>
+    <section id="textiles" class="textile-section"><header><p class="eyebrow">COLLECTIONS TEXTILES</p><h2 id="textile-title"></h2><p id="textile-tagline"></p><p id="textile-intro"></p></header><input id="textile-search" type="search"><nav id="textile-filters"></nav><div id="textile-grid" class="textile-grid"></div><div id="textile-detail" hidden role="dialog" aria-modal="true"></div></section>
+
+<section id="women" class="women-section"><header><p class="eyebrow">COLLECTION FÉMININE</p><h2 id="women-title"></h2><p id="women-tag"></p><p id="women-desc"></p><p id="women-styles"></p><p id="women-care" class="store-note"></p></header><nav id="women-filters" class="women-filters"></nav><div id="women-grid" class="women-grid"></div><div id="women-detail" hidden role="dialog" aria-modal="true"></div></section>
+    <section id="audiences" class="audiences-section"><header><p class="eyebrow">COLLECTIONS PAR PUBLIC</p><h2 id="audience-title"></h2><p id="audience-intro"></p></header><label id="audience-search-label" for="audience-search" class="sr-only"></label><input id="audience-search" type="search"><nav id="audience-filter"></nav><div id="audience-grid" class="audience-grid"></div><div id="audience-detail" hidden role="dialog" aria-modal="true"></div></section>
+  </main>
+
+  <section class="store-contact" aria-labelledby="store-contact-title"><h2 id="store-contact-title"></h2><a id="store-contact-link" hidden></a><p id="store-contact-pending" aria-live="polite"></p></section>
+  <footer class="site-footer">
+    <a class="footer-brand" href="#main">Mémoires <i>du</i> Maroc <span aria-hidden="true">↑</span></a>
+    <p id="footer-note" data-i18n="footer">Un projet éditorial en cours — les notices et leurs limites sont documentées.</p>
+    <a href="/SOURCES.md" id="sources-link" data-i18n="sourceLink">Voir les sources</a>
+  </footer>
+  <script type="module" src="/src/app.js"></script><script type="module" src="/src/store.js"></script><script type="module" src="/src/textiles.js"></script><script type="module" src="/src/womens.js"></script><script type="module" src="/src/audiences.js"></script>
+</body>
+</html>
