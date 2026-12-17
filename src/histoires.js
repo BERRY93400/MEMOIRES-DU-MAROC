@@ -15,13 +15,27 @@ export const HISTOIRES = [
       { src: 'src/assets/histoires/fes-03.jpg', date: '1916-10', alt: { fr: 'Cérémonie de remise des présents au sultan Moulay Youssef par les chefs des tribus, Fès, octobre 1916', en: 'Ceremony of tribal chiefs presenting gifts to Sultan Moulay Youssef, Fez, October 1916' }, credit: "Commandant Laribe, Médiathèque de l'architecture et du patrimoine, via Wikimedia Commons — Licence Ouverte 1.0 / CC BY-SA 4.0 (AP62T066589)" },
     ],
   },
+  {
+    jour: 2,
+    lieu: { fr: 'Chefchaouen', en: 'Chefchaouen' },
+    titre: {
+      fr: 'Chefchaouen, la ville bleue du Rif : une forteresse devenue refuge',
+      en: 'Chefchaouen, the Blue City of the Rif: A Fortress That Became a Refuge',
+    },
+    fichier: 'histoires/02-chefchaouen.md',
+    photos: [
+      { src: 'src/assets/histoires/chefchaouen-01.jpg', alt: { fr: 'Porte en bois bleue entrouverte dans une arche bleue, médina de Chefchaouen', en: 'Half-open blue wooden door in a blue archway, Chefchaouen medina' }, credit: 'Oumaima Ben Chebtit oumi, via Wikimedia Commons — CC0' },
+      { src: 'src/assets/histoires/chefchaouen-02.jpg', alt: { fr: 'Ruelle bleue et blanche de Chefchaouen (plaque « Calle Ibn Tofail »), un passant en djellaba de dos', en: 'Blue-and-white alley in Chefchaouen ("Calle Ibn Tofail" sign), a passer-by in a djellaba seen from behind' }, credit: 'Lin Wen Hung, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'src/assets/histoires/chefchaouen-03.jpg', alt: { fr: 'Ruelle en escalier bleue de Chefchaouen, entre murs bleu clair et indigo', en: 'Blue stepped alley in Chefchaouen, between pale-blue and indigo walls' }, credit: 'Adrian Farwell, via Wikimedia Commons — CC BY 3.0' },
+    ],
+  },
 ];
 
 const UI = {
-  fr: { kicker: 'LE MAROC, UNE HISTOIRE PAR JOUR', devise: '« Chaque ville a une histoire. Chaque village a une mémoire. Chaque tradition raconte le Maroc. »', jour: 'Jour', photos: 'Photographies anciennes libres de droits', lire: "Lire l'histoire complète", sources: 'Sources citées dans l’article complet.' },
-  en: { kicker: 'MOROCCO, ONE STORY A DAY', devise: '“Every city has a story. Every village has a memory. Every tradition tells Morocco.”', jour: 'Day', photos: 'Rights-free historic photographs', lire: 'Read the full story', sources: 'Sources cited in the full article.' },
-  ar: { kicker: 'المغرب، قصة كل يوم', devise: '«لكل مدينة قصة. ولكل قرية ذاكرة. وكل تقليد يروي المغرب.»', jour: 'اليوم', photos: 'صور قديمة حرة الحقوق', lire: "Lire l'histoire complète (FR/EN)", sources: 'Sources citées dans l’article complet.' },
-  es: { kicker: 'MARRUECOS, UNA HISTORIA AL DÍA', devise: '«Cada ciudad tiene una historia. Cada pueblo tiene una memoria. Cada tradición cuenta Marruecos.»', jour: 'Día', photos: 'Fotografías antiguas libres de derechos', lire: 'Leer la historia completa (FR/EN)', sources: 'Fuentes citadas en el artículo completo.' },
+  fr: { kicker: 'LE MAROC, UNE HISTOIRE PAR JOUR', devise: '« Chaque ville a une histoire. Chaque village a une mémoire. Chaque tradition raconte le Maroc. »', jour: 'Jour', photos: 'Photographies libres de droits', lire: "Lire l'histoire complète", sources: 'Sources citées dans l’article complet.' },
+  en: { kicker: 'MOROCCO, ONE STORY A DAY', devise: '“Every city has a story. Every village has a memory. Every tradition tells Morocco.”', jour: 'Day', photos: 'Rights-free photographs', lire: 'Read the full story', sources: 'Sources cited in the full article.' },
+  ar: { kicker: 'المغرب، قصة كل يوم', devise: '«لكل مدينة قصة. ولكل قرية ذاكرة. وكل تقليد يروي المغرب.»', jour: 'اليوم', photos: 'صور حرة الحقوق', lire: "Lire l'histoire complète (FR/EN)", sources: 'Sources citées dans l’article complet.' },
+  es: { kicker: 'MARRUECOS, UNA HISTORIA AL DÍA', devise: '«Cada ciudad tiene una historia. Cada pueblo tiene una memoria. Cada tradición cuenta Marruecos.»', jour: 'Día', photos: 'Fotografías libres de derechos', lire: 'Leer la historia completa (FR/EN)', sources: 'Fuentes citadas en el artículo completo.' },
 };
 
 function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
