@@ -104,15 +104,31 @@ export const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', 
 // de sa collection, toujours étiqueté « produit en préparation ».
 export const PRODUCT_VISUALS = {
   'fem-caftan': 'src/assets/vip/fem-caftan.webp', 'fem-foulard': 'src/assets/vip/fem-foulard.webp',
-  'hom-djellaba': 'src/assets/vip/hom-djellaba.webp', 'hom-babouches': 'src/assets/vip/hom-babouches.webp',
-  'enf-peluche': 'src/assets/vip/enf-peluche.webp', 'ado-hoodie': 'src/assets/vip/ado-hoodie.webp',
-  'fam-coffret': 'src/assets/vip/fam-coffret.webp', 'uni-tote': 'src/assets/vip/uni-tote.webp',
+  'fem-bijou': 'src/assets/vip/fem-bijou.webp', 'fem-robe': 'src/assets/vip/fem-robe.webp',
+  'hom-djellaba': 'src/assets/vip/hom-djellaba.webp', 'hom-chemise': 'src/assets/vip/hom-chemise.webp',
+  'hom-babouches': 'src/assets/vip/hom-babouches.webp', 'hom-casquette': 'src/assets/vip/hom-casquette.webp',
+  'enf-tee': 'src/assets/vip/enf-tee.webp', 'enf-livre': 'src/assets/vip/enf-livre.webp',
+  'enf-peluche': 'src/assets/vip/enf-peluche.webp', 'enf-sac': 'src/assets/vip/enf-sac.webp',
+  'ado-hoodie': 'src/assets/vip/ado-hoodie.webp', 'ado-coque': 'src/assets/vip/ado-coque.webp',
+  'ado-stickers': 'src/assets/vip/ado-stickers.webp', 'ado-casquette': 'src/assets/vip/ado-casquette.webp',
+  'fam-coffret': 'src/assets/vip/fam-coffret.webp', 'fam-duo': 'src/assets/vip/fam-duo.webp',
+  'fam-jeu': 'src/assets/vip/fam-jeu.webp', 'fam-album': 'src/assets/vip/fam-album.webp',
+  'uni-tote': 'src/assets/vip/uni-tote.webp', 'uni-tee': 'src/assets/vip/uni-tee.webp',
+  'uni-mug': 'src/assets/vip/uni-mug.webp', 'uni-carnet': 'src/assets/vip/uni-carnet.webp',
   'mai-lanterne': 'src/assets/vip/mai-lanterne.webp', 'mai-coussin': 'src/assets/vip/mai-coussin.webp',
+  'mai-tapis': 'src/assets/vip/mai-tapis.webp', 'mai-theiere': 'src/assets/vip/mai-theiere.webp',
   'art-poterie': 'src/assets/vip/art-poterie.webp', 'art-zellige': 'src/assets/vip/art-zellige.webp',
+  'art-tissage': 'src/assets/vip/art-tissage.webp', 'art-bois': 'src/assets/vip/art-bois.webp',
   'mar-sac-main': 'src/assets/vip/mar-sac-main.webp', 'mar-bandouliere': 'src/assets/vip/mar-bandouliere.webp',
   'mar-pochette': 'src/assets/vip/mar-pochette.webp', 'mar-portefeuille': 'src/assets/vip/mar-portefeuille.webp',
   'mar-porte-cartes': 'src/assets/vip/mar-porte-cartes.webp', 'mar-ceinture': 'src/assets/vip/mar-ceinture.webp',
 };
+export const HERO_VISUAL = 'src/assets/vip/hero-vip.webp';
+export const UNIVERS_VISUALS = [
+  { id: 'medina', img: 'src/assets/vip/univers-medina.webp', name: { fr: 'Médinas & portes traditionnelles', en: 'Medinas & traditional doors', ar: 'المدن القديمة والأبواب التقليدية', es: 'Medinas y puertas tradicionales' } },
+  { id: 'riad', img: 'src/assets/vip/univers-riad.webp', name: { fr: 'Riads & zellige de Fès', en: 'Riads & Fes zellige', ar: 'الرياض وزليج فاس', es: 'Riads y zellige de Fez' } },
+  { id: 'streetwear', img: 'src/assets/vip/uni-polo.webp', name: { fr: 'Mode moderne & streetwear', en: 'Modern fashion & streetwear', ar: 'الموضة العصرية والستريت وير', es: 'Moda moderna y streetwear' } },
+];
 export const COLLECTION_VISUALS = {
   femmes: 'src/assets/vip/fem-caftan.webp', hommes: 'src/assets/vip/hom-djellaba.webp',
   enfants: 'src/assets/vip/enf-peluche.webp', adolescents: 'src/assets/vip/ado-hoodie.webp',

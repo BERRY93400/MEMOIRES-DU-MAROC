@@ -335,3 +335,10 @@ body[dir="rtl"] .search-box kbd { direction: ltr; }
 #vip-status{font-weight:700;color:#14563f}
 .b-visual-label{font-size:12px;color:var(--ink-soft);font-style:italic}
 @media (max-width:760px){.vip-section{padding:40px 18px}.vip-hero{grid-template-columns:1fr}.vip-figure img{aspect-ratio:4/3}.vip-fields{grid-template-columns:1fr}.vip-collections{grid-template-columns:1fr 1fr}.vip-form{padding:20px}}
+
+.vip-figure img{aspect-ratio:16/10}
+.vip-univers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:36px 0 0}
+.vip-univers-card{margin:0;border:1px solid rgba(216,179,106,.35);border-radius:6px;overflow:hidden;background:rgba(255,255,255,.06)}
+.vip-univers-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.vip-univers-card figcaption{display:flex;flex-direction:column;gap:4px;padding:12px;color:#fff8ea}
+.vip-univers-card small{color:#d8c9a3;font-size:11px}

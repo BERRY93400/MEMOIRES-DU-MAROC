@@ -9,8 +9,8 @@ test('VIP : 9 collections ont un visuel de présentation existant', () => {
     assert.ok(fs.existsSync(new URL('../' + COLLECTION_VISUALS[c.id], import.meta.url)), COLLECTION_VISUALS[c.id]);
   }
 });
-test('VIP : 18 visuels produits dédiés, maroquinerie complète, fichiers présents', () => {
-  assert.equal(Object.keys(PRODUCT_VISUALS).length, 18);
+test('VIP : 38 visuels produits dédiés, maroquinerie complète, fichiers présents', () => {
+  assert.equal(Object.keys(PRODUCT_VISUALS).length, 38);
   for (const p of PRODUCTS.filter((v) => v.collection === 'maroquinerie'))
     assert.ok(PRODUCT_VISUALS[p.id], p.id);
   for (const path of Object.values(PRODUCT_VISUALS)) {
@@ -50,7 +50,7 @@ test('VIP : sanitize + statistiques de demande + CSV', () => {
 });
 test('VIP : interface — section, formulaire, mentions 4 langues, aucun faux commerce', () => {
   const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-  for (const needle of ['id="vip"', 'id="vip-form"', 'id="vip-consent"', 'id="vip-wanted-list"', 'id="admin-vip-csv"', 'src/assets/vip/mar-sac-main.webp'])
+  for (const needle of ['id="vip"', 'id="vip-form"', 'id="vip-consent"', 'id="vip-wanted-list"', 'id="admin-vip-csv"', 'src/assets/vip/hero-vip.webp'])
     assert.ok(html.includes(needle), needle);
   const js = fs.readFileSync(new URL('../src/boutique.js', import.meta.url), 'utf8');
   for (const needle of ['Collection en préparation — disponibilité prévisionnelle sous 2 mois, à confirmer',
