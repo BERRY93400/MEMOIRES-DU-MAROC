@@ -11,6 +11,156 @@ export const CATEGORIES = {
 
 export const ARTICLES = [
   {
+    "id": "maroc-2030-quotas-fifa",
+    "rubrique": "maroc2030",
+    "categorie": "sport",
+    "publie": "2026-12-17",
+    "maj": "2026-12-17",
+    "fichier": "actualites/maroc-2030-quotas-fifa.md",
+    "image": {
+      "src": "src/assets/vip/hero-vip.webp",
+      "alt": {
+        "fr": "Visuel VIP Marocain — le Maroc accueille le monde",
+        "en": "VIP Marocain visual — Morocco welcomes the world"
+      },
+      "credit": "Visuel de présentation VIP Marocain (illustration)"
+    },
+    "titre": {
+      "fr": "Mondial 2030 : la FIFA confirme la qualification du Maroc et les quotas par continent",
+      "en": "2030 World Cup: FIFA confirms Morocco's qualification and continental quotas"
+    },
+    "resume": {
+      "fr": "Le 16 décembre 2026 à Doha, le Conseil de la FIFA a confirmé la qualification automatique du Maroc et fixé les places : neuf directes pour l'Afrique, dont le Maroc, plus deux au barrage — jusqu'à onze équipes africaines possibles.",
+      "en": "On 16 December 2026 in Doha, the FIFA Council confirmed Morocco's automatic qualification and set the quotas: nine direct places for Africa including Morocco, plus two play-off places — up to eleven African teams possible."
+    },
+    "corps": {
+      "fr": [
+        "Le 16 décembre 2026, à Doha, le Conseil de la FIFA a approuvé le règlement des qualifications de la Coupe du monde 2030 et la répartition des places. Le Maroc, coorganisateur avec l'Espagne et le Portugal, est automatiquement qualifié, comme l'Argentine, le Paraguay et l'Uruguay, hôtes des matches du centenaire.",
+        "L'Afrique obtient neuf places directes, dont celle du Maroc, plus deux places au barrage intercontinental : jusqu'à onze sélections africaines pourraient donc participer au tournoi de 48 équipes. L'Europe reçoit seize places directes dont l'Espagne et le Portugal, l'Asie huit, l'Amérique du Nord et centrale six, l'Amérique du Sud six dont ses trois hôtes, et l'Océanie une, soit 46 places directes. Huit équipes disputeront le barrage centralisé en mars 2030 pour les deux dernières places.",
+        "Autre décision : le classement mondial FIFA remplacera le tirage au sort comme dernier critère de départage dans les groupes de qualification. En revanche, la FIFA n'a toujours annoncé ni la liste définitive des stades et des villes, ni le stade de la finale : VIP Marocain distingue le confirmé de l'en attente et n'annoncera rien avant la FIFA."
+      ],
+      "en": [
+        "On 16 December 2026 in Doha, the FIFA Council approved the 2030 World Cup qualification regulations and the allocation of places. Morocco, co-host with Spain and Portugal, qualifies automatically, as do Argentina, Paraguay and Uruguay, hosts of the centenary matches.",
+        "Africa receives nine direct places, including Morocco's, plus two intercontinental play-off places: up to eleven African teams could therefore take part in the 48-team tournament. Europe receives sixteen direct places including Spain and Portugal, Asia eight, North and Central America six, South America six including its three hosts, and Oceania one — 46 direct places in total. Eight teams will contest the centralised play-off in March 2030 for the last two places.",
+        "Another decision: the FIFA World Ranking will replace the drawing of lots as the final tiebreaker in qualifying groups. FIFA has still not announced the final list of stadiums and cities, nor the final venue: VIP Marocain separates what is confirmed from what is pending and will announce nothing before FIFA does."
+      ]
+    },
+    "sources": [
+      {
+        "titre": "FIGC — Qualification rules for 2030 World Cup confirmed (16/12/2026)",
+        "url": "https://www.figc.it/en/national-teams/news/qualification-rules-for-2030-world-cup-confirmed-vrg0cds4"
+      },
+      {
+        "titre": "USA Today — FIFA confirms continental quotas for 48-team 2030 World Cup (16/12/2026)",
+        "url": "https://www.usatoday.com/story/sports/soccer/worldcup/2026/12/16/fifa-48-team-format-2030-mens-world-cup/93261516007/"
+      }
+    ],
+    "associes": [
+      "maroc-2030-hotes-confirmes",
+      "maroc-2030-stades"
+    ]
+  },
+  {
+    "id": "romans-marocains-booker-arabe-2027",
+    "rubrique": "actualites",
+    "categorie": "culture",
+    "publie": "2026-12-17",
+    "maj": "2026-12-17",
+    "fichier": "actualites/romans-marocains-booker-arabe-2027.md",
+    "image": {
+      "src": "src/assets/vip/enf-livre.webp",
+      "alt": {
+        "fr": "Livre marocain — visuel de présentation",
+        "en": "Moroccan book — presentation visual"
+      },
+      "credit": "Visuel de présentation VIP Marocain (illustration)"
+    },
+    "titre": {
+      "fr": "Deux romans marocains dans la liste longue du Prix international de la fiction arabe 2027",
+      "en": "Two Moroccan novels on the 2027 International Prize for Arabic Fiction longlist"
+    },
+    "resume": {
+      "fr": "« Archive de l'ombre noire » de Tareq Bakari et « Comédie » de Youssef Fadel figurent parmi les seize romans de la liste longue 2027 du « Booker arabe », dévoilée le 15 décembre 2026.",
+      "en": "“Archive of the Black Shadow” by Tareq Bakari and “Comedy” by Youssef Fadel are among the sixteen novels on the 2027 “Arabic Booker” longlist, revealed on 15 December 2026."
+    },
+    "corps": {
+      "fr": [
+        "Le 15 décembre 2026, le Prix international de la fiction arabe (IPAF), souvent surnommé « Booker arabe », a dévoilé la liste longue de son édition 2027 : seize romans choisis parmi 141 candidatures. Deux sont marocains : « Archive de l'ombre noire » de Tareq Bakari, paru chez Dar al-Adab, et « Comédie » de Youssef Fadel, publié par Al-Mutawassit.",
+        "Les deux auteurs connaissent déjà le prix : Tareq Bakari avait atteint la liste courte en 2016, Youssef Fadel en 2014, avant une nouvelle présence en liste longue en 2021. Le jury de cinq membres est présidé par le romancier et universitaire algérien Waciny Laredj.",
+        "La liste courte de six titres sera annoncée le 4 février 2027 à Bagdad, et le roman lauréat le 15 avril 2027 à Abou Dhabi. Le prix, doté de 50 000 dollars, est parrainé par le Centre de la langue arabe d'Abou Dhabi et fête sa vingtième édition. VIP Marocain suivra le parcours des deux romans marocains."
+      ],
+      "en": [
+        "On 15 December 2026, the International Prize for Arabic Fiction (IPAF), often called the “Arabic Booker”, revealed the longlist for its 2027 edition: sixteen novels chosen from 141 submissions. Two are Moroccan: “Archive of the Black Shadow” by Tareq Bakari, published by Dar al-Adab, and “Comedy” by Youssef Fadel, published by Al-Mutawassit.",
+        "Both authors know the prize well: Tareq Bakari was shortlisted in 2016, Youssef Fadel in 2014 and longlisted again in 2021. The five-member jury is chaired by Algerian novelist and academic Waciny Laredj.",
+        "The six-title shortlist will be announced on 4 February 2027 in Baghdad, and the winning novel on 15 April 2027 in Abu Dhabi. The prize, worth 50,000 dollars, is sponsored by the Abu Dhabi Arabic Language Centre and celebrates its twentieth edition. VIP Marocain will follow both Moroccan novels."
+      ]
+    },
+    "sources": [
+      {
+        "titre": "IPAF (officiel) — 2027 longlist and judges (15/12/2026)",
+        "url": "https://en.arabicfiction.org/features-and-updates/international-prize-arabic-fiction-announces-2027-longlist-and-judges"
+      },
+      {
+        "titre": "Publishing Perspectives — IPAF Announces 2027 Longlist (12/2026)",
+        "url": "https://publishingperspectives.com/2026/12/international-prize-for-arabic-fiction-announces-2027-longlist/"
+      }
+    ],
+    "associes": [
+      "fes-jour-1",
+      "caftan-unesco-2025"
+    ]
+  },
+  {
+    "id": "art-rupestre-rif-occidental",
+    "rubrique": "actualites",
+    "categorie": "patrimoine",
+    "publie": "2026-12-17",
+    "maj": "2026-12-17",
+    "fichier": "actualites/art-rupestre-rif-occidental.md",
+    "image": {
+      "src": "src/assets/volubilis.jpg",
+      "alt": {
+        "fr": "Colonnes du Capitole de Volubilis, Maroc",
+        "en": "Capitol columns of Volubilis, Morocco"
+      },
+      "credit": "Wikimedia Commons — Volubilis, Morocco (photo d'illustration du patrimoine marocain, pas du Rif)"
+    },
+    "titre": {
+      "fr": "Art rupestre du Rif occidental : 24 sites inédits documentés, des centaines peut-être à découvrir",
+      "en": "Western Rif rock art: 24 previously unrecorded sites documented, hundreds more may await discovery"
+    },
+    "resume": {
+      "fr": "Une étude maroco-espagnole rapportée le 15 décembre 2026 documente 24 sites d'art rupestre inédits dans le Rif occidental ; les abris peints connus de la péninsule de Tanger passent de 1 à 17.",
+      "en": "A Moroccan-Spanish study reported on 15 December 2026 documents 24 previously unrecorded rock art sites in the western Rif; known painted shelters on the Tangier Peninsula rise from 1 to 17."
+    },
+    "corps": {
+      "fr": [
+        "Une étude maroco-espagnole publiée dans la revue African Archaeological Review, rapportée le 15 décembre 2026, a documenté 24 sites d'art rupestre jamais enregistrés par la science dans les montagnes du Rif occidental. Avant ces prospections, un seul abri peint était connu dans la péninsule de Tanger : la grotte Sinar 1. Le nombre d'abris peints documentés passe ainsi à 17.",
+        "Les chercheurs Hamza Benatia, Jorge Onrubia Pintado et Youssef Boukbout estiment que des centaines d'abris ornés pourraient encore exister dans la région. Il s'agit d'une hypothèse fondée sur les résultats de terrain, pas d'un comptage établi : VIP Marocain la présente comme telle.",
+        "Les similitudes entre ces peintures et celles du sud de la péninsule ibérique renforcent l'idée d'échanges anciens entre les deux rives du détroit de Gibraltar. Documenter et protéger ces sites fragiles avant de les ouvrir au tourisme culturel sera l'enjeu des prochaines années."
+      ],
+      "en": [
+        "A Moroccan-Spanish study published in the journal African Archaeological Review, reported on 15 December 2026, documented 24 rock art sites never previously recorded by science in the western Rif mountains. Before this fieldwork, only one painted shelter was known on the Tangier Peninsula: the Sinar 1 cave. The number of documented painted shelters now stands at 17.",
+        "Researchers Hamza Benatia, Jorge Onrubia Pintado and Youssef Boukbout suggest that hundreds of decorated shelters may still exist in the region. This is a hypothesis based on field results, not an established count, and VIP Marocain presents it as such.",
+        "Similarities between these paintings and those of southern Iberia strengthen the idea of ancient exchanges across the Strait of Gibraltar. Documenting and protecting these fragile sites before opening them to cultural tourism will be the challenge of the coming years."
+      ]
+    },
+    "sources": [
+      {
+        "titre": "Boughaz Pulse — Western Rif rock art shelters (15/12/2026)",
+        "url": "https://boughazpulse.com/en/news/western-rif-mountains-may-hold-hundreds-of-undocumented-rock-bd5462c1"
+      },
+      {
+        "titre": "African Archaeological Review — étude citée (Benatia, Onrubia Pintado, Boukbout)",
+        "url": "https://boughazpulse.com/en/news/western-rif-mountains-may-hold-hundreds-of-undocumented-rock-bd5462c1"
+      }
+    ],
+    "associes": [
+      "fes-jour-1",
+      "zellige-art-eternel"
+    ]
+  },
+  {
     id: 'caftan-unesco-2025', rubrique: 'actualites', categorie: 'patrimoine',
     publie: '2026-12-17', maj: '2026-12-17', fichier: 'actualites/caftan-unesco-2025.md',
     image: { src: 'src/assets/vip/fem-caftan.webp', alt: { fr: 'Caftan marocain brodé — visuel de présentation', en: 'Embroidered Moroccan caftan — presentation visual' }, credit: 'Visuel de présentation VIP Marocain (illustration, pas une photographie d’archive)' },
@@ -69,12 +219,12 @@ export const ARTICLES = [
       fr: [
         'Le zellige est une mosaïque de carreaux de terre cuite émaillée, taillés un à un par le maâlem selon des motifs géométriques transmis depuis des générations. Honnêteté documentaire : l’origine fassie au Xe siècle relève de la tradition ; les exemples marocains datés les plus anciens remontent au XIIe siècle, époque de la Koutoubia de Marrakech, avant l’âge d’or des médersas mérinides de Fès.',
         'Fès reste la capitale du zellige, avec son label « Zellige de Fès », mais Meknès, Marrakech et Tétouan portent aussi leurs écoles. Les significations symboliques des motifs sont rarement documentées par des sources primaires : VIP Marocain ne les inventera pas.',
-        'Aujourd’hui, le zellige vit une seconde jeunesse dans l’architecture contemporaine, les hôtels et le design d’intérieur, au Maroc comme à l’international. Notre collection documentaire suit cette transmission, de l’atelier du maâlem aux projets des architectes.',
+        'Actualité de décembre 2026 : le Maroc prépare pour 2027 une candidature UNESCO consacrée à « l’art du zellige de Fès et de Tétouan », projet lancé le 14 novembre 2025 et confirmé par le ministre délégué à l’Artisanat le 7 décembre 2026 devant la Chambre des représentants. À ce stade, il s’agit d’un projet : aucune inscription marocaine n’est encore acquise, et VIP Marocain ne l’annoncera pas avant l’UNESCO.',
       ],
       en: [
         'Zellige is a mosaic of glazed terracotta tiles, cut one by one by the maâlem following geometric patterns handed down for generations. Documentary honesty: a 10th-century Fez origin belongs to tradition; the oldest dated Moroccan examples go back to the 12th century, the era of Marrakech’s Koutoubia, before the golden age of Fez’s Marinid madrasas.',
         'Fez remains the capital of zellige, with its “Zellige de Fès” label, but Meknes, Marrakech and Tetouan also carry their own schools. Symbolic meanings of the patterns are rarely documented by primary sources: VIP Marocain will not invent them.',
-        'Today zellige enjoys a second youth in contemporary architecture, hotels and interior design, in Morocco and worldwide. Our documentary collection follows this transmission, from the maâlem’s workshop to architects’ projects.',
+        'December 2026 news: Morocco is preparing a 2027 UNESCO nomination devoted to “the art of zellige of Fez and Tetouan”, a project launched on 14 November 2025 and confirmed by the minister delegate for crafts on 7 December 2026 before the House of Representatives. At this stage it remains a project: no Moroccan inscription is secured yet, and VIP Marocain will not announce one before UNESCO does.',
       ],
     },
     sources: [
@@ -93,19 +243,19 @@ export const ARTICLES = [
       fr: [
         'C’est confirmé par la FIFA : le Congrès extraordinaire du 11 décembre 2024 a désigné par acclamation l’Espagne, le Maroc et le Portugal comme hôtes de la Coupe du Monde 2030. La première édition avait eu lieu en 1930 en Uruguay : pour le centenaire, trois matches de célébration se joueront en Uruguay (Estadio Centenario de Montevideo), en Argentine et au Paraguay. Les six nations sont automatiquement qualifiées.',
         'La candidature conjointe, proposée par la CAF et l’UEFA, était la candidature unique retenue par le Conseil de la FIFA le 4 octobre 2023. Le tournoi réunira 48 équipes.',
-        'Ce qui n’est pas encore décidé, et que VIP Marocain n’annoncera pas avant la FIFA : la liste définitive des stades et des villes, le stade de la finale, le calendrier et la billetterie. Notre rubrique Maroc 2030 distingue systématiquement le confirmé, le proposé et l’en attente.',
+        'Mise à jour du 17 décembre 2026 : le 16 décembre à Doha, le Conseil de la FIFA a confirmé la qualification automatique des six hôtes et fixé les quotas — neuf places directes pour l’Afrique dont le Maroc, plus deux au barrage de mars 2030 (voir notre article dédié). Ce qui n’est pas encore décidé : la liste définitive des stades et des villes, le stade de la finale, le calendrier et la billetterie.',
       ],
       en: [
         'Confirmed by FIFA: the Extraordinary Congress of 11 December 2024 appointed Spain, Morocco and Portugal by acclamation as hosts of the 2030 World Cup. The first edition took place in Uruguay in 1930: for the centenary, three celebration matches will be played in Uruguay (Estadio Centenario, Montevideo), Argentina and Paraguay. All six nations qualify automatically.',
         'The joint bid, proposed by CAF and UEFA, was the sole bid retained by the FIFA Council on 4 October 2023. The tournament will feature 48 teams.',
-        'What is not yet decided — and what VIP Marocain will not announce before FIFA does: the final list of stadiums and cities, the final venue, the schedule and ticketing. Our Morocco 2030 section systematically separates what is confirmed, proposed and pending.',
+        'Update of 17 December 2026: on 16 December in Doha, the FIFA Council confirmed the six hosts’ automatic qualification and set the quotas — nine direct places for Africa including Morocco, plus two play-off places in March 2030 (see our dedicated article). Still undecided: the final stadium and city list, the final venue, the schedule and ticketing.',
       ],
     },
     sources: [
       { titre: 'FIFA — Les hôtes 2030 et 2034 désignés (11/12/2024)', url: 'https://www.fifa.com/fr/tournaments/mens/worldcup/articles/nations-hotes-2030-2034-confirmees' },
       { titre: 'FIFA — Tout savoir sur la Coupe du Monde 2030', url: 'https://www.fifa.com/fr/tournaments/mens/worldcup/2030/articles/coupe-du-monde-2030-hotes-equipes-qualifiees-candidature-espagne-argentine-maroc-uruguay-portugal-paraguay' },
     ],
-    associes: ['maroc-2030-stades'],
+    associes: ['maroc-2030-quotas-fifa', 'maroc-2030-stades'],
   },
   {
     id: 'maroc-2030-stades', rubrique: 'maroc2030', categorie: 'infrastructures',
@@ -151,7 +301,7 @@ export function renderArticle(a, lang = 'fr') {
   const srcs = a.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.titre)}</a></li>`).join('');
   const rel = (a.associes || []).map(byId).filter(Boolean).map((r) => `<li><a href="#article-${esc(r.id)}">${esc(r.titre[L])}</a></li>`).join('');
   return `<article class="actu-card" id="article-${esc(a.id)}">
-    <figure><img src="${esc(a.image.src)}" alt="${esc(a.image.alt[L])}" loading="lazy"><figcaption>${esc(a.image.credit)}</figcaption></figure>
+    <figure><img src="${esc(a.image.src)}" alt="${esc(a.image.alt[L])}" loading="lazy" decoding="async"><figcaption>${esc(a.image.credit)}</figcaption></figure>
     <p class="actu-meta"><span class="actu-cat">${esc(cat)}</span> · ${esc(ui.publie)} <time datetime="${esc(a.publie)}">${esc(a.publie)}</time> · ${esc(ui.maj)} <time datetime="${esc(a.maj)}">${esc(a.maj)}</time></p>
     <h3>${esc(a.titre[L])}${esc(ui.repli)}</h3>
     <p class="actu-resume">${esc(a.resume[L])}</p>

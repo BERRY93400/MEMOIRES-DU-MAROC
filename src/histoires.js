@@ -30,7 +30,7 @@ export function renderHistoire(lang = 'fr') {
   const h = HISTOIRES[HISTOIRES.length - 1];
   const ui = UI[lang] || UI.fr;
   const articleLang = lang === 'en' ? 'en' : 'fr';
-  const figs = h.photos.map((p) => `<figure><img src="${esc(p.src)}" alt="${esc(p.alt[articleLang])}" loading="lazy"><figcaption>${esc(p.alt[articleLang])} — ${esc(p.credit)}</figcaption></figure>`).join('');
+  const figs = h.photos.map((p) => `<figure><img src="${esc(p.src)}" alt="${esc(p.alt[articleLang])}" loading="lazy" decoding="async"><figcaption>${esc(p.alt[articleLang])} — ${esc(p.credit)}</figcaption></figure>`).join('');
   return `<p class="eyebrow">${esc(ui.kicker)}</p><h2 id="histoire-title">${esc(ui.jour)} ${h.jour} — ${esc(h.titre[articleLang])}</h2><p class="histoire-devise"><em>${esc(ui.devise)}</em></p><h3>${esc(ui.photos)}</h3><div class="histoire-photos">${figs}</div><p><a href="${esc(h.fichier)}">${esc(ui.lire)}</a> — ${esc(ui.sources)}</p>`;
 }
 

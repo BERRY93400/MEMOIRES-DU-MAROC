@@ -25,9 +25,9 @@ function renderVip() {
   $('vip-cta').textContent = x.vipCta; $('vip-discover').textContent = x.vipDiscover;
   $('vip-note').textContent = x.vipNote; $('vip-visual-label').textContent = x.visualLabel;
   $('vip-hero-img').alt = x.visualLabel;
-  $('vip-univers').innerHTML = UNIVERS_VISUALS.map((u) => `<figure class="vip-univers-card"><img src="${u.img}" alt="${esc(u.name[lang])} — ${esc(x.visualLabel)}" loading="lazy"><figcaption><strong>${esc(u.name[lang])}</strong><small>${esc(x.visualLabel)}</small></figcaption></figure>`).join('');
+  $('vip-univers').innerHTML = UNIVERS_VISUALS.map((u) => `<figure class="vip-univers-card"><img src="${u.img}" alt="${esc(u.name[lang])} — ${esc(x.visualLabel)}" loading="lazy" decoding="async"><figcaption><strong>${esc(u.name[lang])}</strong><small>${esc(x.visualLabel)}</small></figcaption></figure>`).join('');
   $('vip-collections').innerHTML = COLLECTIONS.map((c) => `<a class="vip-col-card" href="#boutique" data-vip-col="${c.id}">
-    <img src="${COLLECTION_VISUALS[c.id]}" alt="${esc(c.name[lang])} — ${esc(x.visualLabel)}" loading="lazy">
+    <img src="${COLLECTION_VISUALS[c.id]}" alt="${esc(c.name[lang])} — ${esc(x.visualLabel)}" loading="lazy" decoding="async">
     <span>${c.icon} ${esc(c.name[lang])}</span><small>${esc(x.visualLabel)}</small></a>`).join('');
   $('vip-form-title').textContent = x.vipFormTitle; $('vip-form-text').textContent = x.vipFormText;
   $('vip-firstname-label').textContent = x.vipFirstname; $('vip-email-label').textContent = x.email;
@@ -50,7 +50,7 @@ function render() {
   const list = filterProducts(visibleProducts(), { collection, query, lang, favoritesOnly: favOnly, favorites });
   $('boutique-grid').innerHTML = list.map((p) => {
     const col = COLLECTIONS.find((c) => c.id === p.collection);
-    return `<article class="b-card"><div class="b-visual"><img src="${productVisual(p)}" alt="${esc(p.name[lang])} — ${esc(x.visualLabel)}" loading="lazy"><span class="b-badge">${esc(x.visualLabel)}</span></div>
+    return `<article class="b-card"><div class="b-visual"><img src="${productVisual(p)}" alt="${esc(p.name[lang])} — ${esc(x.visualLabel)}" loading="lazy" decoding="async"><span class="b-badge">${esc(x.visualLabel)}</span></div>
     <div class="b-copy"><p class="b-col">${col.icon} ${esc(col.name[lang])}</p><h3>${esc(p.name[lang])}</h3>
     <p class="b-meta">${esc(x.vipAvailability)}</p><p class="b-meta">${esc(x.price)} · ${esc(x.stock)}</p>
     <div class="b-actions"><button type="button" data-detail="${p.id}">${esc(x.details)}</button>
