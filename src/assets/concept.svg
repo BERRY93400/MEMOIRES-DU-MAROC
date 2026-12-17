@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustration conceptuelle, motif géométrique marocain">
+<defs><pattern id="z" width="100" height="100" patternUnits="userSpaceOnUse">
+<rect width="100" height="100" fill="#172d3b"/>
+<path d="M50 5 L61 39 L95 50 L61 61 L50 95 L39 61 L5 50 L39 39 Z" fill="none" stroke="#dfbd84" stroke-width="2"/>
+<circle cx="50" cy="50" r="10" fill="none" stroke="#b78143" stroke-width="2"/>
+<path d="M0 0 L25 25 M100 0 L75 25 M0 100 L25 75 M100 100 L75 75" stroke="#a4533a" stroke-width="1.5"/>
+</pattern></defs>
+<rect width="800" height="600" fill="url(#z)"/>
+<rect x="230" y="255" width="340" height="90" fill="#f4f1e9" opacity="0.94"/>
+<text x="400" y="295" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#172d3b">Mémoires du Maroc</text>
+<text x="400" y="328" text-anchor="middle" font-family="Georgia,serif" font-size="19" letter-spacing="4" fill="#a4533a">CONCEPT</text>
+</svg>

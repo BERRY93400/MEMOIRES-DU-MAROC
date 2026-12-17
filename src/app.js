@@ -128,7 +128,7 @@ function setLanguage(lang) {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
   document.body.dir = document.documentElement.dir;
-  localStorage.setItem('mm-language', lang);
+  try { localStorage.setItem('mm-language', lang); } catch {}
   $('language').value = lang;
   $('language').setAttribute('aria-label', t('language'));
   $('page-title').textContent = t('pageTitle');
@@ -231,7 +231,7 @@ function openEntry(id) {
   if (!item) return;
   state.selected = item.id;
   state.recent = [item.id, ...state.recent.filter((value) => value !== item.id)].slice(0, 8);
-  localStorage.setItem('mm-recent', JSON.stringify(state.recent));
+  try { localStorage.setItem('mm-recent', JSON.stringify(state.recent)); } catch {}
   render();
   panelScroll();
 }
@@ -240,7 +240,7 @@ function panelScroll() {
 }
 function toggleFavorite(id) {
   if (state.favorites.has(id)) state.favorites.delete(id); else state.favorites.add(id);
-  localStorage.setItem('mm-favorites', JSON.stringify([...state.favorites]));
+  try { localStorage.setItem('mm-favorites', JSON.stringify([...state.favorites])); } catch {}
   render();
 }
 function safeUrl(value) {
@@ -308,8 +308,8 @@ async function start() {
   setLanguage(state.lang);
   try {
     const [response, labelsResponse] = await Promise.all([
-      fetch('/src/data/entries.json'),
-      fetch('/src/data/source-type-labels.json')
+      fetch('src/data/entries.json'),
+      fetch('src/data/source-type-labels.json')
     ]);
     if (!response.ok) throw new Error(`Corpus HTTP ${response.status}`);
     if (!labelsResponse.ok) throw new Error(`Source-type labels HTTP ${labelsResponse.status}`);
@@ -317,7 +317,7 @@ async function start() {
     const required = ['periods', 'categories', 'entries', 'sources'];
     if (!required.every((key) => Array.isArray(state.data[key]))) throw new Error('Invalid corpus structure');
     render();
-    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('/sw.js').catch(() => {});
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(() => {});
   } catch (error) {
     console.error('Unable to load encyclopedia corpus:', error);
     $('results').innerHTML = '';

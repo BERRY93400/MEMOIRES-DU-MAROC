@@ -1,0 +1,44 @@
+// « Le Maroc, une histoire par jour » — article du jour (FR/EN), données réutilisables.
+// Chaque jour : ajouter une entrée ici + le fichier markdown dans histoires/.
+export const HISTOIRES = [
+  {
+    jour: 1,
+    lieu: { fr: 'Fès', en: 'Fez' },
+    titre: {
+      fr: "Fès, la capitale qui n'a jamais cessé d'apprendre",
+      en: 'Fez, the Capital That Never Stopped Learning',
+    },
+    fichier: 'histoires/01-fes.md',
+    photos: [
+      { src: 'src/assets/histoires/fes-01.jpg', date: '1916-07', alt: { fr: 'Toits de la mosquée Karaouine à Fès, photographie de juillet 1916', en: 'Roofs of the Karaouine Mosque in Fez, photograph taken in July 1916' }, credit: "Médiathèque de l'architecture et du patrimoine, via Wikimedia Commons — Licence Ouverte 1.0 / CC BY-SA 4.0 (AP62T089272)" },
+      { src: 'src/assets/histoires/fes-02.jpg', date: '1916-07', alt: { fr: 'Porte Bab Segma à Fès, arrivée des princes héritiers, juillet 1916', en: 'Bab Segma gate in Fez, arrival of the crown princes, July 1916' }, credit: "Médiathèque de l'architecture et du patrimoine, via Wikimedia Commons — Licence Ouverte 1.0 / CC BY-SA 4.0 (AP62T089277)" },
+      { src: 'src/assets/histoires/fes-03.jpg', date: '1916-10', alt: { fr: 'Cérémonie de remise des présents au sultan Moulay Youssef par les chefs des tribus, Fès, octobre 1916', en: 'Ceremony of tribal chiefs presenting gifts to Sultan Moulay Youssef, Fez, October 1916' }, credit: "Commandant Laribe, Médiathèque de l'architecture et du patrimoine, via Wikimedia Commons — Licence Ouverte 1.0 / CC BY-SA 4.0 (AP62T066589)" },
+    ],
+  },
+];
+
+const UI = {
+  fr: { kicker: 'LE MAROC, UNE HISTOIRE PAR JOUR', devise: '« Chaque ville a une histoire. Chaque village a une mémoire. Chaque tradition raconte le Maroc. »', jour: 'Jour', photos: 'Photographies anciennes libres de droits', lire: "Lire l'histoire complète", sources: 'Sources citées dans l’article complet.' },
+  en: { kicker: 'MOROCCO, ONE STORY A DAY', devise: '“Every city has a story. Every village has a memory. Every tradition tells Morocco.”', jour: 'Day', photos: 'Rights-free historic photographs', lire: 'Read the full story', sources: 'Sources cited in the full article.' },
+  ar: { kicker: 'المغرب، قصة كل يوم', devise: '«لكل مدينة قصة. ولكل قرية ذاكرة. وكل تقليد يروي المغرب.»', jour: 'اليوم', photos: 'صور قديمة حرة الحقوق', lire: "Lire l'histoire complète (FR/EN)", sources: 'Sources citées dans l’article complet.' },
+  es: { kicker: 'MARRUECOS, UNA HISTORIA AL DÍA', devise: '«Cada ciudad tiene una historia. Cada pueblo tiene una memoria. Cada tradición cuenta Marruecos.»', jour: 'Día', photos: 'Fotografías antiguas libres de derechos', lire: 'Leer la historia completa (FR/EN)', sources: 'Fuentes citadas en el artículo completo.' },
+};
+
+function esc(s) { return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+
+export function renderHistoire(lang = 'fr') {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  const ui = UI[lang] || UI.fr;
+  const articleLang = lang === 'en' ? 'en' : 'fr';
+  const figs = h.photos.map((p) => `<figure><img src="${esc(p.src)}" alt="${esc(p.alt[articleLang])}" loading="lazy"><figcaption>${esc(p.alt[articleLang])} — ${esc(p.credit)}</figcaption></figure>`).join('');
+  return `<p class="eyebrow">${esc(ui.kicker)}</p><h2 id="histoire-title">${esc(ui.jour)} ${h.jour} — ${esc(h.titre[articleLang])}</h2><p class="histoire-devise"><em>${esc(ui.devise)}</em></p><h3>${esc(ui.photos)}</h3><div class="histoire-photos">${figs}</div><p><a href="${esc(h.fichier)}">${esc(ui.lire)}</a> — ${esc(ui.sources)}</p>`;
+}
+
+if (typeof document !== 'undefined') {
+  const section = document.getElementById('histoire-du-jour');
+  if (section) {
+    const draw = () => { section.innerHTML = renderHistoire(document.getElementById('language')?.value || 'fr'); };
+    draw();
+    document.getElementById('language')?.addEventListener('change', draw);
+  }
+}
