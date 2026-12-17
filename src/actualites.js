@@ -337,4 +337,9 @@ if (typeof document !== 'undefined') {
   };
   draw();
   document.getElementById('language')?.addEventListener('change', draw);
+  // Repositionner sur l'ancre demandée après le rendu (décalage d'images au chargement).
+  if (location.hash) {
+    const target = document.querySelector(location.hash);
+    if (target) requestAnimationFrame(() => setTimeout(() => target.scrollIntoView(), 350));
+  }
 }
