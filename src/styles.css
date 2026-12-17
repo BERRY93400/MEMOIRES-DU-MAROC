@@ -382,3 +382,27 @@ body[dir="rtl"] .search-box kbd { direction: ltr; }
 .vm-mod-row{display:grid;grid-template-columns:1fr auto;gap:14px;padding:14px 0;border-top:1px solid rgba(216,179,106,.3)}
 #vm-status{font-weight:700;color:#f3d894}
 @media (max-width:760px){.vip-maroc-section{padding:40px 18px}.vm-fields{grid-template-columns:1fr}.vm-form{padding:20px}.vm-mod-row{grid-template-columns:1fr}.vm-btn{width:100%}}
+
+/* Actualités du Maroc + Maroc 2030 */
+.actu-intro{max-width:760px;line-height:1.65;color:var(--ink-soft)}
+.actu-filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.actu-filters button{min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid #c8c2b7;background:transparent;font-weight:700;cursor:pointer}
+.actu-filters button.active{background:#0b2a4a;color:#fff;border-color:#0b2a4a}
+.actu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.actu-card{background:#fffefa;border:1px solid #e3dccb;border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.actu-card figure{margin:0}
+.actu-card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:4px}
+.actu-card figcaption{font-size:12px;color:var(--ink-soft);margin-top:6px;line-height:1.5}
+.actu-meta{font-size:13px;color:var(--ink-soft);margin:0}
+.actu-cat{font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#14563f}
+.actu-card h3{font:400 clamp(20px,2.4vw,26px)/1.2 var(--serif);margin:0}
+.actu-resume{line-height:1.65;margin:0}
+.actu-card details summary{cursor:pointer;font-weight:800;color:#0b2a4a;min-height:44px;display:flex;align-items:center}
+.actu-card details p{line-height:1.7}
+.actu-sources,.actu-related{padding-inline-start:20px;line-height:1.7;overflow-wrap:anywhere}
+.actu-2030{background:linear-gradient(165deg,#0b2a4a,#10231f 60%,#14563f);color:#f5efe3;border-radius:6px}
+.actu-2030 .eyebrow{color:#d8b36a}
+.actu-2030 h2{color:#fff8ea}
+.actu-2030 .actu-intro{color:#e8dfcb}
+.actu-2030 .actu-card{color:var(--ink)}
+@media (max-width:640px){.actu-grid{grid-template-columns:1fr}.actu-filters button{flex:1 1 auto}}
