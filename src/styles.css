@@ -342,3 +342,43 @@ body[dir="rtl"] .search-box kbd { direction: ltr; }
 .vip-univers-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
 .vip-univers-card figcaption{display:flex;flex-direction:column;gap:4px;padding:12px;color:#fff8ea}
 .vip-univers-card small{color:#d8c9a3;font-size:11px}
+
+/* VIP MAROC — communauté internationale (Majorelle / vert profond / turquoise / or) */
+.vip-maroc-section{max-width:1240px;margin:0 auto;padding:64px 30px;background:linear-gradient(165deg,#0b2a4a,#10231f 55%,#14563f);color:#f5efe3;border-radius:6px}
+.vm-hero h2{font:400 clamp(32px,4.4vw,54px)/1.08 var(--serif);margin:0 0 12px;color:#fff8ea}
+.vip-maroc-section .eyebrow{color:#d8b36a}
+.vm-motto{font:italic 400 clamp(18px,2.4vw,26px)/1.4 var(--serif);color:#f3d894;margin:0 0 16px}
+.vm-lead{font-size:17px;line-height:1.65;color:#e8dfcb;max-width:760px}
+.vm-local-note{border:1px solid rgba(216,179,106,.5);border-radius:6px;padding:14px 16px;color:#f3e9d2;font-size:14px;line-height:1.6;max-width:760px;background:rgba(255,255,255,.05)}
+.vm-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:32px 0}
+.vm-block{background:rgba(255,255,255,.06);border:1px solid rgba(216,179,106,.35);border-radius:6px;padding:22px;margin:18px 0}
+.vm-block h3,.vm-form h3{font:400 clamp(22px,3vw,30px)/1.15 var(--serif);margin:0 0 12px;color:#fff8ea}
+.vm-empty{color:#cfc4a8}
+.vm-member{display:flex;align-items:center;gap:12px}
+.vm-avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #d8b36a}
+.vm-distinctions{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:16px 0}
+.vm-distinction{background:rgba(11,42,74,.55);border:1px solid rgba(216,179,106,.35);border-radius:6px;padding:18px}
+.vm-distinction.earned{border-color:#d8b36a;box-shadow:0 0 0 1px #d8b36a inset}
+.vm-distinction-icon{color:#d8b36a;font-size:26px;margin:0}
+.vm-distinction h4{margin:8px 0;color:#fff8ea}
+.vm-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.vm-card{background:#fffefa;color:var(--ink);border-radius:6px;padding:18px}
+.vm-card-type{color:#14563f;font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.vm-card-author{color:var(--ink-soft);font-size:13px}
+.vm-form{background:#fffefa;color:var(--ink);border-radius:6px;padding:28px;max-width:860px;margin:18px auto}
+.vm-form h3{color:var(--ink)}
+.vm-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.vm-form label{display:grid;gap:6px;font-weight:600;font-size:13px;margin:10px 0}
+.vm-form input,.vm-form select,.vm-form textarea{min-height:48px;padding:10px 12px;border:1px solid #c8c2b7;border-radius:3px;width:100%;background:#fff}
+.vm-check{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important;line-height:1.55}
+.vm-check input{width:20px;height:20px;min-height:20px;flex:0 0 auto;margin-top:2px}
+.vm-btn{min-height:52px;padding:12px 26px;background:#0b2a4a;color:#fff;border:0;border-radius:999px;font-weight:800;cursor:pointer}
+.vm-btn-ghost{background:transparent;color:#0b2a4a;border:1px solid #0b2a4a}
+.vm-btn-danger{background:transparent;color:#8c1d18;border:1px solid #8c1d18}
+.vm-actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0;align-items:center}
+.vm-actions input{flex:1 1 240px;min-height:48px;padding:10px 12px;border:1px solid #c8c2b7;border-radius:3px}
+.vm-actions button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #d8b36a;background:transparent;color:inherit;font-weight:700;cursor:pointer}
+.vm-favs{display:grid;gap:8px;padding-inline-start:20px}
+.vm-mod-row{display:grid;grid-template-columns:1fr auto;gap:14px;padding:14px 0;border-top:1px solid rgba(216,179,106,.3)}
+#vm-status{font-weight:700;color:#f3d894}
+@media (max-width:760px){.vip-maroc-section{padding:40px 18px}.vm-fields{grid-template-columns:1fr}.vm-form{padding:20px}.vm-mod-row{grid-template-columns:1fr}.vm-btn{width:100%}}

@@ -1,11 +1,11 @@
-const CACHE = 'memoires-maroc-v7-vip';
+const CACHE = 'memoires-maroc-v8-vip-maroc';
 const SHELL = [
-  './', 'index.html', 'src/styles.css', 'src/app.js','src/store.js','src/textiles.js','src/womens.js','src/audiences.js','src/boutique.js','src/boutique-core.js','src/store-contact-config.js', 'src/search.js', 'src/source-types.js',
+  './', 'index.html', 'src/styles.css', 'src/app.js','src/store.js','src/textiles.js','src/womens.js','src/audiences.js','src/boutique.js','src/boutique-core.js','src/communaute.js','src/communaute-core.js','src/store-contact-config.js', 'src/search.js', 'src/source-types.js',
   'src/data/entries.json', 'src/data/source-type-labels.json', 'src/assets/volubilis.jpg', 'src/assets/concept.svg',
   'manifest.webmanifest', 'icons/mark.svg'
 ];
 const NETWORK_FIRST = new Set([
-  './', 'index.html', 'src/styles.css', 'src/app.js','src/store.js','src/textiles.js','src/womens.js','src/audiences.js','src/boutique.js','src/boutique-core.js','src/store-contact-config.js', 'src/search.js',
+  './', 'index.html', 'src/styles.css', 'src/app.js','src/store.js','src/textiles.js','src/womens.js','src/audiences.js','src/boutique.js','src/boutique-core.js','src/communaute.js','src/communaute-core.js','src/store-contact-config.js', 'src/search.js',
   'src/data/entries.json', 'src/data/source-type-labels.json', 'manifest.webmanifest'
 ]);
 
