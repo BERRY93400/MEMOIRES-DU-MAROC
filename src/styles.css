@@ -406,3 +406,8 @@ body[dir="rtl"] .search-box kbd { direction: ltr; }
 .actu-2030 .actu-intro{color:#e8dfcb}
 .actu-2030 .actu-card{color:var(--ink)}
 @media (max-width:640px){.actu-grid{grid-template-columns:1fr}.actu-filters button{flex:1 1 auto}}
+.sol-etat{background:#fdf3e3;border:1px solid #e8cf9f;border-radius:6px;padding:12px;line-height:1.6}
+.sol-actions a{font-weight:700}
+.sol-cta{display:inline-block;min-height:44px;padding:10px 18px;border-radius:999px;background:#0b2a4a;color:#fff;text-decoration:none;margin-bottom:8px}
+.sol-shares{display:flex;flex-wrap:wrap;gap:8px}
+.sol-share{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border:1px solid #c8c2b7;border-radius:999px;font-weight:700;text-decoration:none}
