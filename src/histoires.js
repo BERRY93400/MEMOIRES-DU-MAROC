@@ -29,6 +29,20 @@ export const HISTOIRES = [
       { src: 'src/assets/histoires/chefchaouen-03.jpg', alt: { fr: 'Ruelle en escalier bleue de Chefchaouen, entre murs bleu clair et indigo', en: 'Blue stepped alley in Chefchaouen, between pale-blue and indigo walls' }, credit: 'Adrian Farwell, via Wikimedia Commons — CC BY 3.0' },
     ],
   },
+  {
+    jour: 3,
+    lieu: { fr: 'Aït-Ben-Haddou', en: 'Ait-Ben-Haddou' },
+    titre: {
+      fr: 'Aït-Ben-Haddou, le ksar de terre sur la route des caravanes',
+      en: 'Ait-Ben-Haddou, the Earthen Ksar on the Caravan Route',
+    },
+    fichier: 'histoires/03-ait-ben-haddou.md',
+    photos: [
+      { src: 'src/assets/histoires/ait-ben-haddou-01.jpg', alt: { fr: "Le ksar de terre d'Aït-Ben-Haddou escaladant sa colline au-dessus des palmiers et du lit pierreux de l'oued Ounila", en: 'The earthen ksar of Ait-Ben-Haddou climbing its hill above palm trees and the stony Ounila riverbed' }, credit: 'Petar Milošević, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'src/assets/histoires/ait-ben-haddou-02.jpg', alt: { fr: "Les tours de terre du ksar d'Aït-Ben-Haddou au-dessus du lit pierreux de l'oued, ciel bleu profond", en: 'The earthen towers of the ksar of Ait-Ben-Haddou above the stony riverbed, under a deep blue sky' }, credit: 'Jerzy Strzelecki, via Wikimedia Commons — CC BY 3.0' },
+      { src: 'src/assets/histoires/ait-ben-haddou-03.jpg', alt: { fr: "Aït-Ben-Haddou et son grenier au sommet vus de loin, entre collines ocre et jardins de la vallée de l'Ounila (2007)", en: 'Ait-Ben-Haddou and its hilltop granary seen from afar, between ochre hills and gardens in the Ounila Valley (2007)' }, credit: 'Wonker, via Wikimedia Commons — CC BY 2.0' },
+    ],
+  },
 ];
 
 const UI = {
