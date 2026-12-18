@@ -54,7 +54,7 @@ test('histoire par jour : jour 2 Chefchaouen FR/EN + résumé AR, photos libres 
 test('histoire par jour : jour 3 Aït-Ben-Haddou FR/EN + résumé AR, photos libres créditées, brouillon non publié', () => {
   const h = HISTOIRES.find((x) => x.jour === 3);
   assert.ok(h, 'entrée jour 3 présente');
-  assert.equal(HISTOIRES.length, 3);
+  assert.equal(HISTOIRES.length, 4);
   assert.equal(h.fichier, 'histoires/03-ait-ben-haddou.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -70,9 +70,34 @@ test('histoire par jour : jour 3 Aït-Ben-Haddou FR/EN + résumé AR, photos lib
   assert.match(md, /whc\.unesco\.org\/fr\/list\/444/);
   assert.match(md, /1987/); assert.match(md, /XVIIe siècle/);
   assert.match(md, /BROUILLON — non publié/);
-  assert.match(renderHistoire('fr'), /Jour 3 — Aït-Ben-Haddou/);
-  assert.match(renderHistoire('en'), /Day 3 — Ait-Ben-Haddou/);
-  assert.match(renderHistoire('fr'), /ait-ben-haddou-01\.jpg/);
+  // rendu = dernière histoire (jour 4), vérifié dans le test jour 4
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 3 \| — \| Aït-Ben-Haddou \|/);
+});
+
+test('histoire par jour : jour 4 Essaouira FR/EN + résumé AR, appel abonnement, annonce jour 5, photos libres créditées, brouillon non publié', () => {
+  const h = HISTOIRES.find((x) => x.jour === 4);
+  assert.ok(h, 'entrée jour 4 présente');
+  assert.equal(h.fichier, 'histoires/04-essaouira.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^src\/assets\/histoires\/essaouira-\d+\.jpg$/);
+    assert.ok(fs.statSync(new URL('../' + p.src, import.meta.url)).size > 0);
+    assert.match(p.credit, /CC BY(-SA)? [34]\.0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /whc\.unesco\.org\/fr\/list\/753/);
+  assert.match(md, /2001/); assert.match(md, /Théodore Cornut/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Jour 5.*Tafraoute/);
+  assert.match(md, /Subscribe/); assert.match(md, /Day 5.*Tafraoute/);
+  assert.match(md, /BROUILLON — non publié/);
+  assert.match(renderHistoire('fr'), /Jour 4 — Essaouira/);
+  assert.match(renderHistoire('en'), /Day 4 — Essaouira/);
+  assert.match(renderHistoire('fr'), /essaouira-01\.jpg/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 4 \| — \| Essaouira \|/);
 });
