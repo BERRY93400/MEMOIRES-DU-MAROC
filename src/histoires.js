@@ -43,6 +43,20 @@ export const HISTOIRES = [
       { src: 'src/assets/histoires/ait-ben-haddou-03.jpg', alt: { fr: "Aït-Ben-Haddou et son grenier au sommet vus de loin, entre collines ocre et jardins de la vallée de l'Ounila (2007)", en: 'Ait-Ben-Haddou and its hilltop granary seen from afar, between ochre hills and gardens in the Ounila Valley (2007)' }, credit: 'Wonker, via Wikimedia Commons — CC BY 2.0' },
     ],
   },
+  {
+    jour: 4,
+    lieu: { fr: 'Essaouira', en: 'Essaouira' },
+    titre: {
+      fr: 'Essaouira, Mogador la fortifiée face aux alizés',
+      en: 'Essaouira, Fortified Mogador Facing the Trade Winds',
+    },
+    fichier: 'histoires/04-essaouira.md',
+    photos: [
+      { src: 'src/assets/histoires/essaouira-01.jpg', alt: { fr: "Barques bleues serrées dans le port d'Essaouira devant la tour de pierre et les arches de la skala", en: 'Blue boats packed in Essaouira harbour in front of the stone tower and the skala arches' }, credit: 'Ahmed.magdy, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'src/assets/histoires/essaouira-02.jpg', alt: { fr: "Pêcheurs au milieu des coques bleues entassées dans le port d'Essaouira", en: 'Fishermen among the stacked blue hulls in Essaouira harbour' }, credit: 'Olivier Flambeau, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'src/assets/histoires/essaouira-03.jpg', alt: { fr: "Remparts et maisons blanches de la médina d'Essaouira vus depuis la côte rocheuse à marée basse", en: 'Ramparts and white houses of Essaouira medina seen from the rocky shore at low tide' }, credit: 'Kayaky, via Wikimedia Commons — CC BY 3.0' },
+    ],
+  },
 ];
 
 const UI = {
