@@ -39,3 +39,11 @@ en préparation, prêt ou publié — jamais d'avance sur les faits.
 - Snapchat : pack app seulement, publication web bloquée (Organization not spend ready).
 
 | 4 | — | Essaouira | « Essaouira, Mogador la fortifiée face aux alizés » / "Essaouira, Fortified Mogador Facing the Trade Winds" | UNESCO bien n°753 (FR/EN), dossier nomination 753rev, Wikipédia EN (repérage), Gotouris, Essaouira Journey — URLs dans histoires/04-essaouira.md | 3 photos libres (essaouira-01/02/03.jpg) via Wikimedia Commons : Ahmed.magdy CC BY-SA 4.0, Olivier Flambeau CC BY-SA 4.0, Kayaky CC BY 3.0 — crédits dans histoires/04-essaouira.md | en préparation / brouillon non publié (préparé le 2026-12-18 avec appel abonnement et annonce Jour 5 Tafraoute, branche + PR en attente d'autorisation de fusion de Broklin, brouillons réseaux en attente d'autorisation de publication) |
+
+## 2026-12-18 — Jour 4 Essaouira (autorisation Broklin 15:25)
+- Site : PR n°8 fusionnée, en ligne https://berry93400.github.io/MEMOIRES-DU-MAROC/
+- Instagram @broklinsucre : Reel FR long (55,5 s) publié, media 17997678249070794, cover essaouira-01.jpg, caption exacte du brouillon avec appel abonnement + annonce Jour 5 Tafraoute.
+- Facebook personnel : publié avec photo essaouira-01.jpg https://facebook.com/100055399786120/posts/pfbid02tBnMxMimDoAk8k3PKbSAaH4V91XPeDntFeAsMWJJteNvdLAjr9F7DHmTMQzteWZYl/
+- X / TikTok / YouTube / Snapchat : brouillons histoires/04-essaouira-brouillons-reseaux.md, à publier via navigateur/app selon autorisation.
+
+| 5 | — | Tafraoute | « Tafraoute, le granit rose et les amandiers de l'Anti-Atlas » / "Tafraoute, Pink Granite and Almond Blossom in the Anti-Atlas" | Archnet (MIT), Visit Morocco, Lifetimes Travel, Wikipedia DE (repérage), Where Few Go — URLs dans histoires/05-tafraoute.md | 3 photos libres (tafraoute-01/02/03.jpg) via Wikimedia Commons : Holger Uwe Schmitt CC BY-SA 4.0, Simohnt CC BY-SA 4.0, Julian Nyča CC BY-SA 3.0 — crédits dans histoires/05-tafraoute.md | en préparation / brouillon non publié (préparé le 2026-12-19 sans numérotation dans les titres, annonce Volubilis, branche + PR en attente d'autorisation de fusion de Broklin, brouillons réseaux en attente d'autorisation de publication) |

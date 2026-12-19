@@ -54,7 +54,7 @@ test('histoire par jour : jour 2 Chefchaouen FR/EN + résumé AR, photos libres 
 test('histoire par jour : jour 3 Aït-Ben-Haddou FR/EN + résumé AR, photos libres créditées, brouillon non publié', () => {
   const h = HISTOIRES.find((x) => x.jour === 3);
   assert.ok(h, 'entrée jour 3 présente');
-  assert.equal(HISTOIRES.length, 4);
+  assert.equal(HISTOIRES.length, 5);
   assert.equal(h.fichier, 'histoires/03-ait-ben-haddou.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -95,9 +95,37 @@ test('histoire par jour : jour 4 Essaouira FR/EN + résumé AR, appel abonnement
   assert.match(md, /Abonne-toi/); assert.match(md, /Jour 5.*Tafraoute/);
   assert.match(md, /Subscribe/); assert.match(md, /Day 5.*Tafraoute/);
   assert.match(md, /BROUILLON — non publié/);
-  assert.match(renderHistoire('fr'), /Jour 4 — Essaouira/);
-  assert.match(renderHistoire('en'), /Day 4 — Essaouira/);
-  assert.match(renderHistoire('fr'), /essaouira-01\.jpg/);
+  // rendu = dernière histoire (Tafraoute), sans numérotation, vérifié dans le test Tafraoute
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 4 \| — \| Essaouira \|/);
+});
+
+test('histoire par jour : Tafraoute FR/EN + résumé AR, sans numérotation, appel abonnement, annonce Volubilis, photos libres créditées, brouillon non publié', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(h.lieu.fr, 'Tafraoute');
+  assert.equal(h.fichier, 'histoires/05-tafraoute.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^src\/assets\/histoires\/tafraoute-\d+\.jpg$/);
+    assert.ok(fs.statSync(new URL('../' + p.src, import.meta.url)).size > 0);
+    assert.match(p.credit, /CC BY-SA [34]\.0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /Jean Vérame/); assert.match(md, /1984/); assert.match(md, /vallée des Ameln/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Volubilis/);
+  assert.match(md, /Subscribe/);
+  assert.match(md, /BROUILLON — non publié/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  const brouillons = fs.readFileSync(new URL('../histoires/05-tafraoute-brouillons-reseaux.md', import.meta.url), 'utf8');
+  assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
+  assert.match(renderHistoire('fr'), /Tafraoute, le granit rose/);
+  assert.match(renderHistoire('en'), /Tafraoute, Pink Granite/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+  assert.match(renderHistoire('fr'), /tafraoute-01\.jpg/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 5 \| — \| Tafraoute \|/);
 });

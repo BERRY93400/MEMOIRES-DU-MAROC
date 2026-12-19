@@ -57,6 +57,20 @@ export const HISTOIRES = [
       { src: 'src/assets/histoires/essaouira-03.jpg', alt: { fr: "Remparts et maisons blanches de la médina d'Essaouira vus depuis la côte rocheuse à marée basse", en: 'Ramparts and white houses of Essaouira medina seen from the rocky shore at low tide' }, credit: 'Kayaky, via Wikimedia Commons — CC BY 3.0' },
     ],
   },
+  {
+    jour: 5,
+    lieu: { fr: 'Tafraoute', en: 'Tafraoute' },
+    titre: {
+      fr: "Tafraoute, le granit rose et les amandiers de l'Anti-Atlas",
+      en: 'Tafraoute, Pink Granite and Almond Blossom in the Anti-Atlas',
+    },
+    fichier: 'histoires/05-tafraoute.md',
+    photos: [
+      { src: 'src/assets/histoires/tafraoute-01.jpg', alt: { fr: 'Maisons ocre et roses de Tafraoute et minaret devant les montagnes de granit rougeoyantes au soleil couchant', en: 'Ochre and pink houses of Tafraoute and a minaret before glowing red granite mountains at sunset' }, credit: 'Holger Uwe Schmitt, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'src/assets/histoires/tafraoute-02.jpg', alt: { fr: 'Rochers peints en bleu, turquoise et rose au milieu des blocs de granit ocre près de Tafraoute', en: 'Rocks painted blue, turquoise and pink among ochre granite boulders near Tafraoute' }, credit: 'Simohnt, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'src/assets/histoires/tafraoute-03.jpg', alt: { fr: 'Vue générale de Tafraoute et de ses arbres épars au pied des collines de granit sous un ciel nuageux', en: 'General view of Tafraoute and its scattered trees at the foot of granite hills under a cloudy sky' }, credit: 'Julian Nyča, via Wikimedia Commons — CC BY-SA 3.0' },
+    ],
+  },
 ];
 
 const UI = {
@@ -73,7 +87,7 @@ export function renderHistoire(lang = 'fr') {
   const ui = UI[lang] || UI.fr;
   const articleLang = lang === 'en' ? 'en' : 'fr';
   const figs = h.photos.map((p) => `<figure><img src="${esc(p.src)}" alt="${esc(p.alt[articleLang])}" loading="lazy" decoding="async"><figcaption>${esc(p.alt[articleLang])} — ${esc(p.credit)}</figcaption></figure>`).join('');
-  return `<p class="eyebrow">${esc(ui.kicker)}</p><h2 id="histoire-title">${esc(ui.jour)} ${h.jour} — ${esc(h.titre[articleLang])}</h2><p class="histoire-devise"><em>${esc(ui.devise)}</em></p><h3>${esc(ui.photos)}</h3><div class="histoire-photos">${figs}</div><p><a href="${esc(h.fichier)}">${esc(ui.lire)}</a> — ${esc(ui.sources)}</p>`;
+  return `<p class="eyebrow">${esc(ui.kicker)}</p><h2 id="histoire-title">${esc(h.titre[articleLang])}</h2><p class="histoire-devise"><em>${esc(ui.devise)}</em></p><h3>${esc(ui.photos)}</h3><div class="histoire-photos">${figs}</div><p><a href="${esc(h.fichier)}">${esc(ui.lire)}</a> — ${esc(ui.sources)}</p>`;
 }
 
 if (typeof document !== 'undefined') {
