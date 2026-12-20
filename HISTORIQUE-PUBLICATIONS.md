@@ -47,3 +47,24 @@ en préparation, prêt ou publié — jamais d'avance sur les faits.
 - X / TikTok / YouTube / Snapchat : brouillons histoires/04-essaouira-brouillons-reseaux.md, à publier via navigateur/app selon autorisation.
 
 | 5 | — | Tafraoute | « Tafraoute, le granit rose et les amandiers de l'Anti-Atlas » / "Tafraoute, Pink Granite and Almond Blossom in the Anti-Atlas" | Archnet (MIT), Visit Morocco, Lifetimes Travel, Wikipedia DE (repérage), Where Few Go — URLs dans histoires/05-tafraoute.md | 3 photos libres (tafraoute-01/02/03.jpg) via Wikimedia Commons : Holger Uwe Schmitt CC BY-SA 4.0, Simohnt CC BY-SA 4.0, Julian Nyča CC BY-SA 3.0 — crédits dans histoires/05-tafraoute.md | en préparation / brouillon non publié (préparé le 2026-12-19 sans numérotation dans les titres, annonce Volubilis, branche + PR en attente d'autorisation de fusion de Broklin, brouillons réseaux en attente d'autorisation de publication) |
+
+## 2026-12-19 — Tafraoute (feu vert permanent quotidien)
+- Site : PR n°9 fusionnée, photo vérifiée HTTP 200.
+- Instagram : https://www.instagram.com/reel/DhIHjxcpN4I/
+- Facebook : https://facebook.com/reel/1524718366427936/
+- X : https://x.com/MustaphaJebbo10/status/2134247714074620309 + réponse 2134247717987852460
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7720973438181002518 (étiquette IA)
+- YouTube : https://youtube.com/shorts/0kpezfwNVDk (publié par Broklin, vérifié public)
+- Snapchat : non confirmé publié. Prochain lieu annoncé : Volubilis.
+
+## 2026-12-19 — Campagne Finale 2030 Hassan II, V2 FR (validation Broklin 14:33)
+- V1 rejetée par Broklin (maquettes/musique/images jugées nulles) ; V2 refaite : maquette illustrée étiquetée, vraies photos football libres créditées (Abdelali Bentarki CC BY, Reda Benkhadra CC BY-SA, Bryan Berlin CC BY-SA), musique originale épique différente par langue, 4 vidéos FR/EN/AR/ES 49-56 s.
+- Instagram : https://www.instagram.com/reel/DhIciTHpECc/
+- Facebook : https://facebook.com/reel/1629113598985433/
+- X : https://x.com/MustaphaJebbo10/status/2134281996247715944 + réponse 2134281999619666192
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7721009095305727254 (étiquette IA)
+- YouTube : https://youtube.com/shorts/J8amiieJU38
+- Snapchat : pack app seulement, non confirmé publié.
+- EN/AR/ES : prêtes, publication dans la semaine sur validation. Mises à jour quotidiennes des nouveautés finale 2030 ajoutées au cron 9 h sur demande de Broklin (19/12) : nouveauté vérifiée présentée pour validation, sinon une ligne « aucune nouveauté », jamais finale attribuée tant que FIFA n'a pas décidé.
+
+| 6 | 2026-12-20 | Volubilis | Volubilis, la cité romaine aux mosaïques au pied du Zerhoun / Volubilis, the Roman City of Mosaics at the Foot of Mount Zerhoun | UNESCO bien n°836 (1997), Wikipédia FR/EN (repérage et recoupement), notice interne « volubilis » — URLs dans histoires/06-volubilis.md | 3 photos libres (volubilis-01/02/03.jpg) via Wikimedia Commons : CarlOttersen CC BY-SA 4.0, CarlOttersen CC BY-SA 4.0, Christian Rosenbaum CC BY-SA 3.0 — crédits dans histoires/06-volubilis.md | publié le 2026-12-20 sous feu vert quotidien (liens ci-dessous après publication) ; musique originale nouvelle « Oud ancien de Walili », différente de Tafraoute ; prochain lieu annoncé : Meknès |

@@ -71,6 +71,20 @@ export const HISTOIRES = [
       { src: 'src/assets/histoires/tafraoute-03.jpg', alt: { fr: 'Vue générale de Tafraoute et de ses arbres épars au pied des collines de granit sous un ciel nuageux', en: 'General view of Tafraoute and its scattered trees at the foot of granite hills under a cloudy sky' }, credit: 'Julian Nyča, via Wikimedia Commons — CC BY-SA 3.0' },
     ],
   },
+  {
+    jour: 6,
+    lieu: { fr: 'Volubilis', en: 'Volubilis' },
+    titre: {
+      fr: 'Volubilis, la cité romaine aux mosaïques au pied du Zerhoun',
+      en: 'Volubilis, the Roman City of Mosaics at the Foot of Mount Zerhoun',
+    },
+    fichier: 'histoires/06-volubilis.md',
+    photos: [
+      { src: 'src/assets/histoires/volubilis-01.jpg', alt: { fr: "L'arc de Caracalla à Volubilis, inscription latine au sommet, ouvrant sur la plaine et les oliveraies", en: 'The Arch of Caracalla at Volubilis, Latin inscription at the top, opening onto the plain and olive groves' }, credit: 'CarlOttersen, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'src/assets/histoires/volubilis-02.jpg', alt: { fr: 'Grande mosaïque romaine encore en place à Volubilis, médaillons de personnages, colonnes et arc de Caracalla au fond', en: 'Large Roman mosaic still in place at Volubilis, medallions with figures, columns and the Arch of Caracalla behind' }, credit: 'CarlOttersen, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'src/assets/histoires/volubilis-03.jpg', alt: { fr: 'Le Decumanus Maximus de Volubilis, grande rue pavée bordée de colonnes et arcades, porte au fond', en: 'The Decumanus Maximus of Volubilis, paved main street lined with columns and arcades, gate in the distance' }, credit: 'Christian Rosenbaum, via Wikimedia Commons — CC BY-SA 3.0' },
+    ],
+  },
 ];
 
 const UI = {
