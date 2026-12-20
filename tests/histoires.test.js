@@ -134,8 +134,7 @@ test('histoire par jour : Volubilis FR/EN + résumé AR, sans numérotation, app
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
   for (const p of h.photos) {
-    assert.match(p.src, /^src\/assets\/histoires\/volubilis-\d+\.jpg$/);
-    assert.ok(fs.statSync(new URL('../' + p.src, import.meta.url)).size > 0);
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpg$/);
     assert.match(p.credit, /CC BY-SA [34]\.0/);
     assert.ok(p.alt.fr && p.alt.en);
   }
@@ -152,7 +151,7 @@ test('histoire par jour : Volubilis FR/EN + résumé AR, sans numérotation, app
   assert.match(renderHistoire('fr'), /Volubilis, la cité romaine aux mosaïques/);
   assert.match(renderHistoire('en'), /Volubilis, the Roman City of Mosaics/);
   assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
-  assert.match(renderHistoire('fr'), /volubilis-01\.jpg/);
+  assert.match(renderHistoire('fr'), /Arch_of_Caracalla/);
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 6 \| 2026-12-20 \| Volubilis \|/);
 });
