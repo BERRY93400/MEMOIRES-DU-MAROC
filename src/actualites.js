@@ -7,9 +7,186 @@ export const CATEGORIES = {
   histoire: { fr: 'Histoire', en: 'History', ar: 'التاريخ', es: 'Historia' },
   sport: { fr: 'Sport', en: 'Sport', ar: 'الرياضة', es: 'Deporte' },
   infrastructures: { fr: 'Infrastructures', en: 'Infrastructure', ar: 'البنية التحتية', es: 'Infraestructuras' },
+  economie: { fr: 'Économie', en: 'Economy', ar: 'الاقتصاد', es: 'Economía' },
 };
 
 export const ARTICLES = [
+  {
+    "id": "zellige-dossier-unesco-2027",
+    "rubrique": "actualites",
+    "categorie": "patrimoine",
+    "publie": "2026-12-21",
+    "maj": "2026-12-21",
+    "fichier": "actualites/zellige-dossier-unesco-2027.md",
+    "image": {
+      "src": "src/assets/vip/art-zellige.webp",
+      "alt": { "fr": "Motifs de zellige marocain — visuel de présentation", "en": "Moroccan zellige patterns — presentation visual" },
+      "credit": "Visuel de présentation VIP Marocain (illustration, pas une photographie d'archive)"
+    },
+    "titre": {
+      "fr": "Zellige : le Maroc prépare son dossier UNESCO pour 2027, Fès et Tétouan en première ligne",
+      "en": "Zellige: Morocco prepares its UNESCO file for 2027, with Fez and Tetouan at the forefront"
+    },
+    "resume": {
+      "fr": "Le 7 décembre 2026, le ministre délégué à l'Artisanat a annoncé que le Maroc œuvrera en 2027 à l'inscription du zellige de Fès et de Tétouan au patrimoine culturel immatériel de l'UNESCO. Un projet, pas encore une inscription.",
+      "en": "On 7 December 2026, the minister delegate for crafts announced that Morocco will work in 2027 to inscribe the zellige of Fez and Tetouan on UNESCO's Intangible Cultural Heritage list. A project, not yet an inscription."
+    },
+    "corps": {
+      "fr": [
+        "Le 7 décembre 2026, devant la Chambre des représentants, le ministre délégué chargé de l'Artisanat, Abdeljabbar Errachidi, a annoncé que le Maroc œuvrera en 2027 à l'inscription du zellige marocain sur la Liste représentative du patrimoine culturel immatériel de l'UNESCO. Le dossier, consacré à l'art du zellige de Fès et de Tétouan, a été lancé le 14 novembre 2025. S'il n'a pas été présenté plus tôt, a expliqué le ministre, c'est que les règles de l'UNESCO ne permettent de présenter qu'un élément tous les deux ans, et que le Maroc a d'abord fait inscrire le caftan, en décembre 2025.",
+        "Le contexte est connu : le 3 décembre 2026, à Xiamen, le comité de l'UNESCO a inscrit l'art d'ornementation en zellidje présenté par l'Algérie. Précision essentielle, rappelée par la délégation marocaine comme par le ministre : une telle inscription ne reconnaît ni une origine exclusive ni des droits de propriété intellectuelle. Elle ne dit pas à qui « appartient » un savoir-faire partagé dans la région depuis des siècles ; elle reconnaît une pratique vivante portée par un pays.",
+        "Le gouvernement marocain joue donc sur deux tableaux. Côté UNESCO, le dossier 2027. Côté protection juridique, l'Organisation mondiale de la propriété intellectuelle (OMPI), où le zellige de Fès et celui de Tétouan ainsi que quatre marques ont été enregistrés, selon le ministre. À ce stade, le dossier marocain reste un projet : c'est le comité de l'UNESCO qui tranchera, et VIP Marocain n'annoncera aucune inscription avant sa décision."
+      ],
+      "en": [
+        "On 7 December 2026, before the House of Representatives, the minister delegate for crafts, Abdeljabbar Errachidi, announced that Morocco will work in 2027 to inscribe Moroccan zellige on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity. The file, devoted to the art of zellige of Fez and Tetouan, was launched on 14 November 2025. It was not submitted earlier, the minister explained, because UNESCO rules allow only one element every two years, and Morocco first inscribed the caftan, in December 2025.",
+        "The context is well known: on 3 December 2026 in Xiamen, the UNESCO committee inscribed the art of zellidje ornamentation submitted by Algeria. An essential precision, recalled by the Moroccan delegation and the minister alike: such an inscription recognises neither exclusive origin nor intellectual property rights. It does not say who \u201cowns\u201d a craft shared across the region for centuries; it recognises a living practice carried by one country.",
+        "The Moroccan government is therefore working on two fronts. On the UNESCO side, the 2027 file. On legal protection, the World Intellectual Property Organization (WIPO), where the zellige of Fez and Tetouan and four trademarks have been registered, according to the minister. At this stage, the Moroccan file remains a project: the UNESCO committee will decide, and VIP Marocain will announce no inscription before its decision."
+      ]
+    },
+    "sources": [
+      { "titre": "Maroc.ma (MAP, 08/12/2026) — Zellige marocain : le gouvernement fera face à toutes les tentatives de spoliation du produit patrimonial national authentique", "url": "https://maroc.ma/fr/actualites/zellige-marocain-le-gouvernement-fera-face-toutes-les-tentatives-de-spoliation-du-produit-patrimonial" },
+      { "titre": "Le Desk (07/12/2026) — Zellige : le Maroc vise une inscription à l'Unesco l'an prochain", "url": "https://ledesk.ma/2026/12/07/zellige-le-maroc-vise-une-inscription-a-lunesco-lan-prochain/" }
+    ],
+    "associes": ["zellige-art-eternel", "caftan-unesco-2025", "sparterie-unesco-sauvegarde-urgente"]
+  },
+  {
+    "id": "tourisme-onmt-bilan-2026",
+    "rubrique": "actualites",
+    "categorie": "economie",
+    "publie": "2026-12-21",
+    "maj": "2026-12-21",
+    "fichier": "actualites/tourisme-onmt-bilan-2026.md",
+    "image": {
+      "src": "src/assets/vip/univers-medina.webp",
+      "alt": { "fr": "Médina marocaine — visuel de présentation", "en": "Moroccan medina — presentation visual" },
+      "credit": "Visuel de présentation VIP Marocain (illustration)"
+    },
+    "titre": {
+      "fr": "Tourisme : 17,38 millions de visiteurs à fin octobre 2026, l'ONMT vise 21,8 millions en 2027",
+      "en": "Tourism: 17.38 million visitors by end October 2026, ONMT targets 21.8 million in 2027"
+    },
+    "resume": {
+      "fr": "Le 17 décembre 2026, le conseil d'administration de l'ONMT a présenté son bilan : 17,38 millions de touristes à fin octobre (+5 %), 38,57 millions de nuitées (+8 %), 131,8 milliards de dirhams de recettes (+13 %). Objectif 2027 : 21,8 millions d'arrivées.",
+      "en": "On 17 December 2026, the ONMT board presented its results: 17.38 million tourists by end October (+5%), 38.57 million overnight stays (+8%), 131.8 billion dirhams in receipts (+13%). 2027 target: 21.8 million arrivals."
+    },
+    "corps": {
+      "fr": [
+        "Le 17 décembre 2026 à Rabat, le conseil d'administration de l'Office national marocain du tourisme (ONMT) a présenté son bilan et ses orientations pour 2027. Les chiffres communiqués : 17,38 millions de touristes accueillis à fin octobre 2026, en progression de 5 % par rapport à 2025 ; 38,57 millions de nuitées (+8 %) ; 131,8 milliards de dirhams de recettes touristiques (+13 %). Au premier semestre 2026, les arrivées internationales au Maroc ont progressé de 6 %, contre 0,4 % à l'échelle mondiale, selon l'ONMT.",
+        "Côté connectivité, la capacité aérienne contractuelle a atteint 13,39 millions de sièges en 2026 (+8,6 %), avec un réseau de 335 routes et 35 nouvelles liaisons ouvertes. Pour 2027, l'ONMT fixe un objectif de 21,8 millions d'arrivées et de 14,47 millions de sièges, dans le cadre de sa stratégie « From Strong to Stronger » 2026-2030, qui veut placer le Maroc parmi les dix destinations touristiques les plus désirables au monde.",
+        "Précision de méthode : les 21,8 millions sont un objectif, pas un résultat. Et les chiffres à fin octobre ne sont pas le bilan de l'année complète. VIP Marocain publiera le bilan annuel lorsqu'il sera officiel, sans anticiper les records."
+      ],
+      "en": [
+        "On 17 December 2026 in Rabat, the board of the Moroccan National Tourist Office (ONMT) presented its results and its direction for 2027. The figures released: 17.38 million tourists welcomed by end October 2026, up 5% on 2025; 38.57 million overnight stays (+8%); 131.8 billion dirhams in tourism receipts (+13%). In the first half of 2026, international arrivals in Morocco grew by 6%, against 0.4% worldwide, according to the ONMT.",
+        "On connectivity, contracted air capacity reached 13.39 million seats in 2026 (+8.6%), with a network of 335 routes and 35 new routes opened. For 2027, the ONMT sets a target of 21.8 million arrivals and 14.47 million seats, under its \u201cFrom Strong to Stronger\u201d 2026-2030 strategy, which aims to place Morocco among the world's ten most desirable tourist destinations.",
+        "A note on method: 21.8 million is a target, not a result. And end-October figures are not the full-year balance. VIP Marocain will publish the annual results when they are official, without anticipating records."
+      ]
+    },
+    "sources": [
+      { "titre": "LeNew.ma (18/12/2026) — Tourisme : l'ONMT vise 21,8 millions d'arrivées en 2027", "url": "https://lenew.ma/tourisme-lonmt-vise-218-millions-darrivees-en-2027-et-mise-sur-les-experiences-touristiques/" },
+      { "titre": "Challenge.ma (18/12/2026) — L'ONMT boucle l'année sur une note positive, prépare une nouvelle phase en 2027", "url": "https://www.challenge.ma/lonmt-boucle-lannee-sur-une-note-positive-prepare-une-nouvelle-phase-en-2027-328270/" }
+    ],
+    "associes": ["zellige-dossier-unesco-2027", "maroc-2030-hotes-confirmes"]
+  },
+  {
+    "id": "frmf-lekjaa-mandat-2030",
+    "rubrique": "maroc2030",
+    "categorie": "sport",
+    "publie": "2026-12-21",
+    "maj": "2026-12-21",
+    "fichier": "actualites/frmf-lekjaa-mandat-2030.md",
+    "image": {
+      "src": "src/assets/vip/hero-vip.webp",
+      "alt": {
+        "fr": "Visuel VIP Marocain — le Maroc accueille le monde",
+        "en": "VIP Marocain visual — Morocco welcomes the world"
+      },
+      "credit": "Visuel de présentation VIP Marocain (illustration)"
+    },
+    "titre": {
+      "fr": "Football marocain : Fouzi Lekjaa réélu à la tête de la FRMF, un mandat qui court jusqu'au Mondial 2030",
+      "en": "Moroccan football: Fouzi Lekjaa re-elected FRMF president, a term running to the 2030 World Cup"
+    },
+    "resume": {
+      "fr": "Le 12 décembre 2026 à Maâmora, Fouzi Lekjaa, seul candidat, a été réélu à l'unanimité pour un quatrième mandat de quatre ans à la présidence de la Fédération royale marocaine de football.",
+      "en": "On 12 December 2026 in Maâmora, Fouzi Lekjaa, the sole candidate, was unanimously re-elected for a fourth four-year term as president of the Royal Moroccan Football Federation."
+    },
+    "corps": {
+      "fr": [
+        "Le samedi 12 décembre 2026, l'assemblée générale ordinaire et élective de la Fédération royale marocaine de football (FRMF), réunie au Complexe Mohammed VI de football à Maâmora, près de Salé, a réélu Fouzi Lekjaa à la présidence. Seul candidat après la clôture des candidatures le 4 décembre, il a obtenu l'unanimité des délégués des clubs présents.",
+        "Il s'agit de son quatrième mandat de quatre ans, à la tête d'une fédération qu'il dirige depuis 2014. Ce mandat couvre l'échéance majeure du football marocain : la Coupe du monde 2030, coorganisée avec l'Espagne et le Portugal, pour laquelle le Maroc est déjà automatiquement qualifié. Abdeslam Belkchour, président de la Ligue nationale de football professionnel, devient premier vice-président et président délégué.",
+        "Fait établi, donc : la gouvernance du football marocain est fixée jusqu'en 2030. Ce qui reste en attente ne change pas : la FIFA n'a toujours publié ni la liste définitive des stades et des villes, ni le stade de la finale. VIP Marocain continuera de distinguer le confirmé de l'en attente."
+      ],
+      "en": [
+        "On Saturday 12 December 2026, the ordinary and electoral general assembly of the Royal Moroccan Football Federation (FRMF), meeting at the Mohammed VI Football Complex in Maâmora, near Salé, re-elected Fouzi Lekjaa as president. The sole candidate after nominations closed on 4 December, he won the unanimous vote of the club delegates present.",
+        "This is his fourth four-year term, leading a federation he has headed since 2014. The term covers Moroccan football's defining deadline: the 2030 World Cup, co-hosted with Spain and Portugal, for which Morocco has already qualified automatically. Abdeslam Belkchour, president of the National Professional Football League, becomes first vice-president and delegated president.",
+        "An established fact, then: Moroccan football's leadership is set until 2030. What remains pending is unchanged: FIFA has still published neither the final list of stadiums and cities, nor the final venue. VIP Marocain will keep separating the confirmed from the pending."
+      ]
+    },
+    "sources": [
+      {
+        "titre": "Le Desk — FRMF : Fouzi Lekjaa rempile pour un 4e mandat (12/12/2026)",
+        "url": "https://ledesk.ma/encontinu/frmf-fouzi-lekjaa-rempile-pour-un-4e-mandat/"
+      },
+      {
+        "titre": "Maroc Hebdo — Fouzi Lekjaa reconduit à la présidence de la FRMF jusqu'en 2030 (12/12/2026)",
+        "url": "https://www.maroc-hebdo.com/article/fouzi-lekjaa-reconduit-a-la-presidence-de-la-frmf-jusquen-2030"
+      }
+    ],
+    "associes": [
+      "maroc-2030-quotas-fifa",
+      "maroc-2030-hotes-confirmes"
+    ]
+  },
+  {
+    "id": "sparterie-unesco-sauvegarde-urgente",
+    "rubrique": "actualites",
+    "categorie": "patrimoine",
+    "publie": "2026-12-21",
+    "maj": "2026-12-21",
+    "fichier": "actualites/sparterie-unesco-sauvegarde-urgente.md",
+    "image": {
+      "src": "src/assets/vip/art-tissage.webp",
+      "alt": {
+        "fr": "Tissage artisanal marocain — visuel de présentation",
+        "en": "Moroccan artisanal weaving — presentation visual"
+      },
+      "credit": "Visuel de présentation VIP Marocain (illustration, pas une photographie d'archive)"
+    },
+    "titre": {
+      "fr": "Sparterie : le tressage de l'alfa marocain inscrit par l'UNESCO sur la Liste de sauvegarde urgente",
+      "en": "Esparto craft: Morocco's alfa braiding inscribed by UNESCO on the Urgent Safeguarding List"
+    },
+    "resume": {
+      "fr": "Le 1er décembre 2026 à Xiamen, l'UNESCO a inscrit les savoir-faire de la sparterie du Maroc et de l'Espagne sur la Liste du patrimoine culturel immatériel nécessitant une sauvegarde urgente.",
+      "en": "On 1 December 2026 in Xiamen, UNESCO inscribed the esparto craft skills of Morocco and Spain on the List of Intangible Cultural Heritage in Need of Urgent Safeguarding."
+    },
+    "corps": {
+      "fr": [
+        "Le mardi 1er décembre 2026, à Xiamen en Chine, lors de la 21e session du Comité intergouvernemental de sauvegarde du patrimoine culturel immatériel, l'UNESCO a inscrit « Sparterie : connaissances, savoir-faire et pratiques » sur la Liste du patrimoine culturel immatériel nécessitant une sauvegarde urgente. La candidature était conjointe, portée par le Maroc et l'Espagne.",
+        "La sparterie travaille les fibres de graminées des zones semi-arides de la Méditerranée occidentale : l'alfa au Maroc, le sparte en Espagne. Côté marocain, la récolte de l'alfa se fait à la main, puis les fibres sont préparées, parfois teintées, avant d'être tressées ou tissées en nattes, paniers et objets du quotidien. Précision importante : la Liste de sauvegarde urgente n'est pas un palmarès ; elle signale un savoir-faire dont la viabilité est en déclin malgré les efforts des communautés, à la différence de la Liste représentative où figure par exemple le caftan marocain.",
+        "Les deux pays ont élaboré un plan de sauvegarde commun sur quatre ans : échanges entre artisans, ateliers de formation et relance des techniques les plus menacées. VIP Marocain suivra ce plan, car derrière chaque natte d'alfa, il y a des mains, des gestes et une mémoire des terres sèches du Royaume."
+      ],
+      "en": [
+        "On Tuesday 1 December 2026 in Xiamen, China, during the 21st session of the Intergovernmental Committee for the Safeguarding of the Intangible Cultural Heritage, UNESCO inscribed “Esparto craft: knowledge, skills and practices” on the List of Intangible Cultural Heritage in Need of Urgent Safeguarding. The nomination was joint, submitted by Morocco and Spain.",
+        "Esparto craft works the fibres of grasses from the semi-arid western Mediterranean: alfa in Morocco, esparto in Spain. On the Moroccan side, alfa is harvested by hand, then the fibres are prepared, sometimes dyed, before being braided or woven into mats, baskets and everyday objects. An important precision: the Urgent Safeguarding List is not an honour roll; it flags a skill whose viability is declining despite community efforts, unlike the Representative List where, for example, the Moroccan caftan appears.",
+        "The two countries have drawn up a joint four-year safeguarding plan: exchanges between artisans, training workshops and revival of the most threatened techniques. VIP Marocain will follow this plan, because behind every alfa mat there are hands, gestures and a memory of the Kingdom's dry lands."
+      ]
+    },
+    "sources": [
+      {
+        "titre": "Maroc.ma (MAP, 01/12/2026) — La sparterie maroco-espagnole inscrite sur la Liste de sauvegarde urgente de l'UNESCO",
+        "url": "https://maroc.ma/fr/actualites/patrimoine-immateriel-la-sparterie-maroco-espagnole-inscrite-sur-la-liste-de-sauvegarde-urgente-de"
+      },
+      {
+        "titre": "Biladi — L'UNESCO inscrit la sparterie maroco-espagnole sur sa Liste de sauvegarde urgente (01/12/2026)",
+        "url": "https://www.biladi.ma/lunesco-inscrit-la-sparterie-maroco-espagnole-sur-sa-liste-de-sauvegarde-urgente/"
+      }
+    ],
+    "associes": [
+      "caftan-unesco-2025",
+      "zellige-art-eternel"
+    ]
+  },
   {
     "id": "maroc-2030-quotas-fifa",
     "rubrique": "maroc2030",
@@ -259,19 +436,19 @@ export const ARTICLES = [
   },
   {
     id: 'maroc-2030-stades', rubrique: 'maroc2030', categorie: 'infrastructures',
-    publie: '2026-12-17', maj: '2026-12-17', fichier: 'actualites/maroc-2030-stades.md',
+    publie: '2026-12-17', maj: '2026-12-21', fichier: 'actualites/maroc-2030-stades.md',
     image: { src: 'src/assets/vip/univers-medina.webp', alt: { fr: 'Médina marocaine — visuel de présentation', en: 'Moroccan medina — presentation visual' }, credit: 'Visuel de présentation VIP Marocain (illustration)' },
     titre: { fr: 'Stades marocains 2030 : six villes candidates, décision FIFA en attente', en: 'Moroccan stadiums 2030: six candidate cities, FIFA decision pending' },
-    resume: { fr: 'Casablanca-Benslimane, Rabat, Tanger, Marrakech, Fès et Agadir figurent au dossier de candidature. Au 17 décembre 2026, la FIFA n’a pas publié la liste définitive ni choisi le stade de la finale.', en: 'Casablanca-Benslimane, Rabat, Tangier, Marrakech, Fez and Agadir feature in the bid. As of 17 December 2026, FIFA has not published the final list nor chosen the final venue.' },
+    resume: { fr: 'Casablanca-Benslimane, Rabat, Tanger, Marrakech, Fès et Agadir figurent au dossier de candidature. Au 21 décembre 2026, la FIFA n’a pas publié la liste définitive ni choisi le stade de la finale.', en: 'Casablanca-Benslimane, Rabat, Tangier, Marrakech, Fez and Agadir feature in the bid. As of 21 December 2026, FIFA has not published the final list nor chosen the final venue.' },
     corps: {
       fr: [
         'Le dossier de candidature propose six stades marocains : le Grand Stade Hassan II à Benslimane (environ 115 000 places, en construction, livraison visée fin 2027), Tanger, Rabat (stade Prince Moulay Abdellah reconstruit, ouvert en septembre 2025), Fès, Agadir et Marrakech. Ces capacités, issues du dossier et de la presse, évolueront avec les travaux.',
-        'Point de vigilance : au 17 décembre 2026, la FIFA n’a publié ni la sélection finale des stades et villes, ni la répartition des matches, ni le stade de la finale — la FIFA a déclaré en septembre 2026 qu’« aucune décision finale » n’avait été prise. Certains sites présentent la liste comme confirmée : tant que la FIFA ne publie pas sa sélection, il s’agit d’une proposition.',
+        'Point de vigilance : au 21 décembre 2026, la FIFA n’a toujours publié ni la sélection finale des stades et villes, ni la répartition des matches, ni le stade de la finale — la FIFA a déclaré en septembre 2026 qu’« aucune décision finale » n’avait été prise. Certains sites présentent la liste comme confirmée : tant que la FIFA ne publie pas sa sélection, il s’agit d’une proposition.',
         'Côté transports, la LGV Kénitra-Marrakech est en construction pour une mise en service annoncée en septembre 2029 ; la LGV Marrakech-Agadir relève d’un programme 2030-2035 et ne roulera pas pour le Mondial selon les sources consultées. VIP Marocain actualisera cette rubrique chaque semaine, sources officielles d’abord.',
       ],
       en: [
         'The bid proposes six Moroccan stadiums: the Grand Stade Hassan II in Benslimane (around 115,000 seats, under construction, delivery targeted for late 2027), Tangier, Rabat (the rebuilt Prince Moulay Abdellah Stadium, opened September 2025), Fez, Agadir and Marrakech. These capacities, from the bid and the press, will evolve as work progresses.',
-        'A word of caution: as of 17 December 2026, FIFA has published neither the final stadium and city selection, nor the match allocation, nor the final venue — FIFA stated in September 2026 that “no final decision” had been taken. Some websites present the list as confirmed: until FIFA publishes its selection, it remains a proposal.',
+        'A word of caution: as of 21 December 2026, FIFA has still published neither the final stadium and city selection, nor the match allocation, nor the final venue — FIFA stated in September 2026 that “no final decision” had been taken. Some websites present the list as confirmed: until FIFA publishes its selection, it remains a proposal.',
         'On transport, the Kenitra–Marrakech high-speed line is under construction with opening announced for September 2029; the Marrakech–Agadir line belongs to a 2030–2035 programme and will not run for the World Cup according to consulted sources. VIP Marocain will update this section weekly, official sources first.',
       ],
     },

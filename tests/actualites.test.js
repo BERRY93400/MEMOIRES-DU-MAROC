@@ -3,9 +3,9 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { ARTICLES, CATEGORIES, renderRubrique } from '../src/actualites.js';
 
-test('actualités + Maroc 2030 : 3 + 2 articles FR/EN sourcés, fichiers et images existent', () => {
-  assert.equal(ARTICLES.filter((a) => a.rubrique === 'actualites').length, 3);
-  assert.equal(ARTICLES.filter((a) => a.rubrique === 'maroc2030').length, 2);
+test('actualités + Maroc 2030 : 8 + 4 articles FR/EN sourcés, fichiers et images existent', () => {
+  assert.equal(ARTICLES.filter((a) => a.rubrique === 'actualites').length, 8);
+  assert.equal(ARTICLES.filter((a) => a.rubrique === 'maroc2030').length, 4);
   const ids = new Set(ARTICLES.map((a) => a.id));
   assert.equal(ids.size, ARTICLES.length);
   for (const a of ARTICLES) {
@@ -29,6 +29,8 @@ test('faits clés : UNESCO caftan 10/12/2025, FIFA 2030 confirmé vs en attente'
   assert.match(all, /11 décembre 2024/);
   assert.match(all, /aucune décision finale/);
   assert.doesNotMatch(all, /finale au Grand Stade Hassan II confirmée/);
+  assert.match(all, /17,38 millions/); assert.match(all, /21,8 millions/); assert.match(all, /dossier.*2027|2027.*UNESCO/); assert.doesNotMatch(all, /zellige marocain inscrit.*UNESCO.*2026/);
+  assert.match(all, /16 décembre 2026/); assert.match(all, /Tareq Bakari/); assert.match(all, /24 sites/); assert.match(all, /sauvegarde urgente/); assert.match(all, /12 décembre 2026/); assert.match(all, /quatrième mandat/);
 });
 
 test('rendu rubriques 4 langues interface, catégories et filtre', () => {
