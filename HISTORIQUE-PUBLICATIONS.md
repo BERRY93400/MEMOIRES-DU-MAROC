@@ -68,3 +68,21 @@ en préparation, prêt ou publié — jamais d'avance sur les faits.
 - EN/AR/ES : prêtes, publication dans la semaine sur validation. Mises à jour quotidiennes des nouveautés finale 2030 ajoutées au cron 9 h sur demande de Broklin (19/12) : nouveauté vérifiée présentée pour validation, sinon une ligne « aucune nouveauté », jamais finale attribuée tant que FIFA n'a pas décidé.
 
 | 6 | 2026-12-20 | Volubilis | Volubilis, la cité romaine aux mosaïques au pied du Zerhoun / Volubilis, the Roman City of Mosaics at the Foot of Mount Zerhoun | UNESCO bien n°836 (1997), Wikipédia FR/EN (repérage et recoupement), notice interne « volubilis » — URLs dans histoires/06-volubilis.md | 3 photos libres (volubilis-01/02/03.jpg) via Wikimedia Commons : CarlOttersen CC BY-SA 4.0, CarlOttersen CC BY-SA 4.0, Christian Rosenbaum CC BY-SA 3.0 — crédits dans histoires/06-volubilis.md | publié le 2026-12-20 sous feu vert quotidien (liens ci-dessous après publication) ; musique originale nouvelle « Oud ancien de Walili », différente de Tafraoute ; prochain lieu annoncé : Meknès |
+
+## 2026-12-20 — Volubilis (feu vert permanent quotidien)
+- Site : branche histoire-volubilis, tests 71/71, PR n°10 fusionnée (merge d9ece13), site et article vérifiés HTTP 200, photos affichées via miniatures Wikimedia Commons créditées (upload des fichiers locaux bloqué : navigateur GitHub non connecté, fichiers prêts en local).
+- Instagram : https://www.instagram.com/reel/DhKn01HuWwq/
+- Facebook : https://facebook.com/reel/1888158685540544/
+- X : https://x.com/MustaphaJebbo10/status/2134589758219116831 (fil 2 posts, photo arc de Caracalla)
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7721324420047899926 (étiquette IA)
+- YouTube : https://youtube.com/shorts/oqcj2TcBvck (IA déclarée)
+- Snapchat : pack app seulement (~/workspace/proactivity/volubilis-snapchat-pack.md), non confirmé publié.
+- Musique originale nouvelle « Oud ancien de Walili », différente de Tafraoute. Prochain lieu annoncé : Meknès.
+- Campagne Finale 2030 : aucune décision FIFA nouvelle au 20/12 au matin, finale toujours non attribuée ; pas de deuxième publication campagne ce jour-là, V2 EN programmée à midi (cron finale-2030-en-20-dec). Suite AR 21/12, ES 22/12.
+
+## 2026-12-20 — Campagne Finale 2030 EN + grande vidéo YouTube Fès
+- Finale 2030 EN : Instagram https://www.instagram.com/reel/DhLD1K0sgwJ/ · Facebook https://facebook.com/reel/1635420187888580/ · X https://x.com/MustaphaJebbo10/status/2134650301550370973 · TikTok https://www.tiktok.com/@zoogataga93400/video/7721387726750092566 · YouTube https://youtube.com/shorts/iYNMGRgSIb0 ; Snapchat pack app, non publié. FIFA toujours sans décision sur le stade de la finale.
+- Grande vidéo YouTube hebdomadaire n°1, Fès 11 min, validée par Broklin : https://youtu.be/8lhkBgdYWJs (7 vues relevées le 20/12 vers 17 h 55).
+- Bilan hebdomadaire du dimanche 20/12 : voir bilan-hebdo-2026-12-20.md (hidden_files de l'objectif). Instagram 72 abonnés, meilleure publication Tafraoute 144 vues.
+
+| 7 | 2026-12-21 | Meknès | Meknès, la capitale de Moulay Ismaïl et de Bab Mansour / Meknes, the Capital of Moulay Ismail and Bab Mansour | UNESCO bien n°793 (1996), Wikipédia FR/EN (repérage et recoupement), notice interne « alaouites » — URLs dans histoires/07-meknes.md | 3 photos libres (meknes-01/02/03.jpg) via Wikimedia Commons : Jerzy Strzelecki CC BY 3.0, puffin11k CC0, bobistraveling CC BY 2.0 — crédits dans histoires/07-meknes.md | publié le 2026-12-21 sous feu vert quotidien (liens ci-dessous après publication) ; musique originale nouvelle « Tarija impériale de Meknès », différente de Volubilis ; prochain lieu annoncé : Rabat ; question ville de Broklin posée, réponses réelles à compter le 22/12 |
