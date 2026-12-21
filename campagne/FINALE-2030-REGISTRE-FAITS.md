@@ -1,0 +1,44 @@
+# Registre des faits — Campagne Finale 2030 au Maroc (vérifié 19/12/2026)
+
+Règle : pas de source = pas de publication. Formules autorisées : mérite / soutient / rêve / candidat. Jamais « finale attribuée au Maroc ».
+
+## Faits vérifiés
+| Fait | Valeur | Source |
+|---|---|---|
+| Hôtes 2030 | Maroc, Espagne, Portugal confirmés 11/12/2024 | FIFA (repris recherche 19/12) |
+| Grand Stade Hassan II | Benslimane (El Mansouria), ~115 000 places prévues, en construction, livraison visée fin 2027 | morocco2030travel.com/fr/articles/grand-stade-hassan-ii ; curiousmorocco.com (vérifié déc. 2026) |
+| Décision FIFA finale | NON prise au 19/12/2026 ; « en temps voulu » (5 août + 11 sept. 2026, AFP) ; décision possiblement 2028 (Mundo Deportivo via Morocco World News, 2 oct. 2026) | playoffhotels.com/events/world-cup-final ; lesmre.com (Ouest-France 14/11/2026) ; direktinfo.live 15/12/2026 |
+| Camp Nou | ~105 000 places prévues à l'achèvement (saison 2028/29 selon club) ; 62 652 autorisées depuis 10/03/2026 | fcbarcelona.com via barcelona.com/fr/fc-barcelone/nouveau-camp-nou ; gogoalmaps vérifié 15/12/2026 |
+| Bernabéu | 83 186 places depuis rénovation 2024 | fr.wikipedia.org/wiki/Stade_Santiago-Bernabéu ; en.wikipedia.org/wiki/Bernabéu_Stadium |
+
+## Écart signalé (registre des problèmes)
+- Bernabéu : ~78 000 (Arsenal.com, 78 297, probablement jauge match), ~80 242 (listing ville Madrid sept. 2026), ~81 000 (communication arrondie Real), **83 186 (registre technique LaLiga / Wikipédia)**, ~85 000/85 454 (annuaires anciens, recherche précédente). **Valeur retenue campagne : 83 186**, ou ne pas citer de chiffre Bernabéu dans la vidéo 1 (choix fait : aucun chiffre adverse dans les vidéos, respect Espagne/Portugal).
+- Note évaluation FIFA des 3 stades : 4,2/5 (morocco2030travel) vs 4,3 (playoffhotels) : écart non tranché, ne pas publier ce chiffre.
+
+## Non vérifié / à ne pas publier
+- % avancement chantier Hassan II, nombre d'ouvriers, coût exact : sources secondaires divergentes, suivi chantier seulement si source datée vérifiée.
+- Date exacte décision FIFA : non annoncée officiellement.
+- Photos libres stade/joueurs : non trouvées avec licence claire dans le temps imparti → illustrations originales identifiées, silhouettes, noms en texte. Aucun visage réel généré.
+
+## Opinion (campagne, à présenter comme telle)
+- « La finale mérite le plus grand stade du monde », « le Maroc mérite la finale » : opinion VIP Marocain, pas un fait.
+
+## Auto-audit
+- Vidéos : aucun chiffre adverse, aucune attaque Espagne/Portugal/FIFA, FIFA non-décision dite dans les 4 langues, voix IA déclarée, illustrations étiquetées « pas une photo ».
+- Limites : voix arabe standard sans relecture native ; sous-titres AR/ES incrustés en FR/EN selon version (voir brouillons) ; prononciation non écoutée humainement.
+
+## V2 (19/12/2026) — vraies photos football libres + maquette étiquetée
+- Équipe du Maroc vs Paraguay 31/03/2026, Abdelali Bentarki, CC BY, https://commons.wikimedia.org/wiki/File:Moroccan_national_team_vs_Paraguay.jpg
+- Stade Moulay Abdellah intérieur, Maroc-Niger 05/09/2025, Reda Benkhadra, CC BY-SA, https://commons.wikimedia.org/wiki/File:Moulay_Abdellah_Stadium_-_interior.jpg
+- Achraf Hakimi France-Maroc Coupe du monde 2026, Bryan Berlin, CC BY-SA, https://commons.wikimedia.org/wiki/File:Achraf_Hakimi_France_v_Morocco_9_July_2026-037.jpg
+- Maquettes Hassan II : illustrations générées originales, étiquetées « Maquette illustrée — pas une photo » dans la vidéo. Aucune image FIFA/agence protégée.
+- Musique V2 : composition originale multi-instruments (bendir/tarija, guembri, cordes, oud, ambiance foule synthétisée), différente par langue, aucune piste libre qualité retenue — dit honnêtement.
+
+## Vérification du 20/12/2026 (run histoire 9 h, anti-doublon)
+- Aucune décision FIFA nouvelle trouvée : la FIFA n'a toujours pas choisi le stade de la finale (recherche presse du 20/12/2026 au matin : curiousmorocco.com vérifié déc. 2026, moroccoforyou.com 6/12/2026, actufoot.fr débat Louzán/Tebas des 14-16/12/2026 — déclarations et projections, aucune décision). Formule inchangée : candidat / mérite / rêve, jamais finale attribuée.
+- Débat public récent (à ne pas publier comme fait nouveau sans source primaire) : propos rapportés de dirigeants espagnols et projection AS d'une répartition 8/6/2 stades, présentés par leurs sources comme projections, pas comme décision FIFA.
+- Publication campagne du 20/12 : uniquement la V2 EN programmée à midi (cron finale-2030-en-20-dec). Suite : AR 21/12, ES 22/12, puis nouveaux angles en rotation.
+
+## Vérification du 21/12/2026 (run histoire 9 h)
+- Aucune décision FIFA nouvelle trouvée : la FIFA n'a toujours pas choisi le stade de la finale (recherche presse du 21/12/2026 au matin : morocco2030travel.com, moroccoforyou.com 6/12/2026, direktinfo.live 15/12/2026 — tous : aucune décision finale, décision « en temps voulu »). Formule inchangée : candidat / mérite / rêve, jamais finale attribuée.
+- Publication campagne du 21/12 : V2 AR (rotation FR 19/12, EN 20/12, AR 21/12, ES 22/12), une seule publication campagne ce jour-là.

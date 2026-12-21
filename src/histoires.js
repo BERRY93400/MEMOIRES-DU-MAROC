@@ -85,6 +85,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Decumanus_Maximus.jpg/960px-Decumanus_Maximus.jpg', alt: { fr: 'Le Decumanus Maximus de Volubilis, grande rue pavée bordée de colonnes et arcades, porte au fond', en: 'The Decumanus Maximus of Volubilis, paved main street lined with columns and arcades, gate in the distance' }, credit: 'Christian Rosenbaum, via Wikimedia Commons — CC BY-SA 3.0' },
     ],
   },
+  {
+    jour: 7,
+    lieu: { fr: 'Meknès', en: 'Meknes' },
+    titre: {
+      fr: 'Meknès, la capitale de Moulay Ismaïl et de Bab Mansour',
+      en: 'Meknes, the Capital of Moulay Ismail and Bab Mansour',
+    },
+    fichier: 'histoires/07-meknes.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Bab_Mansour_gate.jpg/960px-Bab_Mansour_gate.jpg', alt: { fr: 'Bab Mansour à Meknès, grande porte couverte de zellige vert et de calligraphie face à la place el-Hedim', en: 'Bab Mansour in Meknes, the great gate covered in green zellige and calligraphy facing el-Hedim square' }, credit: 'Jerzy Strzelecki, via Wikimedia Commons — CC BY 3.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Meknes_%285685102088%29.jpg/960px-Meknes_%285685102088%29.jpg', alt: { fr: 'Arches en enfilade des écuries Heri Souani à Meknès, murs de pisé ocre sous un olivier', en: 'Receding arches of the Heri Souani stables in Meknes, ochre rammed-earth walls beneath an olive tree' }, credit: 'puffin11k, via Wikimedia Commons — CC0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Royal_Granaries_and_Stables_Meknes_Morocco_161231_%2849682801411%29.jpg/960px-Royal_Granaries_and_Stables_Meknes_Morocco_161231_%2849682801411%29.jpg', alt: { fr: 'Intérieur voûté des greniers royaux Heri Souani à Meknès, arches successives vers la lumière', en: 'Vaulted interior of the Heri Souani royal granaries in Meknes, successive arches toward the light' }, credit: 'bobistraveling, via Wikimedia Commons — CC BY 2.0' },
+    ],
+  },
 ];
 
 const UI = {
