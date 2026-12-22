@@ -99,6 +99,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Royal_Granaries_and_Stables_Meknes_Morocco_161231_%2849682801411%29.jpg/960px-Royal_Granaries_and_Stables_Meknes_Morocco_161231_%2849682801411%29.jpg', alt: { fr: 'Intérieur voûté des greniers royaux Heri Souani à Meknès, arches successives vers la lumière', en: 'Vaulted interior of the Heri Souani royal granaries in Meknes, successive arches toward the light' }, credit: 'bobistraveling, via Wikimedia Commons — CC BY 2.0' },
     ],
   },
+  {
+    jour: 8,
+    lieu: { fr: 'Rabat', en: 'Rabat' },
+    titre: {
+      fr: 'Rabat, la capitale entre fleuve et océan',
+      en: 'Rabat, the Capital Between River and Ocean',
+    },
+    fichier: 'histoires/08-rabat.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Hassan_Tower%2C_Rabat_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86%29.jpg/960px-Hassan_Tower%2C_Rabat_%28%D8%B5%D9%88%D9%85%D8%B9%D8%A9_%D8%AD%D8%B3%D8%A7%D9%86%29.jpg', alt: { fr: 'La tour Hassan à Rabat, minaret almohade inachevé en pierre ocre aux motifs sculptés, palmier et colonnes au premier plan', en: 'The Hassan Tower in Rabat, unfinished Almohad minaret in ochre stone with carved patterns, palm tree and columns in the foreground' }, credit: 'Petar Milošević, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Rabat_Kasbah_Oudayas_%281%29.jpg/960px-Rabat_Kasbah_Oudayas_%281%29.jpg', alt: { fr: 'Murailles crénelées ocre de la kasbah des Oudayas à Rabat et sa porte monumentale sculptée, palmiers au premier plan', en: 'Ochre crenellated walls of the Kasbah of the Udayas in Rabat and its carved monumental gate, palm trees in the foreground' }, credit: 'Rémi Jouan, via Wikimedia Commons — CC BY-SA 3.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Rabat%2C_Chellah_necropolis_entrance.jpg/960px-Rabat%2C_Chellah_necropolis_entrance.jpg', alt: { fr: 'Porte monumentale du Chellah à Rabat, arc en fer à cheval sculpté entre deux tours de pierre', en: 'Monumental gate of the Chellah in Rabat, carved horseshoe arch between two stone towers' }, credit: 'Davide Cesare Veniani, via Wikimedia Commons — CC BY-SA 3.0' },
+    ],
+  },
 ];
 
 const UI = {

@@ -42,3 +42,10 @@ Règle : pas de source = pas de publication. Formules autorisées : mérite / so
 ## Vérification du 21/12/2026 (run histoire 9 h)
 - Aucune décision FIFA nouvelle trouvée : la FIFA n'a toujours pas choisi le stade de la finale (recherche presse du 21/12/2026 au matin : morocco2030travel.com, moroccoforyou.com 6/12/2026, direktinfo.live 15/12/2026 — tous : aucune décision finale, décision « en temps voulu »). Formule inchangée : candidat / mérite / rêve, jamais finale attribuée.
 - Publication campagne du 21/12 : V2 AR (rotation FR 19/12, EN 20/12, AR 21/12, ES 22/12), une seule publication campagne ce jour-là.
+
+## Vérification du 22/12/2026 (run histoire 9 h)
+- Aucune décision FIFA nouvelle trouvée : la FIFA n'a toujours pas choisi le stade de la finale (recherche presse du 22/12/2026 au matin : mediaterranee.com 20/12/2026, curiousmorocco.com vérifié déc. 2026, direktinfo.live 15/12/2026 — tous : aucune décision finale). Formule inchangée : candidat / mérite / rêve, jamais finale attribuée.
+- Fait récent sourcé, absent du registre au 21/12 : conseil FIFA à Doha le 16/12/2026 — Mondial 2030 maintenu à 48 équipes, 6 pays hôtes qualifiés d'office dont le Maroc, quotas par confédération fixés (CAF : 9 places directes dont le Maroc), finale le 21 juillet 2030, stade de la finale toujours non désigné (theScore/AP 16/12/2026, OneFootball sur communiqué FIFA du 16/12).
+- Chantier Hassan II : pas d'avancement nouveau daté des 21-22/12 trouvé ; dernier fait daté vérifié : pose du mât MAT24 annoncée le 07/12/2026 (SGTM/Inframet via Médias24 repris par Kora) — à ne pas republier comme nouveauté du jour.
+- Rumeur « soutien unanime au sein de la FIFA pour Benslimane » (KoraMaroc, sans source officielle) : non vérifiée, à ne pas publier.
+- Publication campagne du 22/12 : V2 ES (rotation FR 19/12, EN 20/12, AR 21/12, ES 22/12), une seule publication campagne ce jour-là. Ensuite : nouveaux angles en rotation FR/EN/AR/ES.

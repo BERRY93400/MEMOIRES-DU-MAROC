@@ -54,7 +54,7 @@ test('histoire par jour : jour 2 Chefchaouen FR/EN + résumé AR, photos libres 
 test('histoire par jour : jour 3 Aït-Ben-Haddou FR/EN + résumé AR, photos libres créditées, brouillon non publié', () => {
   const h = HISTOIRES.find((x) => x.jour === 3);
   assert.ok(h, 'entrée jour 3 présente');
-  assert.equal(HISTOIRES.length, 7);
+  assert.equal(HISTOIRES.length, 8);
   assert.equal(h.fichier, 'histoires/03-ait-ben-haddou.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -154,8 +154,8 @@ test('histoire par jour : Volubilis FR/EN + résumé AR, sans numérotation, app
 });
 
 test('histoire par jour : Meknès FR/EN + résumé AR, sans numérotation, appel abonnement, annonce Rabat, question ville, photos libres créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
-  assert.equal(h.lieu.fr, 'Meknès');
+  const h = HISTOIRES.find((x) => x.lieu.fr === 'Meknès');
+  assert.ok(h);
   assert.equal(h.fichier, 'histoires/07-meknes.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -176,10 +176,36 @@ test('histoire par jour : Meknès FR/EN + résumé AR, sans numérotation, appel
   const brouillons = fs.readFileSync(new URL('../histoires/07-meknes-brouillons-reseaux.md', import.meta.url), 'utf8');
   assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
   assert.match(brouillons, /Quelle ville du Maroc tu veux voir ensuite \?/);
-  assert.match(renderHistoire('fr'), /Meknès, la capitale de Moulay Ismaïl/);
-  assert.match(renderHistoire('en'), /Meknes, the Capital of Moulay Ismail/);
-  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
-  assert.match(renderHistoire('fr'), /Bab_Mansour_gate/);
+  // rendu = dernière histoire (Rabat), vérifié dans le test Rabat
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 7 \| 2026-12-21 \| Meknès \|/);
+});
+
+test('histoire par jour : Rabat FR/EN + résumé AR, sans numérotation, appel abonnement, annonce El Jadida, photos libres créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(h.lieu.fr, 'Rabat');
+  assert.equal(h.fichier, 'histoires/08-rabat.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpg$/);
+    assert.match(p.credit, /CC BY-SA [34]\.0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /whc\.unesco\.org\/fr\/list\/1401/);
+  assert.match(md, /2012/); assert.match(md, /tour Hassan/); assert.match(md, /1199/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /El Jadida/);
+  assert.match(md, /Subscribe/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  const brouillons = fs.readFileSync(new URL('../histoires/08-rabat-brouillons-reseaux.md', import.meta.url), 'utf8');
+  assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
+  assert.match(renderHistoire('fr'), /Rabat, la capitale entre fleuve et océan/);
+  assert.match(renderHistoire('en'), /Rabat, the Capital Between River and Ocean/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+  assert.match(renderHistoire('fr'), /Hassan_Tower/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 8 \| 2026-12-22 \| Rabat \|/);
 });

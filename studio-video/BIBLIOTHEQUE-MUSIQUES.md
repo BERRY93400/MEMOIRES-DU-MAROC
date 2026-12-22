@@ -39,3 +39,4 @@ sur Pixabay Music et Free Music Archive (filtre CC0/BY uniquement).
 | 17/12/2026 | Signature MAROC VIP | MAROC VIP (synthèse locale) | studio-video/musique | Originale | test-jour-01-fes.mp4 |
 | 20/12/2026 | Oud ancien de Walili | VIP Marocain (synthèse locale) | studio-video/musique/volubilis-oud-ancien.wav | Originale | volubilis-fr/en/ar.mp4 |
 | 21/12/2026 | Tarija impériale de Meknès | VIP Marocain (synthèse locale) | studio-video/musique/meknes-tarija-imperiale.wav | Originale | meknes-fr/en/ar.mp4 |
+| 22/12/2026 | Vague du Bouregreg | VIP Marocain (synthèse locale) | studio-video/musique/rabat-vague-bouregreg.wav | Originale | rabat-fr/en/ar.mp4 |

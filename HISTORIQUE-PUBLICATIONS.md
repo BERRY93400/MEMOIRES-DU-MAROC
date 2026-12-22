@@ -86,3 +86,24 @@ en préparation, prêt ou publié — jamais d'avance sur les faits.
 - Bilan hebdomadaire du dimanche 20/12 : voir bilan-hebdo-2026-12-20.md (hidden_files de l'objectif). Instagram 72 abonnés, meilleure publication Tafraoute 144 vues.
 
 | 7 | 2026-12-21 | Meknès | Meknès, la capitale de Moulay Ismaïl et de Bab Mansour / Meknes, the Capital of Moulay Ismail and Bab Mansour | UNESCO bien n°793 (1996), Wikipédia FR/EN (repérage et recoupement), notice interne « alaouites » — URLs dans histoires/07-meknes.md | 3 photos libres (meknes-01/02/03.jpg) via Wikimedia Commons : Jerzy Strzelecki CC BY 3.0, puffin11k CC0, bobistraveling CC BY 2.0 — crédits dans histoires/07-meknes.md | publié le 2026-12-21 sous feu vert quotidien (liens ci-dessous après publication) ; musique originale nouvelle « Tarija impériale de Meknès », différente de Volubilis ; prochain lieu annoncé : Rabat ; question ville de Broklin posée, réponses réelles à compter le 22/12 |
+
+## 2026-12-21 — Meknès (feu vert permanent quotidien)
+- Site : branche histoire-meknes, tests 72/72, PR n°11 fusionnée (merge c6d7704), site et article vérifiés HTTP 200, photos affichées via miniatures Wikimedia Commons créditées (fichiers locaux prêts, upload binaire GitHub non fait).
+- Instagram : https://www.instagram.com/reel/DhNOZEBzv40/
+- Facebook : https://facebook.com/reel/4148892792082686/
+- X : https://x.com/MustaphaJebbo10/status/2134959834709577833 + réponse 2134959837515854193
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7721705151781784854 (étiquette IA)
+- YouTube : https://youtube.com/shorts/H7lGqVWq4gU (IA déclarée ; commentaire question ville publié, épinglage bloqué par YouTube faute de validation du compte)
+- Snapchat : pack app seulement (~/workspace/proactivity/meknes-snapchat-pack.md), non confirmé publié.
+- Musique originale nouvelle « Tarija impériale de Meknès », différente de Volubilis. Prochain lieu annoncé : Rabat. Question ville de Broklin posée en fin de vidéo, légende et commentaire YouTube ; réponses réelles à compter le 22/12, zéro = dire zéro.
+
+## 2026-12-21 — Campagne Finale 2030 AR (feu vert quotidien)
+- Vérification du 21/12 au matin : aucune décision FIFA nouvelle, finale toujours non attribuée.
+- Instagram : https://www.instagram.com/reel/DhNOnkSvO8R/
+- Facebook : https://facebook.com/reel/2448916882515815/
+- X : https://x.com/MustaphaJebbo10/status/2134960772195484117 + réponse 2134960774304985257 (fil de 2 posts, limite X sans Premium)
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7721705457181592854 (étiquette IA ; en revue automatique TikTok au moment du rapport, visibilité publique après revue)
+- YouTube : https://youtube.com/shorts/fu6NQxDdJnU (IA déclarée)
+- Snapchat : pack app seulement, non confirmé publié. Suite : ES le 22/12.
+
+| 8 | 2026-12-22 | Rabat | Rabat, la capitale entre fleuve et océan / Rabat, the Capital Between River and Ocean | UNESCO bien n°1401 (2012), Discover Islamic Art (kasbah des Oudayas, Chellah), Wikipédia FR/EN (repérage et recoupement) — URLs dans histoires/08-rabat.md | 3 photos libres (rabat-01/02/03.jpg) via Wikimedia Commons : Petar Milošević CC BY-SA 4.0, Rémi Jouan CC BY-SA 3.0, Davide Cesare Veniani CC BY-SA 3.0 — crédits dans histoires/08-rabat.md | publié le 2026-12-22 sous feu vert quotidien (liens ci-dessous après publication) ; musique originale nouvelle « Vague du Bouregreg », différente de Meknès ; prochain lieu annoncé : El Jadida ; comptage question ville Meknès : 0 réponse nommant une ville sur les 5 réseaux vérifiés le 22/12 au matin |
