@@ -40,3 +40,6 @@ sur Pixabay Music et Free Music Archive (filtre CC0/BY uniquement).
 | 20/12/2026 | Oud ancien de Walili | VIP Marocain (synthèse locale) | studio-video/musique/volubilis-oud-ancien.wav | Originale | volubilis-fr/en/ar.mp4 |
 | 21/12/2026 | Tarija impériale de Meknès | VIP Marocain (synthèse locale) | studio-video/musique/meknes-tarija-imperiale.wav | Originale | meknes-fr/en/ar.mp4 |
 | 22/12/2026 | Vague du Bouregreg | VIP Marocain (synthèse locale) | studio-video/musique/rabat-vague-bouregreg.wav | Originale | rabat-fr/en/ar.mp4 |
+| 22/12/2026 soir | Darbouka des Lions | VIP Marocain (synthèse locale) | studio-video/musique/lions-darbouka-12e.wav | Originale | lions-12e-homme-ar.mp4 |
+| 23/12/2026 | Reflet de Mazagan | VIP Marocain (synthèse locale) | studio-video/musique/el-jadida-reflet-mazagan.wav | Originale | el-jadida-fr/en/ar.mp4 |
+| 23/12/2026 | Fête des trois rives | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-fete-trois-rives.wav | Originale | finale-2030-trois-pays-fr.mp4 |

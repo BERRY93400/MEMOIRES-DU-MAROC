@@ -113,6 +113,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Rabat%2C_Chellah_necropolis_entrance.jpg/960px-Rabat%2C_Chellah_necropolis_entrance.jpg', alt: { fr: 'Porte monumentale du Chellah à Rabat, arc en fer à cheval sculpté entre deux tours de pierre', en: 'Monumental gate of the Chellah in Rabat, carved horseshoe arch between two stone towers' }, credit: 'Davide Cesare Veniani, via Wikimedia Commons — CC BY-SA 3.0' },
     ],
   },
+  {
+    jour: 9,
+    lieu: { fr: 'El Jadida', en: 'El Jadida' },
+    titre: {
+      fr: 'El Jadida, Mazagan la cité portugaise et sa citerne de lumière',
+      en: 'El Jadida, Mazagan the Portuguese City and Its Cistern of Light',
+    },
+    fichier: 'histoires/09-el-jadida.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/La_Citerne_portugaise.jpg/960px-La_Citerne_portugaise.jpg', alt: { fr: "La citerne portugaise d'El Jadida, voûtes de pierre et piliers reflétés dans l'eau au sol", en: 'The Portuguese cistern of El Jadida, stone vaults and pillars reflected in the water on the floor' }, credit: 'Guilandre, via Wikimedia Commons — CC BY-SA 3.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bastion_in_Mazagan.jpg/960px-Bastion_in_Mazagan.jpg', alt: { fr: 'Remparts et porte voûtée grillagée de la cité portugaise de Mazagan à El Jadida sous un ciel bleu', en: 'Ramparts and grilled vaulted gate of the Portuguese city of Mazagan in El Jadida under a blue sky' }, credit: 'Reda benkhadra, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/A_view_of_small_fishing_boats_sitting_in_from_of_the_portuguese_city_in_El_jadida.jpg/960px-A_view_of_small_fishing_boats_sitting_in_from_of_the_portuguese_city_in_El_jadida.jpg', alt: { fr: "Barques de pêche rouges et bleues dans le port d'El Jadida devant les remparts de la cité portugaise", en: 'Red and blue fishing boats in El Jadida harbour in front of the Portuguese city ramparts' }, credit: 'Omalihy, via Wikimedia Commons — CC BY-SA 4.0' },
+    ],
+  },
 ];
 
 const UI = {

@@ -107,3 +107,39 @@ en préparation, prêt ou publié — jamais d'avance sur les faits.
 - Snapchat : pack app seulement, non confirmé publié. Suite : ES le 22/12.
 
 | 8 | 2026-12-22 | Rabat | Rabat, la capitale entre fleuve et océan / Rabat, the Capital Between River and Ocean | UNESCO bien n°1401 (2012), Discover Islamic Art (kasbah des Oudayas, Chellah), Wikipédia FR/EN (repérage et recoupement) — URLs dans histoires/08-rabat.md | 3 photos libres (rabat-01/02/03.jpg) via Wikimedia Commons : Petar Milošević CC BY-SA 4.0, Rémi Jouan CC BY-SA 3.0, Davide Cesare Veniani CC BY-SA 3.0 — crédits dans histoires/08-rabat.md | publié le 2026-12-22 sous feu vert quotidien (liens ci-dessous après publication) ; musique originale nouvelle « Vague du Bouregreg », différente de Meknès ; prochain lieu annoncé : El Jadida ; comptage question ville Meknès : 0 réponse nommant une ville sur les 5 réseaux vérifiés le 22/12 au matin |
+
+## 2026-12-22 — Rabat (feu vert permanent quotidien)
+- Site : branche histoire-rabat, tests 73/73, PR n°13 fusionnée (merge 0159aa5), site et article vérifiés HTTP 200, photos affichées via miniatures Wikimedia Commons créditées (fichiers locaux prêts, upload binaire GitHub non fait).
+- Instagram : https://www.instagram.com/reel/DhPxfJvOMRR/
+- Facebook : https://facebook.com/reel/2423232695108780/
+- X : https://x.com/MustaphaJebbo10/status/2135315332126359739 + réponse 2135315334426148931 (crédit photo tronqué « Wikimedia » pour la limite X)
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7722068194793409814 (étiquette IA)
+- YouTube : https://youtube.com/shorts/FY6Vi2NVOr4 (IA déclarée ; commentaire question ville publié, épinglage bloqué par YouTube faute de validation)
+- Snapchat : pack app seulement (~/workspace/proactivity/rabat-snapchat-pack.md), non confirmé publié.
+- Musique originale nouvelle « Vague du Bouregreg », différente de Meknès. Prochain lieu annoncé : El Jadida.
+- Comptage question ville Meknès (21/12), fait le 22/12 au matin : 0 réponse nommant une ville sur Instagram (0 commentaire, 127 vues), Facebook (0), X (0, seule la question du compte), TikTok (0), YouTube (0, seul le commentaire de la chaîne). Zéro réel, rien inventé.
+
+## 2026-12-22 — Campagne Finale 2030 ES (feu vert quotidien)
+- Vérification du 22/12 au matin : aucune décision FIFA nouvelle, finale toujours non attribuée. Fait sourcé du 16/12 ajouté au registre : conseil FIFA Doha, 48 équipes, Maroc qualifié d'office, finale le 21 juillet 2030, stade non désigné.
+- Instagram : https://www.instagram.com/reel/DhPxyJDu8sQ/
+- Facebook : https://facebook.com/reel/1200437762552113/
+- X : https://x.com/MustaphaJebbo10/status/2135315885997047977 + réponse 2135315888507605038 (vidéo, étiquette Made with AI)
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7722068882801921302 (étiquette IA ; en revue TikTok au rapport)
+- YouTube : https://youtube.com/shorts/mEatXI94G8Y (IA déclarée)
+- Snapchat : pack app seulement, non confirmé publié.
+
+## 2026-12-22 soir — Lions / 12e homme AR (deuxième publication, feu vert deux fois par jour)
+- Angle différent du matin (Rabat FR + Finale 2030 ES) : émotion fans, arabe, question « شنو أحسن ذكرى ديالك مع الأسود؟ ». Faits sourcés FIFA : Maroc premier منتخب africain et arabe en demi-finale du Mondial 2022 (victoire 1-0 vs Portugal) ; FIFA toujours sans décision sur le stade de la finale 2030 (vérifié 22/12, presse du 21/12). Respect Espagne/Portugal dit dans la vidéo.
+- Vidéo 9:16 48 s, voix IA déclarée, musique originale nouvelle « Darbouka des Lions » (132 BPM), photos réelles libres créditées : Sebleouf CC BY-SA (supporters Lyon 2022, nouvelle), Abdelali Bentarki CC BY, Reda Benkhadra CC BY-SA, Bryan Berlin CC BY-SA. Aucune maquette, aucune numérotation.
+- Instagram : https://www.instagram.com/reel/DhQnb39utVc/ (77 abonnés relevés)
+- Facebook : https://facebook.com/reel/887655644442683/
+- X : https://x.com/MustaphaJebbo10/status/2135436380587413715 + réponse crédits 2135436528214053364 (vidéo allégée 5,6 Mo après 3 échecs d'upload de la version 22 Mo, étiquette Made with AI)
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7722188988877933846 (étiquette IA ; en revue TikTok au rapport, « Only me » temporaire)
+- YouTube : https://youtube.com/shorts/jQ6yjAB4oF0 (IA déclarée, commentaire question ajouté)
+- Snapchat : pack app seulement (~/workspace/proactivity/lions-12e-snapchat-pack.md), non confirmé publié.
+
+| 9 | 2026-12-23 | El Jadida | El Jadida, Mazagan la cité portugaise et sa citerne de lumière / El Jadida, Mazagan the Portuguese City and Its Cistern of Light | UNESCO bien n°1058 (2004), évaluation ICOMOS, Wikipédia FR/EN (repérage et recoupement) — URLs dans histoires/09-el-jadida.md | 3 photos libres (el-jadida-01/02/03.jpg) via Wikimedia Commons : Guilandre CC BY-SA 3.0, Reda benkhadra CC BY-SA 4.0, Omalihy CC BY-SA 4.0 — crédits dans histoires/09-el-jadida.md | publié le 2026-12-23 sous feu vert quotidien (liens ci-dessous après publication) ; musique originale nouvelle « Reflet de Mazagan », différente de Rabat et des Lions ; prochain lieu annoncé : Ouzoud ; question ville posée |
+
+## 2026-12-23 — El Jadida + Campagne Finale 2030 FR « Trois pays, une fête » (feu vert permanent quotidien)
+- Campagne : vérification du 23/12 au matin, aucune décision FIFA nouvelle, finale toujours non attribuée ; angle nouveau FR sondage/émotion collective, différent de l'ES du 22/12 matin et des Lions AR du 22/12 soir, musique originale nouvelle « Fête des trois rives », maquette étiquetée, photos football libres créditées.
+- Liens de publication ajoutés après publication vérifiée (jamais prétendre publié sans lien).
