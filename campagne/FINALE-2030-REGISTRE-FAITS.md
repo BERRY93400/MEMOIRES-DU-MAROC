@@ -49,3 +49,8 @@ Règle : pas de source = pas de publication. Formules autorisées : mérite / so
 - Chantier Hassan II : pas d'avancement nouveau daté des 21-22/12 trouvé ; dernier fait daté vérifié : pose du mât MAT24 annoncée le 07/12/2026 (SGTM/Inframet via Médias24 repris par Kora) — à ne pas republier comme nouveauté du jour.
 - Rumeur « soutien unanime au sein de la FIFA pour Benslimane » (KoraMaroc, sans source officielle) : non vérifiée, à ne pas publier.
 - Publication campagne du 22/12 : V2 ES (rotation FR 19/12, EN 20/12, AR 21/12, ES 22/12), une seule publication campagne ce jour-là. Ensuite : nouveaux angles en rotation FR/EN/AR/ES.
+
+## Vérification du 23/12/2026 (run histoire 9 h)
+- Aucune décision FIFA nouvelle trouvée : la FIFA n'a toujours pas choisi le stade de la finale (recherche presse du 23/12/2026 au matin : morocco2030travel.com et moroccoforyou.com 6/12/2026, vidéo bilan au 22/12/2026 — tous : aucune décision finale, trois candidats Bernabéu, Camp Nou, Grand Stade Hassan II). Formule inchangée : candidat / mérite / rêve, jamais finale attribuée.
+- Aucun avancement chantier nouveau daté des 22-23/12 retenu comme nouveauté ; chiffres % avancement et nombre d'ouvriers des sources secondaires non publiés (règle registre).
+- Publication campagne du 23/12 matin : angle nouveau FR « Trois pays, une fête » (sondage/émotion collective, finale 21/07/2030, ~115 000 places prévues Benslimane, respect Espagne/Portugal), différent de l'ES du 22/12 matin et des Lions AR du 22/12 soir. Musique originale nouvelle « Fête des trois rives ».
