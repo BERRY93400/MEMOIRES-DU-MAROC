@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinguaClip Studio — AI Video Localization EN FR AR ES</title>
+<meta name="description" content="Turn one video into English, French, Arabic and Spanish versions: AI subtitles, AI voiceover, vertical formats. Packages 49 €, 149 €, 299 €.">
+<style>
+:root{--bg:#0a1428;--card:#121f3d;--ink:#f4f7ff;--mut:#b9c4de;--acc:#ffd166;--acc2:#00b8a9;--line:#26365f}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif;background:radial-gradient(900px 500px at 85% -5%,#173a5e,transparent),radial-gradient(700px 500px at -10% 30%,#2a1450,transparent),var(--bg);color:var(--ink)}
+.wrap{max-width:1080px;margin:auto;padding:22px 18px 70px}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-weight:900;letter-spacing:.06em}.logo span{color:var(--acc)}
+.langs{display:flex;gap:8px}.langs button{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-weight:800;cursor:pointer}
+.langs button.on{background:var(--acc);color:#141828;border-color:var(--acc)}
+h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.05;margin:54px 0 14px}
+.sub{color:var(--mut);font-size:1.15rem;max-width:720px;line-height:1.55}
+.cta{display:inline-block;background:var(--acc);color:#141828;font-weight:900;text-decoration:none;padding:15px 26px;border-radius:999px;margin:24px 0 8px}
+.note{color:var(--mut);font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:34px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.card.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.price{font-size:2.6rem;font-weight:900}.price small{font-size:1rem;color:var(--mut)}
+.card ul{color:var(--mut);line-height:1.75;padding-inline-start:20px}
+h2{margin:52px 0 8px;font-size:1.7rem}
+.demos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+.demo{background:linear-gradient(160deg,#0b3b4c,#0a1930);border:1px solid var(--line);border-radius:22px;padding:14px;text-align:center}
+.demo video{width:100%;max-width:270px;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#081226}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;color:var(--mut);line-height:1.6}
+.step b{color:var(--ink)}
+footer{color:var(--mut);border-top:1px solid var(--line);margin-top:56px;padding-top:22px;line-height:1.7;font-size:.95rem}
+[dir=rtl] .langs{flex-direction:row-reverse}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="logo">LINGUACLIP <span>STUDIO</span></div>
+<nav class="langs" aria-label="Language">
+<button data-lang="en" class="on">EN</button><button data-lang="fr">FR</button><button data-lang="ar">AR</button><button data-lang="es">ES</button>
+</nav>
+</header>
+
+<h1 data-i="h1">One video. Four languages. New markets.</h1>
+<p class="sub" data-i="sub">We localize your short videos into English, French, Arabic and Spanish: AI subtitles, AI voiceover and vertical formats, with a human check before delivery.</p>
+<a class="cta" href="https://www.instagram.com/broklinsucre/" data-i="cta">Send a DM to start — @broklinsucre</a>
+<p class="note" data-i="note">AI use is disclosed. No views or sales are promised. Payment terms are confirmed in writing before any work starts; nothing is paid on this page.</p>
+
+<section class="grid" id="pricing"></section>
+
+<h2 data-i="demosH">Original demos</h2>
+<p class="sub" data-i="demosSub">Fictional examples created for this offer. Each demo shows the same message in EN, FR, AR and ES.</p>
+<section class="demos">
+<div class="demo"><p style="font-size:1.3rem;font-weight:800">Restaurant / Café</p><p><a class="cta" href="https://www.instagram.com/broklinsucre/">Watch the demo on Instagram</a></p></div>
+<div class="demo"><p style="font-size:1.3rem;font-weight:800">Shop / E-commerce</p><p><a class="cta" href="https://www.instagram.com/broklinsucre/">Watch the demo on Instagram</a></p></div>
+<div class="demo"><p style="font-size:1.3rem;font-weight:800">Expert / Coach</p><p><a class="cta" href="https://www.instagram.com/broklinsucre/">Watch the demo on Instagram</a></p></div>
+</section>
+
+<h2 data-i="howH">How it works</h2>
+<section class="steps" id="steps"></section>
+
+<footer>
+<p data-i="foot1">You must own or hold the rights to the video you send. AI voiceover and subtitles are labeled as AI-generated where the platform requires it.</p>
+<p data-i="foot2">Prices in euros. Scope, deadline and payment terms are confirmed in writing before the order starts.</p>
+</footer>
+</div>
+<script>
+const T={
+en:{h1:"One video. Four languages. New markets.",sub:"We localize your short videos into English, French, Arabic and Spanish: AI subtitles, AI voiceover and vertical formats, with a human check before delivery.",cta:"Send a DM to start — @broklinsucre",note:"AI use is disclosed. No views or sales are promised. Payment terms are confirmed in writing before any work starts; nothing is paid on this page.",demosH:"Original demos",demosSub:"Fictional examples created for this offer. Each demo shows the same message in EN, FR, AR and ES.",howH:"How it works",foot1:"You must own or hold the rights to the video you send. AI voiceover and subtitles are labeled as AI-generated where the platform requires it.",foot2:"Prices in euros. Scope, deadline and payment terms are confirmed in writing before the order starts.",
+packs:[["Starter","49 €",["1 video up to 60 seconds","1 extra language (EN / FR / AR / ES)","AI subtitles burned in + SRT file","Vertical 9:16 format","1 revision"]],["Growth","149 €",["Up to 3 videos, 60 seconds each","2 extra languages","AI voiceover + subtitles + SRT","9:16 and 1:1 formats","Post captions included","2 revisions"]],["Pro","299 €",["Up to 6 videos, 60 seconds each","3 extra languages — full EN FR AR ES set","AI voiceover + subtitles + SRT","9:16, 1:1 and 16:9 formats","Hooks and captions pack","3 revisions"]]],
+steps:[["1. Send your video","Share a link to a video you own, and pick your languages."],["2. We localize","Subtitles, AI voiceover and formats are produced, then checked by a human."],["3. You publish","Receive ready-to-post files for Reels, TikTok, Shorts and more."]]},
+fr:{h1:"Une vidéo. Quatre langues. De nouveaux marchés.",sub:"Nous localisons vos vidéos courtes en anglais, français, arabe et espagnol : sous-titres IA, voix IA et formats verticaux, avec contrôle humain avant livraison.",cta:"Écrivez en DM pour commencer — @broklinsucre",note:"L’usage de l’IA est déclaré. Aucune vue ni vente n’est promise. Les conditions de paiement sont confirmées par écrit avant tout début ; rien ne se paie sur cette page.",demosH:"Démos originales",demosSub:"Exemples fictifs créés pour cette offre. Chaque démo montre le même message en EN, FR, AR et ES.",howH:"Comment ça marche",foot1:"Vous devez détenir les droits de la vidéo envoyée. La voix et les sous-titres IA sont signalés comme générés par IA quand la plateforme l’exige.",foot2:"Prix en euros. Périmètre, délai et paiement sont confirmés par écrit avant le début de la commande.",
+packs:[["Starter","49 €",["1 vidéo jusqu’à 60 secondes","1 langue en plus (EN / FR / AR / ES)","Sous-titres IA intégrés + fichier SRT","Format vertical 9:16","1 révision"]],["Growth","149 €",["Jusqu’à 3 vidéos de 60 secondes","2 langues en plus","Voix IA + sous-titres + SRT","Formats 9:16 et 1:1","Textes de publication inclus","2 révisions"]],["Pro","299 €",["Jusqu’à 6 vidéos de 60 secondes","3 langues en plus — ensemble EN FR AR ES complet","Voix IA + sous-titres + SRT","Formats 9:16, 1:1 et 16:9","Pack accroches et textes","3 révisions"]]],
+steps:[["1. Envoyez votre vidéo","Partagez le lien d’une vidéo qui vous appartient et choisissez vos langues."],["2. Nous localisons","Sous-titres, voix IA et formats sont produits, puis contrôlés par un humain."],["3. Vous publiez","Recevez des fichiers prêts pour Reels, TikTok, Shorts et plus."]]},
+ar:{h1:"فيديو واحد. أربع لغات. أسواق جديدة.",sub:"نوطّن فيديوهاتك القصيرة إلى الإنجليزية والفرنسية والعربية والإسبانية: ترجمة بالذكاء الاصطناعي وتعليق صوتي بالذكاء الاصطناعي وصيغ عمودية، مع مراجعة بشرية قبل التسليم.",cta:"راسلنا لبدء الطلب — @broklinsucre",note:"استخدام الذكاء الاصطناعي مُعلن. لا نعد بالمشاهدات أو المبيعات. تُؤكَّد شروط الدفع كتابيًا قبل بدء أي عمل؛ لا دفع على هذه الصفحة.",demosH:"عروض أصلية",demosSub:"أمثلة خيالية أُنشئت لهذا العرض. كل عرض يقدّم الرسالة نفسها بالإنجليزية والفرنسية والعربية والإسبانية.",howH:"كيف يعمل؟",foot1:"يجب أن تملك حقوق الفيديو الذي ترسله. يُوسم الصوت والترجمة بالذكاء الاصطناعي حيث تطلب المنصة ذلك.",foot2:"الأسعار باليورو. يُؤكَّد النطاق والموعد وشروط الدفع كتابيًا قبل بدء الطلب.",
+packs:[["الأساسية","49 €",["فيديو واحد حتى 60 ثانية","لغة إضافية واحدة (EN / FR / AR / ES)","ترجمة مدمجة + ملف SRT","صيغة عمودية 9:16","مراجعة واحدة"]],["النمو","149 €",["حتى 3 فيديوهات، 60 ثانية لكل منها","لغتان إضافيتان","تعليق صوتي وترجمة وملف SRT","صيغتا 9:16 و1:1","نصوص النشر مشمولة","مراجعتان"]],["الاحترافية","299 €",["حتى 6 فيديوهات، 60 ثانية لكل منها","3 لغات إضافية — المجموعة الكاملة EN FR AR ES","تعليق صوتي وترجمة وملف SRT","صيغ 9:16 و1:1 و16:9","حزمة عناوين ونصوص","3 مراجعات"]]],
+steps:[["1. أرسل الفيديو","شارك رابط فيديو تملكه واختر لغاتك."],["2. نحن نوطّن","تُنتج الترجمة والصوت والصيغ ثم يراجعها إنسان."],["3. أنت تنشر","استلم ملفات جاهزة للنشر على ريلز وتيك توك وشورتس وغيرها."]]},
+es:{h1:"Un video. Cuatro idiomas. Nuevos mercados.",sub:"Localizamos tus videos cortos al inglés, francés, árabe y español: subtítulos con IA, voz con IA y formatos verticales, con revisión humana antes de la entrega.",cta:"Envía un DM para empezar — @broklinsucre",note:"El uso de IA se declara. No se prometen vistas ni ventas. Las condiciones de pago se confirman por escrito antes de empezar; nada se paga en esta página.",demosH:"Demos originales",demosSub:"Ejemplos ficticios creados para esta oferta. Cada demo muestra el mismo mensaje en EN, FR, AR y ES.",howH:"Cómo funciona",foot1:"Debes tener los derechos del video que envías. La voz y los subtítulos con IA se etiquetan como generados con IA donde la plataforma lo exige.",foot2:"Precios en euros. Alcance, plazo y pago se confirman por escrito antes de iniciar el pedido.",
+packs:[["Starter","49 €",["1 video de hasta 60 segundos","1 idioma extra (EN / FR / AR / ES)","Subtítulos con IA integrados + archivo SRT","Formato vertical 9:16","1 revisión"]],["Growth","149 €",["Hasta 3 videos de 60 segundos","2 idiomas extra","Voz con IA + subtítulos + SRT","Formatos 9:16 y 1:1","Textos de publicación incluidos","2 revisiones"]],["Pro","299 €",["Hasta 6 videos de 60 segundos","3 idiomas extra — conjunto completo EN FR AR ES","Voz con IA + subtítulos + SRT","Formatos 9:16, 1:1 y 16:9","Pack de ganchos y textos","3 revisiones"]]],
+steps:[["1. Envía tu video","Comparte el enlace de un video tuyo y elige tus idiomas."],["2. Localizamos","Subtítulos, voz con IA y formatos, con revisión humana."],["3. Publicas","Recibe archivos listos para Reels, TikTok, Shorts y más."]]}
+};
+function setLang(l){
+ const d=T[l]; document.documentElement.lang=l; document.documentElement.dir=(l==="ar"?"rtl":"ltr");
+ document.querySelectorAll("[data-i]").forEach(e=>{e.textContent=d[e.dataset.i]});
+ document.querySelectorAll(".langs button").forEach(b=>b.classList.toggle("on",b.dataset.lang===l));
+ document.getElementById("pricing").innerHTML=d.packs.map((p,i)=>`<article class="card${i===1?" hot":""}"><h3>${p[0]}</h3><div class="price">${p[1]}</div><ul>${p[2].map(x=>`<li>${x}</li>`).join("")}</ul></article>`).join("");
+ document.getElementById("steps").innerHTML=d.steps.map(s=>`<div class="step"><b>${s[0]}</b><p>${s[1]}</p></div>`).join("");
+}
+document.querySelectorAll(".langs button").forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+setLang("en");
+</script>
+</body>
+</html>
