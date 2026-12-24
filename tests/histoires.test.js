@@ -54,7 +54,7 @@ test('histoire par jour : jour 2 Chefchaouen FR/EN + résumé AR, photos libres 
 test('histoire par jour : jour 3 Aït-Ben-Haddou FR/EN + résumé AR, photos libres créditées, brouillon non publié', () => {
   const h = HISTOIRES.find((x) => x.jour === 3);
   assert.ok(h, 'entrée jour 3 présente');
-  assert.equal(HISTOIRES.length, 9);
+  assert.equal(HISTOIRES.length, 10);
   assert.equal(h.fichier, 'histoires/03-ait-ben-haddou.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -208,8 +208,8 @@ test('histoire par jour : Rabat FR/EN + résumé AR, sans numérotation, appel a
 });
 
 test('histoire par jour : El Jadida FR/EN + résumé AR, sans numérotation, appel abonnement, annonce Ouzoud, question ville, photos libres créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
-  assert.equal(h.lieu.fr, 'El Jadida');
+  const h = HISTOIRES.find((x) => x.lieu.fr === 'El Jadida');
+  assert.ok(h);
   assert.equal(h.fichier, 'histoires/09-el-jadida.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -230,10 +230,40 @@ test('histoire par jour : El Jadida FR/EN + résumé AR, sans numérotation, app
   const brouillons = fs.readFileSync(new URL('../histoires/09-el-jadida-brouillons-reseaux.md', import.meta.url), 'utf8');
   assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
   assert.match(brouillons, /Quelle ville du Maroc tu veux voir ensuite \?/);
-  assert.match(renderHistoire('fr'), /El Jadida, Mazagan la cité portugaise/);
-  assert.match(renderHistoire('en'), /El Jadida, Mazagan the Portuguese City/);
-  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
-  assert.match(renderHistoire('fr'), /La_Citerne_portugaise/);
+  // rendu = dernière histoire (Ouzoud), vérifié dans le test Ouzoud
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 9 \| 2026-12-23 \| El Jadida \|/);
+});
+
+test('histoire par jour : Ouzoud FR/EN + résumé AR, sans numérotation, appel abonnement, annonce Merzouga, question ville, photos libres créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(h.lieu.fr, 'Ouzoud');
+  assert.equal(h.fichier, 'histoires/10-ouzoud.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpg$/);
+    assert.match(p.credit, /CC BY(-SA)? 4\.0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  for (const n of ['ouzoud-01.jpg', 'ouzoud-02.jpg', 'ouzoud-03.jpg']) {
+    assert.ok(fs.statSync(new URL('../src/assets/histoires/' + n, import.meta.url)).size > 0);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /geoparcmgoun\.ma/); assert.match(md, /110 mètres/); assert.match(md, /Azilal/); assert.match(md, /magots/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Merzouga/);
+  assert.match(md, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(md, /Subscribe/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  const brouillons = fs.readFileSync(new URL('../histoires/10-ouzoud-brouillons-reseaux.md', import.meta.url), 'utf8');
+  assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
+  assert.match(brouillons, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(renderHistoire('fr'), /Ouzoud, les cascades de 110 mètres/);
+  assert.match(renderHistoire('en'), /Ouzoud, the 110-Metre Waterfalls/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+  assert.match(renderHistoire('fr'), /Ouzoud_Falls/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 10 \| 2026-12-24 \| Ouzoud \|/);
 });

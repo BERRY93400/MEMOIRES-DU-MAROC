@@ -43,3 +43,14 @@ sur Pixabay Music et Free Music Archive (filtre CC0/BY uniquement).
 | 22/12/2026 soir | Darbouka des Lions | VIP Marocain (synthèse locale) | studio-video/musique/lions-darbouka-12e.wav | Originale | lions-12e-homme-ar.mp4 |
 | 23/12/2026 | Reflet de Mazagan | VIP Marocain (synthèse locale) | studio-video/musique/el-jadida-reflet-mazagan.wav | Originale | el-jadida-fr/en/ar.mp4 |
 | 23/12/2026 | Fête des trois rives | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-fete-trois-rives.wav | Originale | finale-2030-trois-pays-fr.mp4 |
+| 23/12/2026 midi | Hilos de oro de Tetuán | VIP Marocain (synthèse locale) | studio-video/musique/caftan-hilos-oro-tetuan.wav | Originale | caftan-midi-es.mp4 |
+| 23/12/2026 soir | Rails de l'Atlantique | VIP Marocain (synthèse locale) | studio-video/musique/villes-hotes-rails-atlantique.wav | Originale | villes-hotes-transport-en.mp4 |
+
+| 24/12/2026 | Brume d'Ouzoud | VIP Marocain (synthèse locale) | studio-video/musique/ouzoud-brume.wav | Originale | ouzoud-fr.mp4 |
+| 24/12/2026 | Rêve des jeunes Lions | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-reve-jeunes-lions.wav | Originale | finale-2030-jeunesse-ar.mp4 |
+
+## RÈGLE BROKLIN 23/12/2026 — MUSIQUE + JOUR X (obligatoire)
+- Musique OBLIGATOIRE, différente à chaque vidéo, clairement audible (intro musique seule ≥ -28 dB RMS, jamais piste quasi silencieuse type -43 dB).
+- JAMAIS « Jour 1 / Jour 2 / Jour X / Day X » à l'écran, dans les titres, légendes ou voix. Annoncer le prochain lieu par son nom seulement.
+- QC avant publication : ffprobe durée audio = durée vidéo (±0,5 s), décodage audio réel, RMS intro + total mesurés et consignés. Audio corrompu/absent = ne pas publier, refaire.
+- Cause 23/12 : mix amix/apad a produit des MP4 VIP à timestamps audio corrompus (53 frames, durée audio 0,024 s) = pas de son chez Broklin. Versions corrigées dans videos/corrigees-23dec/.
