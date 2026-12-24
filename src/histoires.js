@@ -127,6 +127,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/A_view_of_small_fishing_boats_sitting_in_from_of_the_portuguese_city_in_El_jadida.jpg/960px-A_view_of_small_fishing_boats_sitting_in_from_of_the_portuguese_city_in_El_jadida.jpg', alt: { fr: "Barques de pêche rouges et bleues dans le port d'El Jadida devant les remparts de la cité portugaise", en: 'Red and blue fishing boats in El Jadida harbour in front of the Portuguese city ramparts' }, credit: 'Omalihy, via Wikimedia Commons — CC BY-SA 4.0' },
     ],
   },
+  {
+    jour: 10,
+    lieu: { fr: 'Ouzoud', en: 'Ouzoud' },
+    titre: {
+      fr: 'Ouzoud, les cascades de 110 mètres au cœur des oliveraies',
+      en: 'Ouzoud, the 110-Metre Waterfalls Among the Olive Groves',
+    },
+    fichier: 'histoires/10-ouzoud.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Ouzoud_Falls%2C_Morocco%2C_20250126_1354_7463.jpg/960px-Ouzoud_Falls%2C_Morocco%2C_20250126_1354_7463.jpg', alt: { fr: "Chute d'Ouzoud en gros plan, voile d'eau blanche sur la falaise rouge et brune couverte de mousse verte", en: 'Close-up of an Ouzoud fall, a white veil of water over the red-brown cliff covered in green moss' }, credit: 'Jakub Hałun, via Wikimedia Commons — CC BY 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Ouzoud_waterfalls_and_rainbow.jpg/960px-Ouzoud_waterfalls_and_rainbow.jpg', alt: { fr: "Deux chutes d'Ouzoud tombant de la falaise rouge, un arc-en-ciel dans la brume au pied des cascades", en: 'Two Ouzoud falls dropping from the red cliff, a rainbow in the mist at the foot of the waterfalls' }, credit: 'Elena Tatiana Chis, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ouzoud_waterfalls_In_spring-Morocco.jpg/960px-Ouzoud_waterfalls_In_spring-Morocco.jpg', alt: { fr: "Vue d'ensemble des cascades d'Ouzoud au printemps, paliers d'eau entre falaises vertes et bassin au premier plan avec des barques", en: 'Overview of the Ouzoud waterfalls in spring, tiers of water between green cliffs and a basin in the foreground with boats' }, credit: 'Kasmii, via Wikimedia Commons — CC BY-SA 4.0' },
+    ],
+  },
 ];
 
 const UI = {

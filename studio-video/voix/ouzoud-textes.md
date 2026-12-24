@@ -1,0 +1,13 @@
+# Ouzoud, les cascades de 110 mètres — textes voix off 45-60 s (IA déclarée)
+
+Règles Broklin 18/12/2026 : aucune numérotation, accroche dès les 3 premières secondes, appel abonnement + annonce du prochain lieu (Merzouga) + question commentaires. Musique 23/12/2026 : obligatoire, différente, audible — nouvelle composition originale « Brume d'Ouzoud » (arpèges eau + percussions douces), `musique/ouzoud-brume.wav`. Mix audio corrigé : pré-mixage WAV stéréo par numpy, aucun amix/apad corrompu, QC ffprobe + RMS avant livraison.
+
+Faits sourcés : Géoparc mondial UNESCO du M'Goun (110 m, plus hautes cascades du Maroc, Aït Taguella, province d'Azilal, 1 060 m, magots), UNESCO profil Maroc (M'Goun 2015), MDPI 2022 (oued Tissakht, travertin, géosite), Wikipédia FR/EN en recoupement. Sens du nom incertain : mouture du grain ou olive.
+
+- FR : « Ouzoud, cent dix mètres de cascades ! On entend l'eau avant de la voir. Puis la falaise rouge s'ouvre, et les cascades tombent en trois paliers, au milieu des oliveraies, dans la province d'Azilal. L'eau de l'oued Tissakht construit lentement sa propre roche, le travertin, avant de rejoindre les gorges de l'oued el-Abid. Autour des chutes, de petits moulins, des oliviers, et les singes magots qui vivent dans les arbres. Un géosite du Géoparc mondial UNESCO du M'Goun. Abonne-toi, une histoire du Maroc chaque jour. La prochaine : Merzouga et ses dunes. Et toi, quelle ville du Maroc tu veux voir ensuite ? Écris-la en commentaire ! »
+
+# Campagne Finale 2030 du 24/12 matin — angle nouveau AR « Jeunesse et rêves »
+
+Vérification du 24/12 au matin : aucune décision FIFA nouvelle sur le stade de la finale (recherche web du 24/12 : FIFA sans décision, finale le 21 juillet 2030, Grand Stade Hassan II environ 115 000 places prévues à Benslimane, candidat, respect Espagne/Portugal). Format jeunesse et rêves, différent du FR du 23/12 matin, du caftan ES du midi et des villes hôtes EN du soir. Musique originale nouvelle « Rêve des jeunes Lions » (festive), `musique/finale-2030-reve-jeunes-lions.wav`. Maquette étiquetée pas une photo, photos football libres créditées.
+
+- AR campagne : « شباب المغرب، الحلم يبدأ منكم! في سنة ألفين وثلاثين، طفل اليوم سيكون شابًا يهتف لأسود الأطلس في كأس العالم بالمغرب وإسبانيا والبرتغال. النهائي يوم واحد وعشرين يوليوز ألفين وثلاثين، والفيفا لم تقرر بعد ملعب النهائي. نحن ندعم الملعب الكبير الحسن الثاني ببنسليمان، نحو مائة وخمسة عشر ألف مقعد مخطط، مرشح للنهائي، باحترام إسبانيا والبرتغال. المغرب يستحق أن يحلم كبيرًا، والشباب هم المستقبل. وأنت، ما هو حلمك مع الأسود في ألفين وثلاثين؟ اكتبه في التعليقات، واشترك معنا! »

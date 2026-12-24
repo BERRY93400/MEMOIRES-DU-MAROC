@@ -143,3 +143,43 @@ en préparation, prêt ou publié — jamais d'avance sur les faits.
 ## 2026-12-23 — El Jadida + Campagne Finale 2030 FR « Trois pays, une fête » (feu vert permanent quotidien)
 - Campagne : vérification du 23/12 au matin, aucune décision FIFA nouvelle, finale toujours non attribuée ; angle nouveau FR sondage/émotion collective, différent de l'ES du 22/12 matin et des Lions AR du 22/12 soir, musique originale nouvelle « Fête des trois rives », maquette étiquetée, photos football libres créditées.
 - Liens de publication ajoutés après publication vérifiée (jamais prétendre publié sans lien).
+- Site : branche histoire-el-jadida, tests 74/74, check:data OK, build OK, PR n°14 fusionnée (merge 0671a5f), article et histoires.js vérifiés HTTP 200 avec El Jadida, photos via miniatures Wikimedia Commons créditées.
+- Instagram histoire : https://www.instagram.com/reel/DhSYdjxv6Yl/
+- Facebook histoire : https://facebook.com/reel/1554309456580365/
+- X histoire : https://x.com/MustaphaJebbo10/status/2135683229159993584 + réponse 2135683231534182559 (étiquette Made with AI)
+- TikTok histoire : https://www.tiktok.com/@zoogataga93400/video/7722444509161786646 (étiquette IA ; en revue TikTok au rapport, « Only me » temporaire)
+- YouTube histoire : https://youtube.com/shorts/9CaJaR_IWT0 (IA déclarée, commentaire question ville ajouté)
+- Instagram campagne : https://www.instagram.com/reel/DhSYla3vZZY/
+- Facebook campagne : https://facebook.com/reel/3545978268938745/
+- X campagne : https://x.com/MustaphaJebbo10/status/2135683705154965529 + réponse 2135683709244190981 (étiquette IA)
+- TikTok campagne : https://www.tiktok.com/@zoogataga93400/video/7722444879309131030 (étiquette IA ; en revue TikTok au rapport, « Only me » temporaire)
+- YouTube campagne : https://youtube.com/shorts/zLX6Kn96JqI (IA déclarée, commentaire ajouté)
+- Snapchat : pack app seulement (~/workspace/proactivity/el-jadida-snapchat-pack.md), non confirmé publié.
+- Musiques originales nouvelles : « Reflet de Mazagan » (histoire), « Fête des trois rives » (campagne). Prochain lieu annoncé : Ouzoud.
+- Comptage question ville Rabat (22/12), fait le 23/12 au matin : 0 réponse nommant une ville sur Instagram (0 commentaire, 133 vues, 5 likes, 77 abonnés), Facebook (0), X (0), TikTok (0), YouTube (0 hors commentaire de la chaîne). Zéro réel, rien inventé.
+
+## 2026-12-23 midi — Caftan marocain ES « 3 datos » (3e publication, accélération Broklin)
+- Angle différent matin (El Jadida FR + Finale 2030 FR) et soir prévu (villes hôtes/transport EN) : culture Maroc, espagnol, format 3 datos, musique originale nouvelle « Hilos de oro de Tetuán » (96 BPM). Faits sourcés UNESCO élément 02077 : inscription 10/12/2025 New Delhi ; sfifa/aakad main ; 5 écoles Oujda, Tétouan, Fès, Rabat-Salé, Marrakech. Photos réelles libres : Luc Viatour CC BY-SA 3.0, Metalldinger0th CC BY-SA 4.0, The moorish men CC BY-SA 4.0 (Wikimedia Commons). Vidéo 51,3 s, voix IA déclarée, question couleur.
+- Instagram : https://www.instagram.com/reel/DhS9U3YOEKF/ (connecteur, navigateur non connecté)
+- Facebook : https://facebook.com/reel/1164229202911493/ (connecteur, traitement puis vérifié en timeline)
+- X : https://x.com/MustaphaJebbo10/status/2135757927377932777 (étiquette Made with AI, crédits en réponse)
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7722521181085011222 (étiquette IA ; en revue TikTok au rapport)
+- YouTube : https://youtube.com/shorts/506Co6laOoY (IA déclarée, commentaire ajouté)
+- Snapchat : pack app seulement (~/workspace/proactivity/caftan-midi-snapchat-pack.md), non confirmé publié.
+
+## 2026-12-23 soir — Villes hôtes et transport EN « 6 cities, 1 journey! » (rotation soir, feu vert)
+- Angle différent matin (El Jadida FR + Finale 2030 FR) et midi (caftan ES) et veille soir (Lions AR) : carte/trajet, anglais, question ville à visiter, musique originale calme nouvelle « Rails de l'Atlantique » (82 BPM). Faits sourcés : 6 villes marocaines proposées (Tanger, Rabat, Casablanca, Fès, Marrakech, Agadir), FIFA toujours sans décision sur le stade de la finale ni liste finale stades/matchs, Al Boraq Tanger→Casablanca environ 2h10 via Kénitra et Rabat Agdal. Photos réelles libres Wikimedia Commons : Diego Delso CC BY-SA 4.0, Walaadari CC BY-SA 4.0, NicholasNCE CC BY-SA 4.0, Tonkie CC BY-SA 3.0, Marco Riss CC BY-SA 3.0, Petar Milošević CC BY-SA 4.0. Vidéo 46,7 s, voix IA déclarée.
+- Instagram : https://www.instagram.com/reel/DhTI45YupxN/ (77 abonnés relevés)
+- Facebook : https://facebook.com/reel/2880729199046174/
+- X : https://x.com/MustaphaJebbo10/status/2135787027148988902 (étiquette Made with AI, crédits en réponse)
+- TikTok : https://www.tiktok.com/@zoogataga93400/video/7722550767567015190 (étiquette IA ; en revue TikTok au rapport, « Only me » temporaire)
+- YouTube : https://youtube.com/shorts/Wui3AOGnIh4 (IA déclarée, commentaire ajouté, épinglage bloqué faute de validation)
+- Snapchat : pack app seulement (~/workspace/proactivity/villes-hotes-snapchat-pack.md), non confirmé publié.
+
+| 10 | 2026-12-24 | Ouzoud | Ouzoud, les cascades de 110 mètres au cœur des oliveraies / Ouzoud, the 110-Metre Waterfalls Among the Olive Groves | Géoparc mondial UNESCO du M'Goun (page Ouzoud), UNESCO profil biodiversité Maroc (M'Goun 2015), MDPI 2022 synclinal d'Ouzoud, Wikipédia FR/EN (repérage et recoupement) — URLs dans histoires/10-ouzoud.md | 3 photos libres (ouzoud-01/02/03.jpg) via Wikimedia Commons : Jakub Hałun CC BY 4.0, Elena Tatiana Chis CC BY-SA 4.0, Kasmii CC BY-SA 4.0 — crédits dans histoires/10-ouzoud.md | en cours de publication le 2026-12-24 sous feu vert quotidien (liens à compléter par le parent après publication vérifiée) ; musique originale nouvelle « Brume d'Ouzoud », différente d'El Jadida ; prochain lieu annoncé : Merzouga ; question ville posée |
+
+## 2026-12-24 — Ouzoud + Campagne Finale 2030 AR « Jeunesse et rêves » (feu vert permanent quotidien)
+- Campagne : vérification du 24/12 au matin, aucune décision FIFA nouvelle, finale toujours non attribuée ; angle nouveau AR jeunesse et rêves, différent du FR du 23/12 matin, du caftan ES du midi et des villes hôtes EN du soir, musique originale nouvelle « Rêve des jeunes Lions », maquette étiquetée, photos football libres créditées.
+- Liens de publication : en cours, à ajouter après publication vérifiée (jamais prétendre publié sans lien).
+- Snapchat : pack app seulement (~/workspace/proactivity/ouzoud-snapchat-pack.md), non confirmé publié.
+- Musiques originales nouvelles : « Brume d'Ouzoud » (histoire), « Rêve des jeunes Lions » (campagne). Prochain lieu annoncé : Merzouga.
