@@ -141,6 +141,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ouzoud_waterfalls_In_spring-Morocco.jpg/960px-Ouzoud_waterfalls_In_spring-Morocco.jpg', alt: { fr: "Vue d'ensemble des cascades d'Ouzoud au printemps, paliers d'eau entre falaises vertes et bassin au premier plan avec des barques", en: 'Overview of the Ouzoud waterfalls in spring, tiers of water between green cliffs and a basin in the foreground with boats' }, credit: 'Kasmii, via Wikimedia Commons — CC BY-SA 4.0' },
     ],
   },
+  {
+    jour: 11,
+    lieu: { fr: 'Merzouga', en: 'Merzouga' },
+    titre: {
+      fr: "Merzouga, les dunes de 150 mètres de l'Erg Chebbi",
+      en: 'Merzouga, the 150-Metre Dunes of Erg Chebbi',
+    },
+    fichier: 'histoires/11-merzouga.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Merzouga_Dunes_2011.jpg/960px-Merzouga_Dunes_2011.jpg', alt: { fr: "Crêtes de dunes orange de l'Erg Chebbi à Merzouga, ombres nettes et touffes d'herbe sèche au pied du sable", en: 'Orange dune crests of Erg Chebbi at Merzouga, sharp shadows and tufts of dry grass at the foot of the sand' }, credit: 'Bjørn Christian Tørrissen, via Wikimedia Commons — CC BY-SA 3.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Dunes_de_Merzouga.jpg/960px-Dunes_de_Merzouga.jpg', alt: { fr: 'Vue d’ensemble des dunes de Merzouga depuis la plaine caillouteuse, grande crête orange sous un ciel bleu pâle', en: 'Overview of the Merzouga dunes from the stony plain, a great orange crest under a pale blue sky' }, credit: 'Bernard Gagnon, via Wikimedia Commons — CC BY-SA 3.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Merzouga%2C_Dunes_du_Sahara_%28avril2005%29_%282%29.jpg/960px-Merzouga%2C_Dunes_du_Sahara_%28avril2005%29_%282%29.jpg', alt: { fr: 'Deux dromadaires montés par des visiteurs et guidés à pied sur une dune de Merzouga, empreintes dans le sable orange', en: 'Two dromedaries ridden by visitors and led on foot over a Merzouga dune, footprints in the orange sand' }, credit: 'Pierre André Leclercq, via Wikimedia Commons — CC BY-SA 4.0' },
+    ],
+  },
 ];
 
 const UI = {
