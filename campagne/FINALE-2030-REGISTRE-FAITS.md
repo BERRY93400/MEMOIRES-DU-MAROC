@@ -54,3 +54,14 @@ Règle : pas de source = pas de publication. Formules autorisées : mérite / so
 - Aucune décision FIFA nouvelle trouvée : la FIFA n'a toujours pas choisi le stade de la finale (recherche presse du 23/12/2026 au matin : morocco2030travel.com et moroccoforyou.com 6/12/2026, vidéo bilan au 22/12/2026 — tous : aucune décision finale, trois candidats Bernabéu, Camp Nou, Grand Stade Hassan II). Formule inchangée : candidat / mérite / rêve, jamais finale attribuée.
 - Aucun avancement chantier nouveau daté des 22-23/12 retenu comme nouveauté ; chiffres % avancement et nombre d'ouvriers des sources secondaires non publiés (règle registre).
 - Publication campagne du 23/12 matin : angle nouveau FR « Trois pays, une fête » (sondage/émotion collective, finale 21/07/2030, ~115 000 places prévues Benslimane, respect Espagne/Portugal), différent de l'ES du 22/12 matin et des Lions AR du 22/12 soir. Musique originale nouvelle « Fête des trois rives ».
+
+## Vérification du 23/12/2026 soir (run soir 18 h, villes hôtes/transport EN)
+- Aucune décision FIFA nouvelle : finale toujours non attribuée, liste finale des stades et matchs par ville non publiés (recherche 23/12 soir : morocco2030travel.com host cities/stadiums vérifiés 17/12/2026, curiousmorocco.com vérifié déc. 2026, direktinfo.live 15/12/2026).
+- 6 villes marocaines proposées : Tanger, Rabat, Casablanca, Fès, Marrakech, Agadir. Formule publiée : « proposed host cities », jamais liste finale confirmée.
+- Transport : Al Boraq Tanger→Casablanca environ 2h10 (2h10-2h17 selon horaires déc. 2026), arrêts Kénitra et Rabat Agdal.
+- Publication soir 23/12 : angle villes hôtes/transport EN, différent matin FR et midi caftan ES, musique originale nouvelle « Rails de l'Atlantique ».
+
+## Vérification du 25/12/2026 (run histoire 9 h)
+- Aucune décision FIFA nouvelle : la FIFA n'a toujours pas choisi le stade de la finale (vérification du parent le 25/12 au matin, presse du 23/12 : trois candidats Bernabéu, Camp Nou, Grand Stade Hassan II, aucune décision). Formule inchangée : candidat / mérite / rêve, jamais finale attribuée, respect Espagne/Portugal dit explicitement.
+- Faits réutilisés : finale le 21 juillet 2030, Grand Stade Hassan II à El Mansouria, province de Benslimane, environ 115 000 places prévues, Mondial Maroc-Espagne-Portugal.
+- Publication campagne du 25/12 matin : angle nouveau ES « Familias y accesibilidad / un estadio para todas las generaciones », différent de l'AR jeunesse du 24/12 matin, du Gnawa EN du midi et de l'hospitalité FR du soir. Aucune caractéristique d'accessibilité inventée : formulé en rêve des familles (« lo que sueñan las familias »), pas en fait. Musique originale nouvelle « Fiesta de las familias » (118 BPM), maquettes étiquetées « maqueta ilustrada, no es una foto », photos football libres créditées (Bryan Berlin CC BY-SA, Abdelali Bentarki CC BY, Reda Benkhadra CC BY-SA), images et ordre différents du 24/12.
