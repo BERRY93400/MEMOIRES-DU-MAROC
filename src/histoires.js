@@ -155,6 +155,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Merzouga%2C_Dunes_du_Sahara_%28avril2005%29_%282%29.jpg/960px-Merzouga%2C_Dunes_du_Sahara_%28avril2005%29_%282%29.jpg', alt: { fr: 'Deux dromadaires montés par des visiteurs et guidés à pied sur une dune de Merzouga, empreintes dans le sable orange', en: 'Two dromedaries ridden by visitors and led on foot over a Merzouga dune, footprints in the orange sand' }, credit: 'Pierre André Leclercq, via Wikimedia Commons — CC BY-SA 4.0' },
     ],
   },
+  {
+    jour: 12,
+    lieu: { fr: 'Tanger', en: 'Tangier' },
+    titre: {
+      fr: "Tanger en poésie, la ville d'Ibn Battuta",
+      en: 'Tangier in Poetry, the City of Ibn Battuta',
+    },
+    fichier: 'histoires/12-tanger.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/84-TANGER.jpg/960px-84-TANGER.jpg', alt: { fr: 'Corniche de Tanger au crépuscule, baie et lumières de la ville', en: 'Tangier corniche at dusk, bay and city lights' }, credit: 'LAMALIF Group, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Ancien_Medina%2C_Tangier%2C_Morocco_-_panoramio.jpg/960px-Ancien_Medina%2C_Tangier%2C_Morocco_-_panoramio.jpg', alt: { fr: "Maisons blanches de l'ancienne médina de Tanger", en: 'White houses of the old medina of Tangier' }, credit: 'logopop, via Wikimedia Commons — CC BY-SA 3.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_03.JPG/960px-Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_03.JPG', alt: { fr: 'Côte du cap Spartel, à l’ouest de Tanger, entre Atlantique et Méditerranée', en: 'Cape Spartel coast west of Tangier, between Atlantic and Mediterranean' }, credit: 'Diego Delso, via Wikimedia Commons — CC BY-SA 4.0' },
+    ],
+  },
 ];
 
 const UI = {

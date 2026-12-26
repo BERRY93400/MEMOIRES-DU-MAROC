@@ -54,3 +54,11 @@ sur Pixabay Music et Free Music Archive (filtre CC0/BY uniquement).
 - JAMAIS « Jour 1 / Jour 2 / Jour X / Day X » à l'écran, dans les titres, légendes ou voix. Annoncer le prochain lieu par son nom seulement.
 - QC avant publication : ffprobe durée audio = durée vidéo (±0,5 s), décodage audio réel, RMS intro + total mesurés et consignés. Audio corrompu/absent = ne pas publier, refaire.
 - Cause 23/12 : mix amix/apad a produit des MP4 VIP à timestamps audio corrompus (53 frames, durée audio 0,024 s) = pas de son chez Broklin. Versions corrigées dans videos/corrigees-23dec/.
+| 24/12/2026 midi | Qraqeb Night Pulse | VIP Marocain (synthèse locale) | studio-video/musique/gnawa-qraqeb-night-pulse.wav | Originale | gnawa-midi-en.mp4 |
+| 24/12/2026 soir | Diffa du soir | VIP Marocain (synthèse locale) | studio-video/musique/hospitalite-diffa-du-soir.wav | Originale | hospitalite-soir-fr.mp4 |
+| 25/12/2026 | Souffle de l'Erg Chebbi (68 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/merzouga-souffle-erg-chebbi.wav | Originale | merzouga-en.mp4 |
+| 25/12/2026 | Fiesta de las familias (118 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-fiesta-familias.wav | Originale | finale-2030-familias-es.mp4 |
+| 25/12/2026 midi | Étoiles de Fès (100 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/zellige-etoiles-de-fes.wav | Originale | zellige-midi-ar.mp4 |
+| 25/12/2026 soir | Tambours de León (112 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/histoire-mondial-tambours-de-leon.wav | Originale | histoire-mondial-soir-fr.mp4 |
+| 26/12/2026 | Poème du Détroit (84 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/tanger-poeme-du-detroit.wav | Originale | tanger-fr.mp4 |
+| 26/12/2026 | Countdown to Rabat (124 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-countdown-to-rabat.wav | Originale | finale-2030-flash-26dec-en.mp4 |
