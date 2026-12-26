@@ -54,7 +54,7 @@ test('histoire par jour : jour 2 Chefchaouen FR/EN + résumé AR, photos libres 
 test('histoire par jour : jour 3 Aït-Ben-Haddou FR/EN + résumé AR, photos libres créditées, brouillon non publié', () => {
   const h = HISTOIRES.find((x) => x.jour === 3);
   assert.ok(h, 'entrée jour 3 présente');
-  assert.equal(HISTOIRES.length, 11);
+  assert.equal(HISTOIRES.length, 12);
   assert.equal(h.fichier, 'histoires/03-ait-ben-haddou.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -266,7 +266,7 @@ test('histoire par jour : Ouzoud FR/EN + résumé AR, sans numérotation, appel 
 });
 
 test('histoire par jour : Merzouga FR/EN + résumé AR, sans numérotation, appel abonnement, annonce Tanger, question ville, photos libres créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
+  const h = HISTOIRES.find((x) => x.lieu.fr === 'Merzouga');
   assert.equal(h.lieu.fr, 'Merzouga');
   assert.equal(h.fichier, 'histoires/11-merzouga.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
@@ -292,10 +292,39 @@ test('histoire par jour : Merzouga FR/EN + résumé AR, sans numérotation, appe
   const brouillons = fs.readFileSync(new URL('../histoires/11-merzouga-brouillons-reseaux.md', import.meta.url), 'utf8');
   assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
   assert.match(brouillons, /Which Moroccan city do you want to see next\?/);
-  assert.match(renderHistoire('fr'), /Merzouga, les dunes de 150 mètres/);
-  assert.match(renderHistoire('en'), /Merzouga, the 150-Metre Dunes/);
-  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
-  assert.match(renderHistoire('fr'), /Merzouga_Dunes_2011/);
+  // rendu = dernière histoire (Tanger), vérifié dans le test Tanger
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 11 \| 2026-12-25 \| Merzouga \|/);
+});
+
+test('histoire par jour : Tanger FR/EN + résumé AR, festival poésie 26/12/2026, sans numérotation, annonce Asilah, question ville, photos libres créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(h.lieu.fr, 'Tanger');
+  assert.equal(h.fichier, 'histoires/12-tanger.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpe?g$/i);
+    assert.match(p.credit, /CC BY-SA [34]\.0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  for (const n of ['tanger-01.jpg', 'tanger-02.jpg', 'tanger-03.jpg']) {
+    assert.ok(fs.statSync(new URL('../src/assets/histoires/' + n, import.meta.url)).size > 0);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /26 décembre 2026/); assert.match(md, /Festival international de poésie/);
+  assert.match(md, /Ibn Battuta/); assert.match(md, /1304/); assert.match(md, /29 octobre 1956/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Asilah/);
+  assert.match(md, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(md, /Subscribe/); assert.match(md, /Tangier/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  const brouillons = fs.readFileSync(new URL('../histoires/12-tanger-brouillons-reseaux.md', import.meta.url), 'utf8');
+  assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
+  assert.match(renderHistoire('fr'), /Tanger en poésie/);
+  assert.match(renderHistoire('en'), /Tangier in Poetry/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 12 \| 2026-12-26 \| Tanger \|/);
 });
