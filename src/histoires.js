@@ -169,6 +169,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_03.JPG/960px-Cabo_Espartel%2C_Marruecos%2C_2015-12-11%2C_DD_03.JPG', alt: { fr: 'Côte du cap Spartel, à l’ouest de Tanger, entre Atlantique et Méditerranée', en: 'Cape Spartel coast west of Tangier, between Atlantic and Mediterranean' }, credit: 'Diego Delso, via Wikimedia Commons — CC BY-SA 4.0' },
     ],
   },
+  {
+    jour: 13,
+    lieu: { fr: 'Asilah', en: 'Asilah' },
+    titre: {
+      fr: 'Asilah, la ville qui se repeint chaque année',
+      en: 'Asilah, the Town That Repaints Itself Every Year',
+    },
+    fichier: 'histoires/13-asilah.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Assilah_Medina1.jpg/960px-Assilah_Medina1.jpg', alt: { fr: "Ruelle de la médina d'Asilah, murs blancs et bleus et portes colorées sous un ciel bleu", en: 'Alley in the medina of Asilah, white-and-blue walls and colourful doors under a blue sky' }, credit: 'Dans, via Wikimedia Commons — CC BY-SA 3.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Assilah_door.jpg/960px-Assilah_door.jpg', alt: { fr: "Porte verte en arc dans la médina d'Asilah, mur blanc couvert de mains et symboles peints en bleu foncé", en: 'Green arched door in the medina of Asilah, white wall covered with hands and symbols painted in dark blue' }, credit: 'Cesar.mx22, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Borj_Sidi_Mimoun_in_Asilah_city.jpg/960px-Borj_Sidi_Mimoun_in_Asilah_city.jpg', alt: { fr: "Canon sur les remparts d'Asilah face à l'océan Atlantique, maisons blanches en contrebas", en: 'Cannon on the ramparts of Asilah facing the Atlantic Ocean, white houses below' }, credit: 'OussamaHamama, via Wikimedia Commons — CC BY-SA 4.0' },
+    ],
+  },
 ];
 
 const UI = {

@@ -54,7 +54,7 @@ test('histoire par jour : jour 2 Chefchaouen FR/EN + résumé AR, photos libres 
 test('histoire par jour : jour 3 Aït-Ben-Haddou FR/EN + résumé AR, photos libres créditées, brouillon non publié', () => {
   const h = HISTOIRES.find((x) => x.jour === 3);
   assert.ok(h, 'entrée jour 3 présente');
-  assert.equal(HISTOIRES.length, 12);
+  assert.ok(HISTOIRES.length >= 12);
   assert.equal(h.fichier, 'histoires/03-ait-ben-haddou.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -298,7 +298,7 @@ test('histoire par jour : Merzouga FR/EN + résumé AR, sans numérotation, appe
 });
 
 test('histoire par jour : Tanger FR/EN + résumé AR, festival poésie 26/12/2026, sans numérotation, annonce Asilah, question ville, photos libres créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
+  const h = HISTOIRES.find((x) => x.lieu.fr === 'Tanger');
   assert.equal(h.lieu.fr, 'Tanger');
   assert.equal(h.fichier, 'histoires/12-tanger.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
@@ -322,9 +322,45 @@ test('histoire par jour : Tanger FR/EN + résumé AR, festival poésie 26/12/202
   assert.doesNotMatch(md, /Jour \d|Day \d/);
   const brouillons = fs.readFileSync(new URL('../histoires/12-tanger-brouillons-reseaux.md', import.meta.url), 'utf8');
   assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
-  assert.match(renderHistoire('fr'), /Tanger en poésie/);
-  assert.match(renderHistoire('en'), /Tangier in Poetry/);
+  // rendu = dernière histoire (Asilah depuis le 27/12), vérifié dans le test Asilah
   assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 12 \| 2026-12-26 \| Tanger \|/);
+});
+
+test('histoire par jour : Asilah FR/EN + résumé AR, ville qui se repeint, Moussem 1978, sans numérotation, annonce Larache, question ville, photos libres créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(h.lieu.fr, 'Asilah');
+  assert.equal(h.fichier, 'histoires/13-asilah.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpe?g$/i);
+    assert.match(p.credit, /CC BY-SA [34]\.0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  for (const n of ['asilah-01.jpg', 'asilah-02.jpg', 'asilah-03.jpg']) {
+    assert.ok(fs.statSync(new URL('../src/assets/histoires/' + n, import.meta.url)).size > 0);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /derbmorocco\.com\/fr\/articles\/asilah-white-town/);
+  assert.match(md, /en\.wikipedia\.org\/wiki\/assilah/);
+  assert.match(md, /31 kilomètres au sud de Tanger/); assert.match(md, /1471/);
+  assert.match(md, /Moussem culturel international/); assert.match(md, /1978/);
+  assert.match(md, /Mohamed Benaïssa/); assert.match(md, /Mohamed Melehi/);
+  assert.match(md, /47e édition/); assert.match(md, /28 juin au 5 juillet/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Larache/);
+  assert.match(md, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(md, /Subscribe/); assert.match(md, /Which Moroccan city do you want to see next\?/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  const brouillons = fs.readFileSync(new URL('../histoires/13-asilah-brouillons-reseaux.md', import.meta.url), 'utf8');
+  assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
+  assert.match(brouillons, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(renderHistoire('fr'), /Asilah, la ville qui se repeint/);
+  assert.match(renderHistoire('en'), /Asilah, the Town That Repaints/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 13 \| 2026-12-27 \| Asilah \|/);
 });

@@ -62,3 +62,7 @@ sur Pixabay Music et Free Music Archive (filtre CC0/BY uniquement).
 | 25/12/2026 soir | Tambours de León (112 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/histoire-mondial-tambours-de-leon.wav | Originale | histoire-mondial-soir-fr.mp4 |
 | 26/12/2026 | Poème du Détroit (84 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/tanger-poeme-du-detroit.wav | Originale | tanger-fr.mp4 |
 | 26/12/2026 | Countdown to Rabat (124 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-countdown-to-rabat.wav | Originale | finale-2030-flash-26dec-en.mp4 |
+| 26/12/2026 midi | Rugido de las Leonas (108 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/lionnes-rugido-de-las-leonas.wav | Originale | lionnes-midi-es.mp4 |
+| 26/12/2026 soir | Voix de Benslimane (96 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/petition-voix-de-benslimane.wav | Originale | petition-finale-soir-ar.mp4 |
+| 27/12/2026 | Chaux et bleu d'Asilah (92 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/asilah-chaux-et-bleu.wav | Originale | asilah-fr.mp4 |
+| 27/12/2026 | Cuatro demandas (116 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-cuatro-demandas.wav | Originale | finale-2030-demandas-27dec-es.mp4 |
