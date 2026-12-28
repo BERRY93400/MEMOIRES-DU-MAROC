@@ -183,6 +183,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Borj_Sidi_Mimoun_in_Asilah_city.jpg/960px-Borj_Sidi_Mimoun_in_Asilah_city.jpg', alt: { fr: "Canon sur les remparts d'Asilah face à l'océan Atlantique, maisons blanches en contrebas", en: 'Cannon on the ramparts of Asilah facing the Atlantic Ocean, white houses below' }, credit: 'OussamaHamama, via Wikimedia Commons — CC BY-SA 4.0' },
     ],
   },
+  {
+    jour: 14,
+    lieu: { fr: 'Larache', en: 'Larache' },
+    titre: {
+      fr: "Larache et Lixus, le jardin des pommes d'or",
+      en: 'Larache and Lixus, the Garden of the Golden Apples',
+    },
+    fichier: 'histoires/14-larache.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Lixus2.jpg/960px-Lixus2.jpg', alt: { fr: "Ruines de Lixus au premier plan, marais salants et Larache au loin vers l'océan", en: 'Ruins of Lixus in the foreground, salt pans and Larache in the distance towards the ocean' }, credit: 'El Mesbahi Mohamed, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Ruins_at_Lixus_archaeological_site_60.jpg/960px-Ruins_at_Lixus_archaeological_site_60.jpg', alt: { fr: 'Rangée de colonnes antiques sur le site archéologique de Lixus, sous un ciel bleu', en: 'Row of ancient columns at the archaeological site of Lixus, under a blue sky' }, credit: 'Ideophagous, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Larache_Plaza_de_Espana.jpg/960px-Larache_Plaza_de_Espana.jpg', alt: { fr: 'Rue de Larache bordée de palmiers menant à la place de la Libération, ancienne Plaza de España', en: 'Street in Larache lined with palm trees leading to Liberation Square, the former Plaza de España' }, credit: 'Dans, via Wikimedia Commons — CC BY-SA 3.0' },
+    ],
+  },
 ];
 
 const UI = {
