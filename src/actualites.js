@@ -12,6 +12,211 @@ export const CATEGORIES = {
 
 export const ARTICLES = [
   {
+    "id": "hakimi-meilleur-lateral-droit-2026",
+    "rubrique": "actualites",
+    "categorie": "sport",
+    "publie": "2026-12-28",
+    "maj": "2026-12-28",
+    "fichier": "actualites/hakimi-meilleur-lateral-droit-2026.md",
+    "image": {
+      "src": "src/assets/vip/hero-vip.webp",
+      "alt": {
+        "fr": "Visuel VIP Marocain — le Maroc accueille le monde",
+        "en": "VIP Marocain visual — Morocco welcomes the world"
+      },
+      "credit": "Visuel de présentation VIP Marocain (illustration, pas une photographie du joueur)"
+    },
+    "titre": {
+      "fr": "Achraf Hakimi, meilleur arrière droit du monde en 2026 pour Onze Mondial",
+      "en": "Achraf Hakimi named the world's best right-back of 2026 by Onze Mondial"
+    },
+    "resume": {
+      "fr": "Le 27 décembre 2026, la presse marocaine a rapporté le classement d'Onze Mondial plaçant le capitaine des Lions de l'Atlas en tête des arrières droits du monde. L'Équipe l'a aussi désigné meilleur latéral droit de Ligue 1, avec 267 points contre 101 pour son dauphin.",
+      "en": "On 27 December 2026, Moroccan media reported Onze Mondial's ranking placing the Atlas Lions captain first among the world's right-backs. L'Équipe also named him Ligue 1's best right-back, with 267 points against 101 for the runner-up."
+    },
+    "corps": {
+      "fr": [
+        "Achraf Hakimi termine l'année 2026 en tête de son poste. Le 27 décembre 2026, Bladi 360 et Foot Africa ont rapporté le classement du magazine français Onze Mondial, qui place le capitaine des Lions de l'Atlas et défenseur du Paris Saint-Germain au premier rang des meilleurs arrières droits du monde pour 2026.",
+        "Ce n'est pas un honneur isolé. L'Équipe l'a désigné, pour la deuxième année de suite, meilleur latéral droit de Ligue 1 sur l'année civile, avec 267 points contre 101 pour Jonathan Clauss. The Guardian l'a classé 15e de son Top 100 des meilleurs joueurs du monde, premier défenseur de la liste, et Transfermarkt l'a retenu au poste d'arrière droit dans son onze mondial de l'année.",
+        "La suite se joue ce lundi 28 décembre 2026 à Dubaï, aux Globe Soccer Awards, où Hakimi est finaliste, comme Yassine Bounou et Soufiane Rahimi. Précision honnête : à l'heure de publication de cet article, aucun résultat n'est connu, et VIP Marocain n'annoncera aucun trophée avant le résultat officiel de la cérémonie."
+      ],
+      "en": [
+        "Achraf Hakimi ends 2026 at the top of his position. On 27 December 2026, Bladi 360 and Foot Africa reported the ranking by French magazine Onze Mondial, which places the Atlas Lions captain and Paris Saint-Germain defender first among the world's best right-backs for 2026.",
+        "It is not an isolated honour. L'Équipe named him, for the second year in a row, Ligue 1's best right-back of the calendar year, with 267 points against 101 for Jonathan Clauss. The Guardian ranked him 15th in its Top 100 of the world's best players, the highest-ranked defender on the list, and Transfermarkt picked him at right-back in its world team of the year.",
+        "What comes next is this Monday, 28 December 2026, in Dubai, at the Globe Soccer Awards, where Hakimi is a finalist, as are Yassine Bounou and Soufiane Rahimi. An honest note: at the time this article is published, no result is known, and VIP Marocain will announce no trophy before the ceremony's official result."
+      ]
+    },
+    "sources": [
+      {
+        "titre": "Bladi 360 (27/12/2026) — Hakimi, meilleur latéral droit du monde en 2026 pour Onze Mondial",
+        "url": "https://www.bladi360.ma/article/hakimi-meilleur-lateral-droit-du-monde-en-2026-pour-onze-mondial/"
+      },
+      {
+        "titre": "Foot Africa (27/12/2026) — Paris Saint-Germain : Achraf Hakimi élu meilleur arrière droit du monde 2026",
+        "url": "https://footafrica.net/2026/12/27/paris-saint-germain-achraf-hakimi-elu-meilleur-arriere-droit-du-monde-2026/"
+      }
+    ],
+    "associes": [
+      "frmf-lekjaa-mandat-2030",
+      "rabat-fifa-barrages-congres-2027"
+    ]
+  },
+  {
+    "id": "festival-rehamna-patrimoine-2026",
+    "rubrique": "actualites",
+    "categorie": "patrimoine",
+    "publie": "2026-12-28",
+    "maj": "2026-12-28",
+    "fichier": "actualites/festival-rehamna-patrimoine-2026.md",
+    "image": {
+      "src": "src/assets/vip/univers-medina.webp",
+      "alt": {
+        "fr": "Médina marocaine — visuel de présentation",
+        "en": "Moroccan medina — presentation visual"
+      },
+      "credit": "Visuel de présentation VIP Marocain (illustration)"
+    },
+    "titre": {
+      "fr": "Rehamna : trois jours de patrimoine, de Ben Guerir aux rives de l'Oum Er-Rbia",
+      "en": "Rehamna: three days of heritage, from Ben Guerir to the banks of the Oum Er-Rbia"
+    },
+    "resume": {
+      "fr": "Du 29 au 31 décembre 2026, la 10e édition du Festival Rehamna du patrimoine culturel et touristique part de Ben Guerir, traverse les sites historiques de la province et s'achève à Skoura El Hadra, au bord de l'Oum Er-Rbia.",
+      "en": "From 29 to 31 December 2026, the 10th edition of the Rehamna Cultural and Tourism Heritage Festival starts in Ben Guerir, crosses the province's historic sites and ends in Skoura El Hadra, on the banks of the Oum Er-Rbia."
+    },
+    "corps": {
+      "fr": [
+        "Du mardi 29 au jeudi 31 décembre 2026, la province de Rehamna raconte sa mémoire. La 10e édition du Festival Rehamna du patrimoine culturel et touristique est organisée par l'association Chouala pour la culture et les médias, sous l'égide de la province de Rehamna, avec le soutien de la Région Marrakech-Safi et de la commune de Ben Guerir.",
+        "Le programme annoncé commence le 29 décembre à 9 h à Ben Guerir, par une rencontre intitulée « De l'authenticité du patrimoine à l'innovation de demain », suivie en soirée d'un tour de la ville. Le 30 décembre, un circuit des sites historiques passe par Sidi Bou Othmane, les Jbilets, Ouled Imloul et Lamharra, avec notamment les citernes de Sidi Bou Othmane et le pont Yacoubia. Le 31 décembre, la clôture a lieu au bord de l'Oum Er-Rbia, dans la commune de Skoura El Hadra, autour du douar, de l'accueil et d'un tourisme utile.",
+        "C'est exactement le genre de patrimoine que VIP Marocain veut faire connaître : des lieux réels, une mémoire locale, et des habitants qui la racontent. Précision pratique : les conditions de participation, le point de départ et les horaires sont à confirmer auprès des organisateurs avant de se déplacer."
+      ],
+      "en": [
+        "From Tuesday 29 to Thursday 31 December 2026, the province of Rehamna tells its story. The 10th edition of the Rehamna Cultural and Tourism Heritage Festival is organised by the Chouala Association for Culture and Media, under the auspices of Rehamna province, with the support of the Marrakech-Safi Region and the commune of Ben Guerir.",
+        "The announced programme begins on 29 December at 9 am in Ben Guerir, with a meeting entitled 'From the authenticity of heritage to the innovation of tomorrow', followed in the evening by a tour of the town. On 30 December, a tour of historic sites passes through Sidi Bou Othmane, the Jbilet hills, Ouled Imloul and Lamharra, including the cisterns of Sidi Bou Othmane and the Yacoubia bridge. On 31 December, the closing event takes place on the banks of the Oum Er-Rbia, in the commune of Skoura El Hadra, on the douar, hospitality and useful tourism.",
+        "This is exactly the kind of heritage VIP Marocain wants to make known: real places, a local memory, and residents who tell it. A practical note: the conditions for taking part, the starting point and the schedule should be confirmed with the organisers before travelling."
+      ]
+    },
+    "sources": [
+      {
+        "titre": "Visit Marrakech (mis à jour le 25/12/2026) — Festival Rehamna du patrimoine culturel et touristique, 10e édition",
+        "url": "https://visitmarrakech.com/fr/evenements/festival-rehamna-du-patrimoine-culturel-et-touristique-10-edition"
+      },
+      {
+        "titre": "Almaghreb Aljadid (décembre 2026) — Le Festival Rehamna ouvre le dossier du développement durable pour sa 10e édition",
+        "url": "https://almaghrebeljadid.ma/archives/50036"
+      }
+    ],
+    "associes": [
+      "sparterie-unesco-sauvegarde-urgente",
+      "salon-artisanat-marrakech-2026"
+    ]
+  },
+  {
+    "id": "salon-artisanat-marrakech-2026",
+    "rubrique": "actualites",
+    "categorie": "culture",
+    "publie": "2026-12-28",
+    "maj": "2026-12-28",
+    "fichier": "actualites/salon-artisanat-marrakech-2026.md",
+    "image": {
+      "src": "src/assets/vip/art-tissage.webp",
+      "alt": {
+        "fr": "Tissage artisanal marocain — visuel de présentation",
+        "en": "Moroccan craft weaving — presentation visual"
+      },
+      "credit": "Visuel de présentation VIP Marocain (illustration)"
+    },
+    "titre": {
+      "fr": "Marrakech : plus de 160 artisans et coopératives au Salon régional de l'artisanat, jusqu'au 15 janvier",
+      "en": "Marrakech: over 160 artisans and cooperatives at the Regional Craft Fair, until 15 January"
+    },
+    "resume": {
+      "fr": "Ouvert le 23 décembre 2026 et rapporté le lendemain par le portail officiel Maroc.ma, le Salon régional de l'artisanat de Marrakech réunit plus de 160 artisans et coopératives, en deux phases, jusqu'au 15 janvier 2027.",
+      "en": "Opened on 23 December 2026 and reported the next day by the official portal Maroc.ma, the Marrakech Regional Craft Fair brings together over 160 artisans and cooperatives, in two phases, until 15 January 2027."
+    },
+    "corps": {
+      "fr": [
+        "La Cité ocre célèbre ses artisans. Le Salon régional de l'artisanat de Marrakech, ouvert le mercredi 23 décembre 2026, se poursuit jusqu'au 15 janvier 2027. Selon le portail officiel Maroc.ma, qui rapporte l'événement le 24 décembre, cette édition réunit plus de 160 artisans et coopératives artisanales, répartis en deux phases.",
+        "La cérémonie d'ouverture s'est déroulée en présence du ministre délégué chargé de l'Artisanat et de l'Économie solidaire, Abdeljabbar Errachidi, du wali de la région Marrakech-Safi, Khatib El Hebil, et du président de la Chambre de l'artisanat de la région, Hassan Choumais. Au-delà des stands, la Chambre a prévu un programme parallèle dans un Espace d'excellence artisanale : sessions de formation pour renforcer les compétences professionnelles, managériales et commerciales des participants, et concours de créativité artisanale.",
+        "Le salon met aussi à l'honneur des artisans qui exercent des métiers menacés de disparition, et la journée inaugurale a rendu hommage à Hassna Ghachi, entrée au Guinness World Records pour une création en cake design. Pour VIP Marocain, c'est le cœur du sujet : un savoir-faire vivant, porté par des femmes et des hommes, qui mérite d'être vu, compris et transmis."
+      ],
+      "en": [
+        "The ochre city celebrates its artisans. The Marrakech Regional Craft Fair, opened on Wednesday 23 December 2026, runs until 15 January 2027. According to the official portal Maroc.ma, which reported the event on 24 December, this edition brings together over 160 artisans and craft cooperatives, across two phases.",
+        "The opening ceremony took place in the presence of the minister delegate for crafts and the solidarity economy, Abdeljabbar Errachidi, the wali of the Marrakech-Safi region, Khatib El Hebil, and the president of the region's Chamber of Crafts, Hassan Choumais. Beyond the stands, the Chamber has planned a parallel programme in a Craft Excellence Space: training sessions to strengthen participants' professional, managerial and commercial skills, and craft creativity competitions.",
+        "The fair also honours artisans practising trades at risk of disappearing, and the opening day paid tribute to Hassna Ghachi, who entered Guinness World Records for a cake-design creation. For VIP Marocain, this is the heart of the matter: a living know-how, carried by women and men, that deserves to be seen, understood and passed on."
+      ]
+    },
+    "sources": [
+      {
+        "titre": "Maroc.ma (MAP, 24/12/2026) — Le Salon régional de l'artisanat à Marrakech",
+        "url": "https://maroc.ma/fr/actualites/le-salon-regional-de-lartisanat-marrakech-une-invitation-decouvrir-la-richesse-des-savoir-faire-des"
+      },
+      {
+        "titre": "Canal 212 (décembre 2026) — Marrakech : le Salon régional de l'artisanat se poursuit jusqu'au 15 janvier 2027",
+        "url": "https://canal212.ma/marrakech-salon-regional-artisanat-160-artisans-15-janvier-2027/"
+      }
+    ],
+    "associes": [
+      "zellige-dossier-unesco-2027",
+      "festival-rehamna-patrimoine-2026"
+    ]
+  },
+  {
+    "id": "rabat-fifa-barrages-congres-2027",
+    "rubrique": "maroc2030",
+    "categorie": "sport",
+    "publie": "2026-12-28",
+    "maj": "2026-12-28",
+    "fichier": "actualites/rabat-fifa-barrages-congres-2027.md",
+    "image": {
+      "src": "src/assets/vip/univers-riad.webp",
+      "alt": {
+        "fr": "Riad marocain — visuel de présentation",
+        "en": "Moroccan riad — presentation visual"
+      },
+      "credit": "Visuel de présentation VIP Marocain (illustration)"
+    },
+    "titre": {
+      "fr": "Rabat au centre du calendrier FIFA : barrages du Mondial féminin le 26 février 2027, congrès le 18 mars",
+      "en": "Rabat at the centre of the FIFA calendar: Women's World Cup play-offs on 26 February 2027, congress on 18 March"
+    },
+    "resume": {
+      "fr": "La FIFA a confié au Complexe Mohammed VI les trois matches décisifs des barrages du Mondial féminin 2027, le 26 février 2027, et Rabat accueillera le 77e Congrès de la FIFA le 18 mars 2027. La finale du Mondial 2030, elle, reste sans décision.",
+      "en": "FIFA has entrusted the Mohammed VI Complex with the three decisive matches of the 2027 Women's World Cup play-offs, on 26 February 2027, and Rabat will host the 77th FIFA Congress on 18 March 2027. The 2030 World Cup final, however, remains undecided."
+    },
+    "corps": {
+      "fr": [
+        "Deux rendez-vous officiels, à trois semaines d'intervalle. Le 23 décembre 2026, la FIFA a annoncé que le Complexe Mohammed VI accueillera, le vendredi 26 février 2027, les trois matches décisifs des barrages intercontinentaux du Mondial féminin 2027 au Brésil. Six sélections de quatre confédérations se disputeront les trois dernières places : Venezuela–Afrique du Sud à 13 h, Autriche–Salvador à 16 h 30, Haïti–Ghana à 20 h, heures locales annoncées. Le même complexe avait déjà accueilli la phase préliminaire de ces barrages, du 28 novembre au 5 décembre 2026.",
+        "Trois semaines plus tard, le 18 mars 2027, Rabat accueillera le 77e Congrès de la FIFA, qui comprendra l'élection du président de l'instance. Trois candidatures ont été reçues, celles de Gianni Infantino, Philippe Diallo et Kohzo Tashima, encore soumises à l'examen du comité électoral.",
+        "Précision essentielle, et c'est la règle de VIP Marocain : ces deux rendez-vous ne décident rien pour 2030. Au 28 décembre 2026, la FIFA n'a toujours annoncé aucune décision sur le stade de la finale du Mondial 2030. Le Grand Stade Hassan II, en construction à Benslimane avec environ 115 000 places prévues, reste un candidat que nous soutenons, dans le respect de l'Espagne et du Portugal, coorganisateurs. Candidat, pas encore choisi : nous le dirons exactement ainsi jusqu'à la décision officielle."
+      ],
+      "en": [
+        "Two official dates, three weeks apart. On 23 December 2026, FIFA announced that the Mohammed VI Complex will host, on Friday 26 February 2027, the three decisive matches of the intercontinental play-offs for the 2027 Women's World Cup in Brazil. Six teams from four confederations will compete for the last three places: Venezuela v South Africa at 13:00, Austria v El Salvador at 16:30, Haiti v Ghana at 20:00, announced local times. The same complex had already hosted the preliminary phase of these play-offs, from 28 November to 5 December 2026.",
+        "Three weeks later, on 18 March 2027, Rabat will host the 77th FIFA Congress, which will include the election of the FIFA president. Three candidacies have been received, those of Gianni Infantino, Philippe Diallo and Kohzo Tashima, still subject to review by the electoral committee.",
+        "An essential precision, and it is VIP Marocain's rule: these two dates decide nothing for 2030. As of 28 December 2026, FIFA has still announced no decision on the stadium for the 2030 World Cup final. The Grand Stade Hassan II, under construction in Benslimane with around 115,000 planned seats, remains a candidate we support, with respect for Spain and Portugal, the co-hosts. A candidate, not yet chosen: we will say it exactly that way until the official decision."
+      ]
+    },
+    "sources": [
+      {
+        "titre": "OneFootball (23/12/2026) — Nouveau signe de la FIFA envers le Maroc en pensant au Mondial 2030",
+        "url": "https://onefootball.com.br/es/noticias/nuevo-guino-de-la-fifa-con-marruecos-pensando-en-el-mundial-2030-44014022"
+      },
+      {
+        "titre": "Moveonix (décembre 2026, d'après l'annonce officielle FIFA du 23/12/2026) — Mondial féminin 2027 : Rabat accueillera les barrages finaux",
+        "url": "https://moveonix.com/en/articles/fifa-mondial-feminin-2027-barrages-rabat"
+      },
+      {
+        "titre": "Radar24 (décembre 2026) — Le Maroc renforce sa relation avec la FIFA tout en gardant son aspiration à la finale 2030",
+        "url": "https://radar24.es/noticia/marruecos-refuerza-su-relacion-con-la-fifa-mientras-mantiene-su-aspira-9ad59c"
+      }
+    ],
+    "associes": [
+      "maroc-2030-stades",
+      "frmf-lekjaa-mandat-2030",
+      "hakimi-meilleur-lateral-droit-2026"
+    ]
+  },
+  {
     "id": "zellige-dossier-unesco-2027",
     "rubrique": "actualites",
     "categorie": "patrimoine",
