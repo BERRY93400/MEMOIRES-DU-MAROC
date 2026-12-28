@@ -329,7 +329,7 @@ test('histoire par jour : Tanger FR/EN + résumé AR, festival poésie 26/12/202
 });
 
 test('histoire par jour : Asilah FR/EN + résumé AR, ville qui se repeint, Moussem 1978, sans numérotation, annonce Larache, question ville, photos libres créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
+  const h = HISTOIRES.find((x) => x.lieu.fr === 'Asilah');
   assert.equal(h.lieu.fr, 'Asilah');
   assert.equal(h.fichier, 'histoires/13-asilah.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
@@ -358,9 +358,50 @@ test('histoire par jour : Asilah FR/EN + résumé AR, ville qui se repeint, Mous
   const brouillons = fs.readFileSync(new URL('../histoires/13-asilah-brouillons-reseaux.md', import.meta.url), 'utf8');
   assert.doesNotMatch(brouillons, /Jour \d|Day \d/);
   assert.match(brouillons, /Quelle ville du Maroc tu veux voir ensuite \?/);
-  assert.match(renderHistoire('fr'), /Asilah, la ville qui se repeint/);
-  assert.match(renderHistoire('en'), /Asilah, the Town That Repaints/);
+  // rendu = dernière histoire (Larache depuis le 28/12), vérifié dans le test Larache
   assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 13 \| 2026-12-27 \| Asilah \|/);
+});
+
+test('histoire par jour : Larache FR/EN + résumé AR, Lixus Hespérides, liste indicative UNESCO 1995, sans numérotation, annonce Kénitra, question ville, photos libres créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(HISTOIRES.length, 14);
+  assert.equal(h.lieu.fr, 'Larache');
+  assert.equal(h.fichier, 'histoires/14-larache.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpe?g$/i);
+    assert.match(p.credit, /CC BY-SA [34]\.0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  for (const n of ['larache-01.jpg', 'larache-02.jpg', 'larache-03.jpg']) {
+    assert.ok(fs.statSync(new URL('../src/assets/histoires/' + n, import.meta.url)).size > 0);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /en\.wikipedia\.org\/wiki\/Lixus_\(ancient_city\)/);
+  assert.match(md, /moroccomuseum\.com/);
+  assert.match(md, /jardin des Hespérides/); assert.match(md, /pommes d'or/);
+  assert.match(md, /Phéniciens/); assert.match(md, /VIIIe-VIIe siècles/);
+  assert.match(md, /époque islamique/);
+  assert.match(md, /liste indicative de l'UNESCO/); assert.match(md, /1995/);
+  assert.match(md, /pas encore une inscription au patrimoine mondial/);
+  assert.match(md, /embouchure du Loukkos/);
+  assert.match(md, /place de la Libération/); assert.match(md, /Balcón Atlántico/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Kénitra/);
+  assert.match(md, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(md, /Subscribe/); assert.match(md, /Which Moroccan city do you want to see next\?/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  const brouillons = fs.readFileSync(new URL('../histoires/14-larache-brouillons-reseaux.md', import.meta.url), 'utf8');
+  assert.doesNotMatch(brouillons, /Jour \d|Day \d|Día \d/);
+  assert.match(brouillons, /¿Qué ciudad de Marruecos quieres ver después\?/);
+  assert.match(brouillons, /Kenitra/);
+  assert.match(renderHistoire('fr'), /Larache et Lixus, le jardin des pommes d&#39;or/);
+  assert.match(renderHistoire('en'), /Larache and Lixus, the Garden of the Golden Apples/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 14 \| 2026-12-28 \| Larache \|/);
 });
