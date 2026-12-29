@@ -183,6 +183,34 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Borj_Sidi_Mimoun_in_Asilah_city.jpg/960px-Borj_Sidi_Mimoun_in_Asilah_city.jpg', alt: { fr: "Canon sur les remparts d'Asilah face à l'océan Atlantique, maisons blanches en contrebas", en: 'Cannon on the ramparts of Asilah facing the Atlantic Ocean, white houses below' }, credit: 'OussamaHamama, via Wikimedia Commons — CC BY-SA 4.0' },
     ],
   },
+  {
+    jour: 14,
+    lieu: { fr: 'Larache', en: 'Larache' },
+    titre: {
+      fr: "Larache et Lixus, le jardin des pommes d'or",
+      en: 'Larache and Lixus, the Garden of the Golden Apples',
+    },
+    fichier: 'histoires/14-larache.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Lixus2.jpg/960px-Lixus2.jpg', alt: { fr: "Ruines de Lixus au premier plan, marais salants et Larache au loin vers l'océan", en: 'Ruins of Lixus in the foreground, salt pans and Larache in the distance towards the ocean' }, credit: 'El Mesbahi Mohamed, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Ruins_at_Lixus_archaeological_site_60.jpg/960px-Ruins_at_Lixus_archaeological_site_60.jpg', alt: { fr: 'Rangée de colonnes antiques sur le site archéologique de Lixus, sous un ciel bleu', en: 'Row of ancient columns at the archaeological site of Lixus, under a blue sky' }, credit: 'Ideophagous, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Larache_Plaza_de_Espana.jpg/960px-Larache_Plaza_de_Espana.jpg', alt: { fr: 'Rue de Larache bordée de palmiers menant à la place de la Libération, ancienne Plaza de España', en: 'Street in Larache lined with palm trees leading to Liberation Square, the former Plaza de España' }, credit: 'Dans, via Wikimedia Commons — CC BY-SA 3.0' },
+    ],
+  },
+  {
+    jour: 15,
+    lieu: { fr: 'Kénitra', en: 'Kenitra' },
+    titre: {
+      fr: 'Kénitra, la ville du petit pont sur le Sebou',
+      en: 'Kenitra, the City of the Little Bridge over the Sebou',
+    },
+    fichier: 'histoires/15-kenitra.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sbou_River_-_Corniche_Kenitra.jpg/960px-Sbou_River_-_Corniche_Kenitra.jpg', alt: { fr: 'Corniche de Kénitra le long du Sebou, pelouse et promeneurs sous un ciel de nuages', en: 'Kenitra corniche along the Sebou, lawn and walkers under a cloudy sky' }, credit: 'Hakim Dahoune, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Avenue_Mohammed_V_%C3%A0_K%C3%A9nitra.jpg/960px-Avenue_Mohammed_V_%C3%A0_K%C3%A9nitra.jpg', alt: { fr: 'Avenue Mohammed V à Kénitra au crépuscule, immeubles et grue de chantier', en: 'Mohammed V Avenue in Kenitra at dusk, buildings and a construction crane' }, credit: 'Fauve, via Wikimedia Commons — CC BY 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kasbah_Mehdia_Portail-wtajri.jpg/960px-Kasbah_Mehdia_Portail-wtajri.jpg', alt: { fr: 'Porte monumentale de la kasbah de Mehdia, battants de bois ouverts sur la lumière', en: 'Monumental gate of the kasbah of Mehdia, wooden doors open to the light' }, credit: 'Wafaa Tajri, via Wikimedia Commons — CC BY-SA 2.0' },
+    ],
+  },
 ];
 
 const UI = {
