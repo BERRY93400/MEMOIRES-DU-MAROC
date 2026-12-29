@@ -66,3 +66,7 @@ sur Pixabay Music et Free Music Archive (filtre CC0/BY uniquement).
 | 26/12/2026 soir | Voix de Benslimane (96 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/petition-voix-de-benslimane.wav | Originale | petition-finale-soir-ar.mp4 |
 | 27/12/2026 | Chaux et bleu d'Asilah (92 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/asilah-chaux-et-bleu.wav | Originale | asilah-fr.mp4 |
 | 27/12/2026 | Cuatro demandas (116 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-cuatro-demandas.wav | Originale | finale-2030-demandas-27dec-es.mp4 |
+| 27/12/2026 midi | Dubai Golden Lions (122 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/globe-dubai-golden-lions.wav | Originale | globe-dubai-midi-27dec-en.mp4 |
+| 28/12/2026 midi | No.1 in the World (104 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/hakimi-no1-world.wav | Originale | hakimi-no1-midi-28dec-en.mp4 |
+| 29/12/2026 | جسر سبو الصغير (90 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/kenitra-jisr-sebou.wav | Originale | kenitra-29dec-ar.mp4 |
+| 29/12/2026 | Best Defender of the World (132 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-best-defender.wav | Originale | finale-2030-hakimi-defender-29dec-en.mp4 |

@@ -365,9 +365,8 @@ test('histoire par jour : Asilah FR/EN + résumé AR, ville qui se repeint, Mous
 });
 
 test('histoire par jour : Larache FR/EN + résumé AR, Lixus Hespérides, liste indicative UNESCO 1995, sans numérotation, annonce Kénitra, question ville, photos libres créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
-  assert.equal(HISTOIRES.length, 14);
-  assert.equal(h.lieu.fr, 'Larache');
+  const h = HISTOIRES.find((x) => x.lieu.fr === 'Larache');
+  assert.ok(HISTOIRES.length >= 14);
   assert.equal(h.fichier, 'histoires/14-larache.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -399,9 +398,45 @@ test('histoire par jour : Larache FR/EN + résumé AR, Lixus Hespérides, liste 
   assert.doesNotMatch(brouillons, /Jour \d|Day \d|Día \d/);
   assert.match(brouillons, /¿Qué ciudad de Marruecos quieres ver después\?/);
   assert.match(brouillons, /Kenitra/);
-  assert.match(renderHistoire('fr'), /Larache et Lixus, le jardin des pommes d&#39;or/);
-  assert.match(renderHistoire('en'), /Larache and Lixus, the Garden of the Golden Apples/);
+  // rendu = dernière histoire (Kénitra depuis le 29/12), vérifié dans le test Kénitra
   assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 14 \| 2026-12-28 \| Larache \|/);
+});
+
+test('histoire par jour : Kénitra FR/EN + résumé AR, petit pont sur le Sebou, Mehdia 1681, sans numérotation, annonce Ben Guerir, question ville, photos libres créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(HISTOIRES.length, 15);
+  assert.equal(h.lieu.fr, 'Kénitra');
+  assert.equal(h.fichier, 'histoires/15-kenitra.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpe?g$/i);
+    assert.match(p.credit, /CC BY(-SA)? [24]\.0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  for (const n of ['kenitra-01.jpg', 'kenitra-02.jpg', 'kenitra-03.jpg']) {
+    assert.ok(fs.statSync(new URL('../src/assets/histoires/' + n, import.meta.url)).size > 0);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /kenitra\.ma/);
+  assert.match(md, /petit pont/); assert.match(md, /Sebou/);
+  assert.match(md, /12 kilomètres/); assert.match(md, /Mehdia/);
+  assert.match(md, /1681/); assert.match(md, /1913/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Ben Guerir/);
+  assert.match(md, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(md, /Subscribe/); assert.match(md, /Which Moroccan city do you want to see next\?/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  const brouillons = fs.readFileSync(new URL('../histoires/15-kenitra-brouillons-reseaux.md', import.meta.url), 'utf8');
+  assert.doesNotMatch(brouillons, /Jour \d|Day \d|Día \d/);
+  assert.match(brouillons, /ما هي المدينة المغربية التي تريدون رؤيتها بعد ذلك؟/);
+  assert.match(brouillons, /Ben Guerir|ابن جرير/);
+  assert.match(renderHistoire('fr'), /Kénitra, la ville du petit pont sur le Sebou/);
+  assert.match(renderHistoire('en'), /Kenitra, the City of the Little Bridge over the Sebou/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 15 \| 2026-12-29 \| Kénitra \|/);
 });

@@ -197,6 +197,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Larache_Plaza_de_Espana.jpg/960px-Larache_Plaza_de_Espana.jpg', alt: { fr: 'Rue de Larache bordée de palmiers menant à la place de la Libération, ancienne Plaza de España', en: 'Street in Larache lined with palm trees leading to Liberation Square, the former Plaza de España' }, credit: 'Dans, via Wikimedia Commons — CC BY-SA 3.0' },
     ],
   },
+  {
+    jour: 15,
+    lieu: { fr: 'Kénitra', en: 'Kenitra' },
+    titre: {
+      fr: 'Kénitra, la ville du petit pont sur le Sebou',
+      en: 'Kenitra, the City of the Little Bridge over the Sebou',
+    },
+    fichier: 'histoires/15-kenitra.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Sbou_River_-_Corniche_Kenitra.jpg/960px-Sbou_River_-_Corniche_Kenitra.jpg', alt: { fr: 'Corniche de Kénitra le long du Sebou, pelouse et promeneurs sous un ciel de nuages', en: 'Kenitra corniche along the Sebou, lawn and walkers under a cloudy sky' }, credit: 'Hakim Dahoune, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Avenue_Mohammed_V_%C3%A0_K%C3%A9nitra.jpg/960px-Avenue_Mohammed_V_%C3%A0_K%C3%A9nitra.jpg', alt: { fr: 'Avenue Mohammed V à Kénitra au crépuscule, immeubles et grue de chantier', en: 'Mohammed V Avenue in Kenitra at dusk, buildings and a construction crane' }, credit: 'Fauve, via Wikimedia Commons — CC BY 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kasbah_Mehdia_Portail-wtajri.jpg/960px-Kasbah_Mehdia_Portail-wtajri.jpg', alt: { fr: 'Porte monumentale de la kasbah de Mehdia, battants de bois ouverts sur la lumière', en: 'Monumental gate of the kasbah of Mehdia, wooden doors open to the light' }, credit: 'Wafaa Tajri, via Wikimedia Commons — CC BY-SA 2.0' },
+    ],
+  },
 ];
 
 const UI = {
