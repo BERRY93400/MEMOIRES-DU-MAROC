@@ -405,9 +405,8 @@ test('histoire par jour : Larache FR/EN + résumé AR, Lixus Hespérides, liste 
 });
 
 test('histoire par jour : Kénitra FR/EN + résumé AR, petit pont sur le Sebou, Mehdia 1681, sans numérotation, annonce Ben Guerir, question ville, photos libres créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
-  assert.equal(HISTOIRES.length, 15);
-  assert.equal(h.lieu.fr, 'Kénitra');
+  const h = HISTOIRES.find((x) => x.lieu.fr === 'Kénitra');
+  assert.ok(HISTOIRES.length >= 15);
   assert.equal(h.fichier, 'histoires/15-kenitra.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
   assert.equal(h.photos.length, 3);
@@ -434,9 +433,46 @@ test('histoire par jour : Kénitra FR/EN + résumé AR, petit pont sur le Sebou,
   assert.doesNotMatch(brouillons, /Jour \d|Day \d|Día \d/);
   assert.match(brouillons, /ما هي المدينة المغربية التي تريدون رؤيتها بعد ذلك؟/);
   assert.match(brouillons, /Ben Guerir|ابن جرير/);
-  assert.match(renderHistoire('fr'), /Kénitra, la ville du petit pont sur le Sebou/);
-  assert.match(renderHistoire('en'), /Kenitra, the City of the Little Bridge over the Sebou/);
+  // rendu = dernière histoire (Ben Guerir depuis le 30/12), vérifié dans le test Ben Guerir
   assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 15 \| 2026-12-29 \| Kénitra \|/);
+});
+
+test('histoire par jour : Ben Guerir FR/EN + résumé AR, festival Rehamna 29-31/12, phosphate OCP et UM6P ville verte, sans numérotation, annonce Safi, question ville, photos libres créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(HISTOIRES.length, 16);
+  assert.equal(h.lieu.fr, 'Ben Guerir');
+  assert.equal(h.fichier, 'histoires/16-ben-guerir.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpe?g$/i);
+    assert.match(p.credit, /CC BY(-SA)? [34]\.0|CC0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  for (const n of ['ben-guerir-01.jpg', 'ben-guerir-02.jpg', 'ben-guerir-03.jpg']) {
+    assert.ok(fs.statSync(new URL('../src/assets/histoires/' + n, import.meta.url)).size > 0);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /visitmarrakech\.com/);
+  assert.match(md, /Festival Rehamna/); assert.match(md, /29 au 31 décembre 2026/);
+  assert.match(md, /Sidi Bou Othmane/); assert.match(md, /Oum Er-Rbia/);
+  assert.match(md, /72 kilomètres au nord de Marrakech/);
+  assert.match(md, /phosphate/); assert.match(md, /UM6P/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Safi/);
+  assert.match(md, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(md, /Subscribe/); assert.match(md, /Which Moroccan city do you want to see next\?/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  const brouillons = fs.readFileSync(new URL('../histoires/16-ben-guerir-brouillons-reseaux.md', import.meta.url), 'utf8');
+  assert.doesNotMatch(brouillons, /Jour \d|Day \d|Día \d/);
+  assert.match(brouillons, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(brouillons, /Safi/);
+  assert.match(renderHistoire('fr'), /Ben Guerir, la ville du phosphate devenue ville verte du savoir/);
+  assert.match(renderHistoire('en'), /Ben Guerir, the Phosphate City Turned Green City of Knowledge/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 16 \| 2026-12-30 \| Ben Guerir \|/);
 });
