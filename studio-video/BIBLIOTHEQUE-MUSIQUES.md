@@ -70,3 +70,6 @@ sur Pixabay Music et Free Music Archive (filtre CC0/BY uniquement).
 | 28/12/2026 midi | No.1 in the World (104 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/hakimi-no1-world.wav | Originale | hakimi-no1-midi-28dec-en.mp4 |
 | 29/12/2026 | جسر سبو الصغير (90 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/kenitra-jisr-sebou.wav | Originale | kenitra-29dec-ar.mp4 |
 | 29/12/2026 | Best Defender of the World (132 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-best-defender.wav | Originale | finale-2030-hakimi-defender-29dec-en.mp4 |
+| 30/12/2026 | Plaine de Rehamna (96 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/ben-guerir-plaine-rehamna.wav | Originale | ben-guerir-30dec-fr.mp4 |
+| 30/12/2026 | سعة الحلم (126 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/finale-2030-capacite.wav | Originale | finale-2030-capacite-30dec-ar.mp4 |
+| 30/12/2026 midi | Del Atlas a los Alpes (114 BPM) | VIP Marocain (synthèse locale) | studio-video/musique/esqui-del-atlas-a-los-alpes.wav | Originale | esqui-midi-30dec-es.mp4 |

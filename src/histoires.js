@@ -211,6 +211,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Kasbah_Mehdia_Portail-wtajri.jpg/960px-Kasbah_Mehdia_Portail-wtajri.jpg', alt: { fr: 'Porte monumentale de la kasbah de Mehdia, battants de bois ouverts sur la lumière', en: 'Monumental gate of the kasbah of Mehdia, wooden doors open to the light' }, credit: 'Wafaa Tajri, via Wikimedia Commons — CC BY-SA 2.0' },
     ],
   },
+  {
+    jour: 16,
+    lieu: { fr: 'Ben Guerir', en: 'Ben Guerir' },
+    titre: {
+      fr: 'Ben Guerir, la ville du phosphate devenue ville verte du savoir',
+      en: 'Ben Guerir, the Phosphate City Turned Green City of Knowledge',
+    },
+    fichier: 'histoires/16-ben-guerir.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Ben_Guerir_-_Mohammed_VI_Polytechnic_University_UM6P.jpg/960px-Ben_Guerir_-_Mohammed_VI_Polytechnic_University_UM6P.jpg', alt: { fr: "Vue aérienne du campus de l'Université Mohammed VI Polytechnique à Ben Guerir, grande voile ondulée au-dessus de la cour, bâtiments ocre", en: 'Aerial view of the Mohammed VI Polytechnic University campus in Ben Guerir, large undulating canopy over the courtyard, ochre buildings' }, credit: 'Le360, via Wikimedia Commons — CC BY 3.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/UM6P_Campus_2_viewed_from_UM6P_Campus_1%2C_Mohammed_VI_Green_City%2C_Benguerir_%28Morocco%29.jpg/960px-UM6P_Campus_2_viewed_from_UM6P_Campus_1%2C_Mohammed_VI_Green_City%2C_Benguerir_%28Morocco%29.jpg', alt: { fr: 'Bâtiments ocre du campus UM6P dans la ville verte Mohammed VI à Ben Guerir, palmiers et végétation au premier plan sous un ciel bleu', en: 'Ochre UM6P campus buildings in the Mohammed VI Green City in Ben Guerir, palm trees and greenery in the foreground under a blue sky' }, credit: 'SkyeyIncrease, via Wikimedia Commons — CC0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D9%88%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D9%85%D9%86%D8%A9.jpg/960px-%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D9%88%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D9%85%D9%86%D8%A9.jpg', alt: { fr: 'Terres de la plaine de Rehamna près de Sidi Bou Othmane avant la moisson, champs dorés et collines des Jbilet', en: 'Lands of the Rehamna plain near Sidi Bou Othmane before harvest, golden fields and the Jbilet hills' }, credit: 'Younes (يونس المحتفظ), via Wikimedia Commons — CC BY-SA 4.0' },
+    ],
+  },
 ];
 
 const UI = {
