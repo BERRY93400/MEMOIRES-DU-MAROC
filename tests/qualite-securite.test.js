@@ -27,3 +27,11 @@ test('aucun secret apparent dans le code public', () => {
     assert.doesNotMatch(readFileSync(f, 'utf8'), /(api[_-]?key|secret|password|token)\s*[:=]\s*["'][A-Za-z0-9_-]{16,}["']/i, f);
   }
 });
+
+test('sitemap complet : chaque article publié y figure', () => {
+  const src = readFileSync('src/actualites.js', 'utf8');
+  const ids = [...src.matchAll(/fichier["']?\s*:\s*["']actualites\/([a-z0-9-]+)\.md["']/g)].map((m) => m[1]);
+  const sitemap = readFileSync('sitemap.xml', 'utf8');
+  assert.ok(ids.length > 0);
+  for (const id of new Set(ids)) assert.ok(sitemap.includes(`#article-${id}`), `article absent du sitemap : ${id}`);
+});
