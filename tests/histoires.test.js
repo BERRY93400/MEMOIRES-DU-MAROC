@@ -440,8 +440,8 @@ test('histoire par jour : Kénitra FR/EN + résumé AR, petit pont sur le Sebou,
 });
 
 test('histoire par jour : Ben Guerir FR/EN + résumé AR, festival Rehamna 29-31/12, phosphate OCP et UM6P ville verte, sans numérotation, annonce Safi, question ville, photos libres créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
-  assert.equal(HISTOIRES.length, 16);
+  const h = HISTOIRES.find((x) => x.jour === 16);
+  assert.ok(h, 'entrée jour 16 présente');
   assert.equal(h.lieu.fr, 'Ben Guerir');
   assert.equal(h.fichier, 'histoires/16-ben-guerir.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
@@ -470,9 +470,47 @@ test('histoire par jour : Ben Guerir FR/EN + résumé AR, festival Rehamna 29-31
   assert.doesNotMatch(brouillons, /Jour \d|Day \d|Día \d/);
   assert.match(brouillons, /Quelle ville du Maroc tu veux voir ensuite \?/);
   assert.match(brouillons, /Safi/);
-  assert.match(renderHistoire('fr'), /Ben Guerir, la ville du phosphate devenue ville verte du savoir/);
-  assert.match(renderHistoire('en'), /Ben Guerir, the Phosphate City Turned Green City of Knowledge/);
+  // rendu = dernière histoire (Safi depuis le 31/12), vérifié dans le test Safi
   assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 16 \| 2026-12-30 \| Ben Guerir \|/);
+});
+
+test('histoire par jour : Safi FR/EN + résumé AR, poulpe 900 tonnes et repos biologique sardine, poterie et Kechla, sans numérotation, annonce Agadir, question ville, photos libres créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(HISTOIRES.length, 17);
+  assert.equal(h.lieu.fr, 'Safi');
+  assert.equal(h.fichier, 'histoires/17-safi.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpe?g$/i);
+    assert.match(p.credit, /CC BY(-SA)? [34]\.0|CC0/);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  for (const n of ['safi-01.jpg', 'safi-02.jpg', 'safi-03.jpg']) {
+    assert.ok(fs.statSync(new URL('../src/assets/histoires/' + n, import.meta.url)).size > 0);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /telesafi\.ma/); assert.match(md, /ledesk\.ma/);
+  assert.match(md, /900 tonnes/); assert.match(md, /PLP-15\/26/);
+  assert.match(md, /25 décembre 2026/); assert.match(md, /31 mars 2027/);
+  assert.match(md, /repos biologique/); assert.match(md, /4 février 2027/);
+  assert.match(md, /1508 à 1541/); assert.match(md, /Kechla/);
+  assert.match(md, /capitale marocaine de la poterie/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Agadir/);
+  assert.match(md, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(md, /Subscribe/); assert.match(md, /Which Moroccan city do you want to see next\?/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  const brouillons = fs.readFileSync(new URL('../histoires/17-safi-brouillons-reseaux.md', import.meta.url), 'utf8');
+  assert.doesNotMatch(brouillons, /Jour \d|Day \d|Día \d/);
+  assert.match(brouillons, /Which Moroccan city do you want to see next\?/);
+  assert.match(brouillons, /Agadir/);
+  assert.match(renderHistoire('fr'), /Safi, la capitale de la poterie face à l&#39;Atlantique/);
+  assert.match(renderHistoire('en'), /Safi, the Pottery Capital Facing the Atlantic/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+  const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
+  assert.match(histo, /\| 17 \| 2026-12-31 \| Safi \|/);
 });

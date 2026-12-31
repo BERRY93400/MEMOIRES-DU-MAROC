@@ -225,6 +225,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D9%88%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D9%85%D9%86%D8%A9.jpg/960px-%D8%B3%D9%8A%D8%AF%D9%8A_%D8%A8%D9%88%D8%B9%D8%AB%D9%85%D8%A7%D9%86_%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D9%85%D9%86%D8%A9.jpg', alt: { fr: 'Terres de la plaine de Rehamna près de Sidi Bou Othmane avant la moisson, champs dorés et collines des Jbilet', en: 'Lands of the Rehamna plain near Sidi Bou Othmane before harvest, golden fields and the Jbilet hills' }, credit: 'Younes (يونس المحتفظ), via Wikimedia Commons — CC BY-SA 4.0' },
     ],
   },
+  {
+    jour: 17,
+    lieu: { fr: 'Safi', en: 'Safi' },
+    titre: {
+      fr: "Safi, la capitale de la poterie face à l'Atlantique",
+      en: 'Safi, the Pottery Capital Facing the Atlantic',
+    },
+    fichier: 'histoires/17-safi.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Safi_city%2C_Morocco.jpg/960px-Safi_city%2C_Morocco.jpg', alt: { fr: "Baie de Safi vue des hauteurs, digue du port en courbe sur l'Atlantique turquoise, ville et installations portuaires au loin, palmier au premier plan", en: 'Bay of Safi seen from the heights, curved harbour breakwater on the turquoise Atlantic, city and port facilities in the distance, palm tree in the foreground' }, credit: 'Mounir Neddi, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Poterie_de_Safi_Maroc_Morocco_Marueccos.JPG/960px-Poterie_de_Safi_Maroc_Morocco_Marueccos.JPG', alt: { fr: 'Boutique de poterie de Safi débordant de céramiques colorées, plats, bols et tajines émaillés bleu, vert, ocre et rouge sur les étagères', en: 'Safi pottery shop overflowing with colourful ceramics, glazed plates, bowls and tagines in blue, green, ochre and red on the shelves' }, credit: 'Princedesmers01, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Safi_les_remparts..JPG/960px-Safi_les_remparts..JPG', alt: { fr: 'Remparts de pierre de Safi, tour crénelée et porte voûtée grillagée de la forteresse portugaise sous un ciel clair', en: 'Stone ramparts of Safi, crenellated tower and gated arched doorway of the Portuguese fortress under a clear sky' }, credit: 'Princedesmers, via Wikimedia Commons — CC BY-SA 3.0' },
+    ],
+  },
 ];
 
 const UI = {
