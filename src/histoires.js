@@ -239,6 +239,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Safi_les_remparts..JPG/960px-Safi_les_remparts..JPG', alt: { fr: 'Remparts de pierre de Safi, tour crénelée et porte voûtée grillagée de la forteresse portugaise sous un ciel clair', en: 'Stone ramparts of Safi, crenellated tower and gated arched doorway of the Portuguese fortress under a clear sky' }, credit: 'Princedesmers, via Wikimedia Commons — CC BY-SA 3.0' },
     ],
   },
+  {
+    jour: 18,
+    lieu: { fr: 'Agadir', en: 'Agadir' },
+    titre: {
+      fr: "Agadir, la ville reconstruite face à l'Atlantique",
+      en: 'Agadir, the City Rebuilt Facing the Atlantic',
+    },
+    fichier: 'histoires/18-agadir.md',
+    photos: [
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kasbah_of_Agadir_Oufella_%28cropped%29.jpg/960px-Kasbah_of_Agadir_Oufella_%28cropped%29.jpg', alt: { fr: "Murailles blanches crénelées de la kasbah d'Agadir Oufella au soleil couchant, esplanade pavée, dromadaire sellé d'orange et palmier", en: 'White crenellated walls of the Agadir Oufella kasbah at sunset, paved esplanade, camel with an orange saddle and a palm tree' }, credit: 'Mwintirew, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Souk_El_Had_Entrance.jpg/960px-Souk_El_Had_Entrance.jpg', alt: { fr: "Entrée monumentale du souk El Had à Agadir, portail portant le nom du souk en arabe, en latin et en tifinagh, portes fermées et passage piéton", en: "Monumental entrance of the Souk El Had in Agadir, gateway bearing the souk's name in Arabic, Latin and Tifinagh scripts, closed gates and a pedestrian crossing" }, credit: 'Anass Sedrati, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Agadir_bay.jpg/960px-Agadir_bay.jpg', alt: { fr: "Vue aérienne de la baie d'Agadir, longue plage de sable en courbe sur l'Atlantique turquoise, immeubles blancs aux toits rouges et corniche", en: 'Aerial view of Agadir bay, long curved sandy beach on the turquoise Atlantic, white buildings with red roofs and the seafront road' }, credit: 'AJSPARK4444, via Wikimedia Commons' },
+    ],
+  },
 ];
 
 const UI = {

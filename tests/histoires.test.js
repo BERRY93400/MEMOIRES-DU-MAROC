@@ -477,8 +477,8 @@ test('histoire par jour : Ben Guerir FR/EN + résumé AR, festival Rehamna 29-31
 });
 
 test('histoire par jour : Safi FR/EN + résumé AR, poulpe 900 tonnes et repos biologique sardine, poterie et Kechla, sans numérotation, annonce Agadir, question ville, photos libres créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
-  assert.equal(HISTOIRES.length, 17);
+  const h = HISTOIRES.find((x) => x.jour === 17);
+  assert.ok(HISTOIRES.length >= 17);
   assert.equal(h.lieu.fr, 'Safi');
   assert.equal(h.fichier, 'histoires/17-safi.md');
   assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
@@ -508,9 +508,45 @@ test('histoire par jour : Safi FR/EN + résumé AR, poulpe 900 tonnes et repos b
   assert.doesNotMatch(brouillons, /Jour \d|Day \d|Día \d/);
   assert.match(brouillons, /Which Moroccan city do you want to see next\?/);
   assert.match(brouillons, /Agadir/);
-  assert.match(renderHistoire('fr'), /Safi, la capitale de la poterie face à l&#39;Atlantique/);
-  assert.match(renderHistoire('en'), /Safi, the Pottery Capital Facing the Atlantic/);
+  // rendu = dernière histoire (Agadir depuis le 01/01), vérifié dans le test Agadir
   assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
   const histo = fs.readFileSync(new URL('../HISTORIQUE-PUBLICATIONS.md', import.meta.url), 'utf8');
   assert.match(histo, /\| 17 \| 2026-12-31 \| Safi \|/);
+});
+
+test('histoire par jour : Agadir FR/EN + résumé AR, kasbah Oufella, séisme 1960 et reconstruction, souk El Had et argan UNESCO, sans numérotation, annonce Taroudant, question ville, photos créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(HISTOIRES.length, 18);
+  assert.equal(h.jour, 18);
+  assert.equal(h.lieu.fr, 'Agadir');
+  assert.equal(h.fichier, 'histoires/18-agadir.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) {
+    assert.match(p.src, /^https:\/\/thumb\.wikimedia\.org\/.*\.jpe?g$/i);
+    assert.ok(p.alt.fr && p.alt.en);
+  }
+  assert.match(h.photos[0].credit, /Mwintirew.*CC BY-SA 4\.0/);
+  assert.match(h.photos[1].credit, /Anass Sedrati.*CC BY-SA 4\.0/);
+  assert.match(h.photos[2].credit, /AJSPARK4444, via Wikimedia Commons/);
+  assert.doesNotMatch(h.photos[2].credit, /CC/);
+  for (const n of ['agadir-01.jpg', 'agadir-02.jpg', 'agadir-03.jpg']) {
+    assert.ok(fs.statSync(new URL('../src/assets/histoires/' + n, import.meta.url)).size > 0);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /meinmarokko\.com/); assert.match(md, /gotouris\.com/);
+  assert.match(md, /leguidemarocain\.com/); assert.match(md, /coupe2030\.com/);
+  assert.match(md, /kasbah d'Agadir Oufella/); assert.match(md, /236 mètres/);
+  assert.match(md, /29 février 1960 à 23h41/); assert.match(md, /plus de 12 000 morts/);
+  assert.match(md, /30 juin 1960/); assert.match(md, /souk El Had/);
+  assert.match(md, /fermé le lundi/); assert.match(md, /arganeraie/);
+  assert.match(md, /Abonne-toi/); assert.match(md, /Taroudant/);
+  assert.match(md, /Quelle ville du Maroc tu veux voir ensuite \?/);
+  assert.match(md, /Subscribe/); assert.match(md, /Which Moroccan city do you want to see next\?/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  assert.match(renderHistoire('fr'), /Agadir, la ville reconstruite face à l&#39;Atlantique/);
+  assert.match(renderHistoire('en'), /Agadir, the City Rebuilt Facing the Atlantic/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
 });
