@@ -253,6 +253,20 @@ export const HISTOIRES = [
       { src: 'https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Agadir_bay.jpg/960px-Agadir_bay.jpg', alt: { fr: "Vue aérienne de la baie d'Agadir, longue plage de sable en courbe sur l'Atlantique turquoise, immeubles blancs aux toits rouges et corniche", en: 'Aerial view of Agadir bay, long curved sandy beach on the turquoise Atlantic, white buildings with red roofs and the seafront road' }, credit: 'AJSPARK4444, via Wikimedia Commons' },
     ],
   },
+  {
+    jour: 19,
+    lieu: { fr: 'Taroudant', en: 'Taroudant' },
+    titre: {
+      fr: 'Taroudant, les remparts rouges du Souss',
+      en: 'Taroudant, the Red Walls of the Souss',
+    },
+    fichier: 'histoires/19-taroudant.md',
+    photos: [
+      { src: 'https://lahbabiguide.com/wp-content/uploads/2026/12/taroudant-old-medina-1.jpg', alt: { fr: 'Remparts crénelés de Taroudant le long d’une avenue bordée de palmiers, tours carrées en pisé ocre sous un ciel bleu', en: 'Crenellated ramparts of Taroudant along a palm-lined avenue, square rammed-earth towers under a blue sky' }, credit: 'Bjørn Christian Tørrissen, via Wikimedia Commons — CC BY-SA 3.0' },
+      { src: 'https://lahbabiguide.com/wp-content/uploads/2026/12/taroudant-old-medina-2.jpg', alt: { fr: 'Avenue bordée de palmiers entre les remparts de Taroudant, vue depuis les murs', en: 'Palm-lined avenue between the ramparts of Taroudant, seen from the walls' }, credit: 'Mounir naoufi, via Wikimedia Commons — CC BY-SA 4.0' },
+      { src: 'https://lahbabiguide.com/wp-content/uploads/2026/12/taroudant-old-medina-3.jpg', alt: { fr: 'Porte historique des remparts de Taroudant à côté d’une ouverture plus récente pour la circulation, passants au premier plan', en: 'Historic gate in the ramparts of Taroudant beside a later traffic opening, people walking in the foreground' }, credit: 'Jongleur100, via Wikimedia Commons — domaine public' },
+    ],
+  },
 ];
 
 const UI = {

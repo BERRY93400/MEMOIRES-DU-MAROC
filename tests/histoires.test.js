@@ -515,8 +515,8 @@ test('histoire par jour : Safi FR/EN + résumé AR, poulpe 900 tonnes et repos b
 });
 
 test('histoire par jour : Agadir FR/EN + résumé AR, kasbah Oufella, séisme 1960 et reconstruction, souk El Had et argan UNESCO, sans numérotation, annonce Taroudant, question ville, photos créditées', () => {
-  const h = HISTOIRES[HISTOIRES.length - 1];
-  assert.equal(HISTOIRES.length, 18);
+  const h = HISTOIRES.find((x) => x.lieu.fr === 'Agadir');
+  assert.equal(HISTOIRES.length, 19);
   assert.equal(h.jour, 18);
   assert.equal(h.lieu.fr, 'Agadir');
   assert.equal(h.fichier, 'histoires/18-agadir.md');
@@ -546,7 +546,34 @@ test('histoire par jour : Agadir FR/EN + résumé AR, kasbah Oufella, séisme 19
   assert.match(md, /Quelle ville du Maroc tu veux voir ensuite \?/);
   assert.match(md, /Subscribe/); assert.match(md, /Which Moroccan city do you want to see next\?/);
   assert.doesNotMatch(md, /Jour \d|Day \d/);
-  assert.match(renderHistoire('fr'), /Agadir, la ville reconstruite face à l&#39;Atlantique/);
-  assert.match(renderHistoire('en'), /Agadir, the City Rebuilt Facing the Atlantic/);
+  assert.match(renderHistoire('fr'), /Taroudant, les remparts rouges du Souss/);
+  assert.match(renderHistoire('en'), /Taroudant, the Red Walls of the Souss/);
+  assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
+});
+
+test('histoire par jour : Taroudant EN/FR + résumé AR, remparts pisé 7,5 km, capitale saadienne, restauration 2026, sans numérotation, annonce Taliouine, question ville, photos créditées', () => {
+  const h = HISTOIRES[HISTOIRES.length - 1];
+  assert.equal(HISTOIRES.length, 19);
+  assert.equal(h.lieu.en, 'Taroudant');
+  assert.equal(h.fichier, 'histoires/19-taroudant.md');
+  assert.ok(fs.existsSync(new URL('../' + h.fichier, import.meta.url)));
+  assert.equal(h.photos.length, 3);
+  for (const p of h.photos) { assert.ok(p.alt.fr && p.alt.en); }
+  assert.match(h.photos[0].credit, /Tørrissen.*CC BY-SA 3\.0/);
+  assert.match(h.photos[1].credit, /Mounir naoufi.*CC BY-SA 4\.0/);
+  assert.match(h.photos[2].credit, /Jongleur100.*domaine public/);
+  for (const n of ['taroudant-01.jpg', 'taroudant-02.jpg', 'taroudant-03.jpg']) {
+    assert.ok(fs.statSync(new URL('../src/assets/histoires/' + n, import.meta.url)).size > 0);
+  }
+  const md = fs.readFileSync(new URL('../' + h.fichier, import.meta.url), 'utf8');
+  assert.match(md, /## FRANÇAIS/); assert.match(md, /## ENGLISH/);
+  assert.match(md, /ملخص بالعربية/);
+  assert.match(md, /lahbabiguide\.com/); assert.match(md, /moroccotravelinsider\.com/);
+  assert.match(md, /7,5 km/); assert.match(md, /130 tours/); assert.match(md, /cinq portes/i);
+  assert.match(md, /1515/); assert.match(md, /40 millions de dirhams/);
+  assert.match(md, /Subscribe/); assert.match(md, /Taliouine/);
+  assert.match(md, /Which Moroccan city do you want to see next\?/);
+  assert.doesNotMatch(md, /Jour \d|Day \d/);
+  assert.match(renderHistoire('en'), /Taroudant, the Red Walls of the Souss/);
   assert.doesNotMatch(renderHistoire('fr'), /Jour \d/);
 });
